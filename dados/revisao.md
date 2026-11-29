@@ -1,7 +1,7 @@
 # Revisão da coleta
 
 ```
-Revisão dos dados — 29994 editais coletados em 2026-11-29T12:35:52.206Z.
+Revisão dos dados — 29996 editais coletados em 2026-11-29T14:35:32.608Z.
 
 Encontrados 0 erro(s), 4 suspeita(s) e 126 aviso(s).
 
