@@ -373,19 +373,41 @@ export default async function PaginaDoMunicipio({
  *
  * A praça atual é removida ANTES do agrupamento, e não depois, para o contador
  * do estado não anunciar uma praça a mais do que os links que ele contém.
+ *
+ * ## Só o estado da praça, e não o Brasil inteiro (02/12/2026)
+ *
+ * Até aqui o bloco listava TODAS as praças. Com 96 era um acordeão modesto; com
+ * 1.922 virou metade de cada página: 510 KB de HTML e 310 KB de payload RSC por
+ * município, medidos no ar em 02/12, dos quais a metade era este rodapé, igual
+ * nas 1.884 páginas. Cada coleta republica o site, e a Vercel guarda as últimas
+ * 20 publicações de produção, então o rodapé repetido custava ~1 GB por
+ * publicação em armazenamento cobrado, além de deixar pesada a página no
+ * celular e espalhar quase 2 mil links por página.
+ *
+ * A malha continua fechada: toda praça linka as do mesmo estado, e o hub
+ * (`/portais-de-licitacao/#pracas`) linka todas. Nenhuma página fica órfã, e
+ * cada praça está a dois cliques de qualquer outra.
  */
 function OutrosMunicipios({ atual }: { atual: MunicipioAgregado }) {
-  const outros = municipiosPublicaveis().filter((m) => caminhoDoMunicipio(m) !== caminhoDoMunicipio(atual));
-  if (outros.length === 0) return null;
+  const doEstado = municipiosPublicaveis().filter(
+    (m) => m.uf === atual.uf && caminhoDoMunicipio(m) !== caminhoDoMunicipio(atual),
+  );
 
   return (
     <nav className="mt-8 border-t pt-6">
       <h2 className="text-sm font-semibold tracking-wide text-[var(--muted)] uppercase">
         Outras praças medidas
       </h2>
-      <div className="mt-3">
-        <PracasEmAcordeao municipios={outros} ufAberta={atual.uf} variante="compacta" />
-      </div>
+      {doEstado.length > 0 && (
+        <div className="mt-3">
+          <PracasEmAcordeao municipios={doEstado} ufAberta={atual.uf} variante="compacta" />
+        </div>
+      )}
+      <p className="mt-3 text-sm">
+        <Link className="underline underline-offset-4" href="/portais-de-licitacao/#pracas">
+          Ver as praças de todos os estados
+        </Link>
+      </p>
     </nav>
   );
 }
