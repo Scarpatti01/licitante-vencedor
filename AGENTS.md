@@ -130,6 +130,23 @@ elas não são a causa. O passo tolera a falha e repete no dia seguinte. Se
 voltar a acontecer, a pergunta é o plano da consulta logo depois de a triagem
 regravar 29.823 decisões. Apague quando passar uma semana sem repetir.
 
+# Custo na Vercel: cada coleta é uma publicação
+
+Medido em 02/12/2026, com a fatura de novembro na mão: cada coleta muda
+`dados/` e republica o site inteiro, e a Vercel cobra o espaço das versões
+guardadas (Deployment Storage, US$ 0,10 por GB-mês, o maior item variável da
+fatura). Desde 02/12 os projetos do time guardam versões por 7 dias, mas a
+Vercel mantém sempre as 20 últimas publicações de produção, então aqui o que
+manda no custo é o **tamanho** de cada publicação, não o prazo.
+
+Por isso o peso por página importa multiplicado por ~1.900 páginas de
+município. Um bloco repetido em todas elas custa caro duas vezes: no
+armazenamento e no celular de quem lê. Foi o que aconteceu com o rodapé que
+listava todas as praças (o porquê está no comentário de `OutrosMunicipios`,
+em `src/app/licitacoes/[uf]/[municipio]/page.tsx`): 510 KB de HTML por página,
+caindo para ~100 KB ao listar só o estado. Antes de pôr algo em todas as
+páginas de município, meça o `.next/server/app/licitacoes` antes e depois.
+
 # A voz do texto que o cliente lê
 
 Decisão do dono, 23/08. Vale para **post, guia, página e e-mail** — tudo que
