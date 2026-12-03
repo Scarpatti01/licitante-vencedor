@@ -1658,6 +1658,10 @@
   },
   {
    "uf": "GO",
+   "slug": "rialma"
+  },
+  {
+   "uf": "GO",
    "slug": "rio-verde"
   },
   {
@@ -3598,6 +3602,10 @@
   },
   {
    "uf": "PB",
+   "slug": "sao-jose-de-piranhas"
+  },
+  {
+   "uf": "PB",
    "slug": "sape"
   },
   {
@@ -3755,6 +3763,10 @@
   {
    "uf": "PE",
    "slug": "joaquim-nabuco"
+  },
+  {
+   "uf": "PE",
+   "slug": "jucati"
   },
   {
    "uf": "PE",
@@ -3966,6 +3978,10 @@
   },
   {
    "uf": "PI",
+   "slug": "batalha"
+  },
+  {
+   "uf": "PI",
    "slug": "bom-jesus"
   },
   {
@@ -3983,6 +3999,10 @@
   {
    "uf": "PI",
    "slug": "guaribas"
+  },
+  {
+   "uf": "PI",
+   "slug": "luis-correia"
   },
   {
    "uf": "PI",
@@ -6010,6 +6030,10 @@
   },
   {
    "uf": "SC",
+   "slug": "itapiranga"
+  },
+  {
+   "uf": "SC",
    "slug": "itapoa"
   },
   {
@@ -7562,6 +7586,10 @@
   },
   {
    "uf": "TO",
+   "slug": "almas"
+  },
+  {
+   "uf": "TO",
    "slug": "ananas"
   },
   {
@@ -7571,6 +7599,10 @@
   {
    "uf": "TO",
    "slug": "araguaina"
+  },
+  {
+   "uf": "TO",
+   "slug": "araguana"
   },
   {
    "uf": "TO",
@@ -7595,6 +7627,10 @@
   {
    "uf": "TO",
    "slug": "brejinho-de-nazare"
+  },
+  {
+   "uf": "TO",
+   "slug": "buriti-do-tocantins"
   },
   {
    "uf": "TO",
@@ -7646,6 +7682,10 @@
   },
   {
    "uf": "TO",
+   "slug": "natividade"
+  },
+  {
+   "uf": "TO",
    "slug": "nazare"
   },
   {
@@ -7686,7 +7726,15 @@
   },
   {
    "uf": "TO",
+   "slug": "sitio-novo-do-tocantins"
+  },
+  {
+   "uf": "TO",
    "slug": "tocantinopolis"
+  },
+  {
+   "uf": "TO",
+   "slug": "wanderlandia"
   }
  ]
 }
