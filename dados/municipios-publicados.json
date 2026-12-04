@@ -10,6 +10,10 @@
   },
   {
    "uf": "AC",
+   "slug": "feijo"
+  },
+  {
+   "uf": "AC",
    "slug": "mancio-lima"
   },
   {
@@ -443,6 +447,10 @@
   {
    "uf": "BA",
    "slug": "riachao-do-jacuipe"
+  },
+  {
+   "uf": "BA",
+   "slug": "riacho-de-santana"
   },
   {
    "uf": "BA",
@@ -7618,6 +7626,10 @@
   },
   {
    "uf": "TO",
+   "slug": "augustinopolis"
+  },
+  {
+   "uf": "TO",
    "slug": "axixa-do-tocantins"
   },
   {
@@ -7647,6 +7659,10 @@
   {
    "uf": "TO",
    "slug": "colmeia"
+  },
+  {
+   "uf": "TO",
+   "slug": "cristalandia"
   },
   {
    "uf": "TO",
