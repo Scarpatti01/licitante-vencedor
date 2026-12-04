@@ -1,21 +1,22 @@
 # Revisão da coleta
 
 ```
-Revisão dos dados — 21416 editais coletados em 2026-12-04T04:49:17.268Z.
+Revisão dos dados — 19114 editais coletados em 2026-12-04T06:23:12.976Z.
 
-ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 22 foram coletadas por inteiro, 5 ficaram parciais e 0 não trouxeram nada.
+ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 21 foram coletadas por inteiro, 6 ficaram parciais e 0 não trouxeram nada.
 
-  Completas (representadas por inteiro nos números abaixo): AC, AL, AM, AP, CE, DF, ES, GO, MA, MS, MT, PA, PB, PE, PI, RJ, RN, RO, RR, SC, SE, TO
+  Completas (representadas por inteiro nos números abaixo): AC, AL, AM, AP, CE, DF, ES, GO, MA, MS, MT, PA, PB, PE, PI, RJ, RN, RO, RR, SE, TO
   Parciais (o que entrou ANTES da interrupção está nos números abaixo; o restante da UF, não):
-    BA: 1900 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
-    MG: 1750 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
-    PR: 1900 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
-    RS: 1650 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
-    SP: 1700 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
+    BA: 1350 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
+    MG: 1250 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
+    PR: 1600 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
+    RS: 1550 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
+    SC: 1450 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
+    SP: 1450 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
 
-  Os 21416 editais revisados vêm de AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO.
+  Os 19114 editais revisados vêm de AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO.
 
-Encontrados 0 erro(s), 5 suspeita(s) e 76 aviso(s).
+Encontrados 0 erro(s), 5 suspeita(s) e 54 aviso(s).
 
 [AVISO] O edital 01740422000166-1-000156/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "COPO TERMICO"
@@ -41,10 +42,6 @@ Encontrados 0 erro(s), 5 suspeita(s) e 76 aviso(s).
   Evidência: objeto declarado: "Medicamentos"
   Edital: https://pncp.gov.br/app/editais/19843929000100/2026/829
 
-[AVISO] O edital 17503475000101-1-000269/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "CALORIMETRO"
-  Edital: https://pncp.gov.br/app/editais/17503475000101/2026/269
-
 [AVISO] O edital 63025530000104-1-000034/2027 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "DFD 32/2026"
   Edital: https://pncp.gov.br/app/editais/63025530000104/2027/34
@@ -69,10 +66,6 @@ Encontrados 0 erro(s), 5 suspeita(s) e 76 aviso(s).
   Evidência: objeto declarado: "TIRA REAGENTE"
   Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9094
 
-[AVISO] O edital 05816630000152-1-009101/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "DESENTUPIDORES"
-  Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9101
-
 [AVISO] O edital 37622313000191-1-000022/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "reserva"
   Edital: https://pncp.gov.br/app/editais/37622313000191/2026/22
@@ -80,10 +73,6 @@ Encontrados 0 erro(s), 5 suspeita(s) e 76 aviso(s).
 [AVISO] O edital 05816630000152-1-009092/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "MEDICAMENTOS"
   Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9092
-
-[AVISO] O edital 08584392000195-1-000084/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "ENVELOPE"
-  Edital: https://pncp.gov.br/app/editais/08584392000195/2026/84
 
 [AVISO] O edital 03277610000125-1-000646/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Fio de sutura"
@@ -104,54 +93,6 @@ Encontrados 0 erro(s), 5 suspeita(s) e 76 aviso(s).
 [AVISO] O edital 80257355000108-1-000549/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Medicamentos"
   Edital: https://pncp.gov.br/app/editais/80257355000108/2026/549
-
-[AVISO] O edital 05816630000152-1-009127/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "COPO"
-  Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9127
-
-[AVISO] O edital 13937065000100-1-001222/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "BANNER"
-  Edital: https://pncp.gov.br/app/editais/13937065000100/2026/1222
-
-[AVISO] O edital 05816630000152-1-009141/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "ALTEPLASE"
-  Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9141
-
-[AVISO] O edital 13420302000160-1-000024/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "alcool"
-  Edital: https://pncp.gov.br/app/editais/13420302000160/2026/24
-
-[AVISO] O edital 05816630000152-1-009135/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "TENECTEPLASE"
-  Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9135
-
-[AVISO] O edital 05816630000152-1-009157/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "ESPARADRAPO"
-  Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9157
-
-[AVISO] O edital 05816630000152-1-009199/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "CURATIVO SWAB"
-  Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9199
-
-[AVISO] O edital 00401376000108-1-000094/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "CAFÉ"
-  Edital: https://pncp.gov.br/app/editais/00401376000108/2026/94
-
-[AVISO] O edital 05816630000152-1-009140/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "LUVA E TOUCA"
-  Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9140
-
-[AVISO] O edital 13574983000111-1-000065/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "Disco Rigido"
-  Edital: https://pncp.gov.br/app/editais/13574983000111/2026/65
-
-[AVISO] O edital 05816630000152-1-009200/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "KIT PAM"
-  Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9200
-
-[AVISO] O edital 33457634000127-1-001287/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "Gelo"
-  Edital: https://pncp.gov.br/app/editais/33457634000127/2026/1287
 
 [AVISO] O edital 88818299000137-1-000321/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "IRRIGAÇÃO"
@@ -189,10 +130,6 @@ Encontrados 0 erro(s), 5 suspeita(s) e 76 aviso(s).
   Evidência: objeto declarado: "SERVIÇOS"
   Edital: https://pncp.gov.br/app/editais/88349238000178/2026/273
 
-[AVISO] O edital 67995027000132-1-000508/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "Marmitex"
-  Edital: https://pncp.gov.br/app/editais/67995027000132/2026/508
-
 [AVISO] O edital 94706033000103-1-000211/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "COMBUSTÍVEL"
   Edital: https://pncp.gov.br/app/editais/94706033000103/2026/211
@@ -204,22 +141,6 @@ Encontrados 0 erro(s), 5 suspeita(s) e 76 aviso(s).
 [AVISO] O edital 10572022000180-1-000777/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Medicamentos"
   Edital: https://pncp.gov.br/app/editais/10572022000180/2026/777
-
-[AVISO] O edital 05816630000152-1-009190/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "MINOXIDIL 5MG"
-  Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9190
-
-[AVISO] O edital 13937065000100-1-001225/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "CLASSIFICADOR"
-  Edital: https://pncp.gov.br/app/editais/13937065000100/2026/1225
-
-[AVISO] O edital 05816630000152-1-009222/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "TIRA REAGENTE"
-  Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9222
-
-[AVISO] O edital 33457634000127-1-001293/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "MATERIAL"
-  Edital: https://pncp.gov.br/app/editais/33457634000127/2026/1293
 
 [AVISO] O edital 39467292000102-1-000100/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "3 Imóveis"
@@ -317,14 +238,6 @@ Encontrados 0 erro(s), 5 suspeita(s) e 76 aviso(s).
 [AVISO] O edital 01298975000100-1-000233/2025 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "CREDENCIAMENTO"
   Edital: https://pncp.gov.br/app/editais/01298975000100/2025/233
-
-[AVISO] O edital 17503475000101-1-000257/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "REAGENTES"
-  Edital: https://pncp.gov.br/app/editais/17503475000101/2026/257
-
-[AVISO] O edital 17503475000101-1-000264/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "REAGENTES"
-  Edital: https://pncp.gov.br/app/editais/17503475000101/2026/264
 
 [AVISO] O edital 13595251000108-1-000081/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Obras comuns"
