@@ -3422,6 +3422,10 @@
   },
   {
    "uf": "PA",
+   "slug": "conceicao-do-araguaia"
+  },
+  {
+   "uf": "PA",
    "slug": "itaituba"
   },
   {
@@ -3579,6 +3583,10 @@
   {
    "uf": "PB",
    "slug": "mari"
+  },
+  {
+   "uf": "PB",
+   "slug": "ouro-velho"
   },
   {
    "uf": "PB",
@@ -5238,6 +5246,10 @@
   },
   {
    "uf": "RO",
+   "slug": "nova-uniao"
+  },
+  {
+   "uf": "RO",
    "slug": "ouro-preto-do-oeste"
   },
   {
@@ -6411,6 +6423,10 @@
   {
    "uf": "SE",
    "slug": "caninde-de-sao-francisco"
+  },
+  {
+   "uf": "SE",
+   "slug": "capela"
   },
   {
    "uf": "SE",
@@ -7727,6 +7743,10 @@
   {
    "uf": "TO",
    "slug": "parana"
+  },
+  {
+   "uf": "TO",
+   "slug": "pau-d-arco"
   },
   {
    "uf": "TO",

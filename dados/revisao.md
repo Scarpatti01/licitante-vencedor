@@ -1,78 +1,22 @@
 # Revisão da coleta
 
 ```
-Revisão dos dados — 19114 editais coletados em 2026-12-04T06:23:12.976Z.
+Revisão dos dados — 18814 editais coletados em 2026-12-05T12:38:09.850Z.
 
 ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 21 foram coletadas por inteiro, 6 ficaram parciais e 0 não trouxeram nada.
 
   Completas (representadas por inteiro nos números abaixo): AC, AL, AM, AP, CE, DF, ES, GO, MA, MS, MT, PA, PB, PE, PI, RJ, RN, RO, RR, SE, TO
   Parciais (o que entrou ANTES da interrupção está nos números abaixo; o restante da UF, não):
-    BA: 1350 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
-    MG: 1250 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
-    PR: 1600 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
-    RS: 1550 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
+    BA: 1300 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
+    MG: 1300 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
+    PR: 1550 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
+    RS: 1400 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
     SC: 1450 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
-    SP: 1450 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
+    SP: 1400 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
 
-  Os 19114 editais revisados vêm de AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO.
+  Os 18814 editais revisados vêm de AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO.
 
-Encontrados 0 erro(s), 5 suspeita(s) e 54 aviso(s).
-
-[AVISO] O edital 01740422000166-1-000156/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "COPO TERMICO"
-  Edital: https://pncp.gov.br/app/editais/01740422000166/2026/156
-
-[AVISO] O edital 09945742000164-1-000080/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "PEN DRIVE 16GB"
-  Edital: https://pncp.gov.br/app/editais/09945742000164/2026/80
-
-[AVISO] O edital 00394445000101-1-000306/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "conforme TR"
-  Edital: https://pncp.gov.br/app/editais/00394445000101/2026/306
-
-[AVISO] O edital 46374500000194-1-009683/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "Conforme TR"
-  Edital: https://pncp.gov.br/app/editais/46374500000194/2026/9683
-
-[AVISO] O edital 46362927000172-1-000900/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "AGUA"
-  Edital: https://pncp.gov.br/app/editais/46362927000172/2026/900
-
-[AVISO] O edital 19843929000100-1-000829/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "Medicamentos"
-  Edital: https://pncp.gov.br/app/editais/19843929000100/2026/829
-
-[AVISO] O edital 63025530000104-1-000034/2027 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "DFD 32/2026"
-  Edital: https://pncp.gov.br/app/editais/63025530000104/2027/34
-
-[AVISO] O edital 24082016000159-1-000752/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "COLÇÕES"
-  Edital: https://pncp.gov.br/app/editais/24082016000159/2026/752
-
-[AVISO] O edital 02931604000187-1-000397/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "Obras comuns"
-  Edital: https://pncp.gov.br/app/editais/02931604000187/2026/397
-
-[AVISO] O edital 14485841000140-1-003090/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "CORETINA DE AR"
-  Edital: https://pncp.gov.br/app/editais/14485841000140/2026/3090
-
-[AVISO] O edital 05816630000152-1-009097/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "REFLETORES"
-  Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9097
-
-[AVISO] O edital 05816630000152-1-009094/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "TIRA REAGENTE"
-  Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9094
-
-[AVISO] O edital 37622313000191-1-000022/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "reserva"
-  Edital: https://pncp.gov.br/app/editais/37622313000191/2026/22
-
-[AVISO] O edital 05816630000152-1-009092/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "MEDICAMENTOS"
-  Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9092
+Encontrados 0 erro(s), 6 suspeita(s) e 42 aviso(s).
 
 [AVISO] O edital 03277610000125-1-000646/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Fio de sutura"
@@ -130,6 +74,10 @@ Encontrados 0 erro(s), 5 suspeita(s) e 54 aviso(s).
   Evidência: objeto declarado: "SERVIÇOS"
   Edital: https://pncp.gov.br/app/editais/88349238000178/2026/273
 
+[AVISO] O edital 67995027000132-1-000508/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "Marmitex"
+  Edital: https://pncp.gov.br/app/editais/67995027000132/2026/508
+
 [AVISO] O edital 94706033000103-1-000211/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "COMBUSTÍVEL"
   Edital: https://pncp.gov.br/app/editais/94706033000103/2026/211
@@ -168,7 +116,7 @@ Encontrados 0 erro(s), 5 suspeita(s) e 54 aviso(s).
   Edital: https://pncp.gov.br/app/editais/76995422000106/2026/166
 
 [SUSPEITA] No edital 07954480000179-1-025660/2026, do órgão ESTADO DO CEARA, o valor estimado parece incoerente — possivelmente erro de digitação na fonte.
-  Evidência: valor declarado R$ 24.253.929.260,71, contra máximo de R$ 7.592.989.827,96 entre os demais Concorrência - Presencial deste conjunto
+  Evidência: valor declarado R$ 24.253.929.260,71, contra máximo de R$ 13.652.005.167,54 entre os demais Concorrência - Presencial deste conjunto
   Hipótese: Mais de uma correção de escala é compatível com a faixa observada em Concorrência - Presencial (dividido por 10 daria R$ 2.425.392.926,07; dividido por 100 daria R$ 242.539.292,61; dividido por 1.000 daria R$ 24.253.929,26; dividido por 10.000 daria R$ 2.425.392,93). **Não é possível determinar qual seria o valor correto** a partir do dado disponível.
   Edital: https://pncp.gov.br/app/editais/07954480000179/2026/25660
 
@@ -213,6 +161,11 @@ Encontrados 0 erro(s), 5 suspeita(s) e 54 aviso(s).
   Evidência: objeto declarado: "Obras comuns"
   Edital: https://pncp.gov.br/app/editais/13595251000108/2026/74
 
+[SUSPEITA] No edital 06553481000300-1-000033/2026, do órgão ESTADO DO PIAUI, o valor estimado parece incoerente — possivelmente erro de digitação na fonte.
+  Evidência: valor declarado R$ 16.000.001.325,00, contra máximo de R$ 2.410.340.000,00 entre os demais Pregão - Eletrônico deste conjunto
+  Hipótese: Mais de uma correção de escala é compatível com a faixa observada em Pregão - Eletrônico (dividido por 10 daria R$ 1.600.000.132,50; dividido por 100 daria R$ 160.000.013,25; dividido por 1.000 daria R$ 16.000.001,33; dividido por 10.000 daria R$ 1.600.000,13). **Não é possível determinar qual seria o valor correto** a partir do dado disponível.
+  Edital: https://pncp.gov.br/app/editais/06553481000300/2026/33
+
 [AVISO] O edital 02931604000187-1-000402/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Obras comuns"
   Edital: https://pncp.gov.br/app/editais/02931604000187/2026/402
@@ -238,6 +191,10 @@ Encontrados 0 erro(s), 5 suspeita(s) e 54 aviso(s).
 [AVISO] O edital 01298975000100-1-000233/2025 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "CREDENCIAMENTO"
   Edital: https://pncp.gov.br/app/editais/01298975000100/2025/233
+
+[AVISO] O edital 17503475000101-1-000257/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "REAGENTES"
+  Edital: https://pncp.gov.br/app/editais/17503475000101/2026/257
 
 [AVISO] O edital 13595251000108-1-000081/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Obras comuns"
