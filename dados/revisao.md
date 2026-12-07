@@ -1,22 +1,18 @@
 # Revisão da coleta
 
 ```
-Revisão dos dados — 23892 editais coletados em 2026-12-07T14:13:44.545Z.
+Revisão dos dados — 23637 editais coletados em 2026-12-07T17:36:14.916Z.
 
 ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 25 foram coletadas por inteiro, 2 ficaram parciais e 0 não trouxeram nada.
 
   Completas (representadas por inteiro nos números abaixo): AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, TO
   Parciais (o que entrou ANTES da interrupção está nos números abaixo; o restante da UF, não):
-    MG: 2600 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
-    SP: 2700 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
+    MG: 2200 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
+    SP: 2950 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
 
-  Os 23892 editais revisados vêm de AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO.
+  Os 23637 editais revisados vêm de AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO.
 
-Encontrados 0 erro(s), 6 suspeita(s) e 80 aviso(s).
-
-[AVISO] O edital 05816630000152-1-009141/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "ALTEPLASE"
-  Edital: https://pncp.gov.br/app/editais/05816630000152/2026/9141
+Encontrados 0 erro(s), 6 suspeita(s) e 78 aviso(s).
 
 [AVISO] O edital 13420302000160-1-000024/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "alcool"
@@ -53,10 +49,6 @@ Encontrados 0 erro(s), 6 suspeita(s) e 80 aviso(s).
 [AVISO] O edital 33457634000127-1-001287/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Gelo"
   Edital: https://pncp.gov.br/app/editais/33457634000127/2026/1287
-
-[AVISO] O edital 15126437000305-1-004948/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "SSD M2 NVME"
-  Edital: https://pncp.gov.br/app/editais/15126437000305/2026/4948
 
 [AVISO] O edital 88818299000137-1-000321/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "IRRIGAÇÃO"
