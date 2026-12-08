@@ -1170,6 +1170,10 @@
   },
   {
    "uf": "ES",
+   "slug": "sao-roque-do-canaa"
+  },
+  {
+   "uf": "ES",
    "slug": "serra"
   },
   {
@@ -1803,6 +1807,10 @@
   {
    "uf": "MA",
    "slug": "codo"
+  },
+  {
+   "uf": "MA",
+   "slug": "icatu"
   },
   {
    "uf": "MA",
@@ -5147,6 +5155,10 @@
   {
    "uf": "RN",
    "slug": "natal"
+  },
+  {
+   "uf": "RN",
+   "slug": "nisia-floresta"
   },
   {
    "uf": "RN",
