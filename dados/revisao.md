@@ -1,19 +1,18 @@
 # Revisão da coleta
 
 ```
-Revisão dos dados — 21700 editais coletados em 2026-12-09T17:22:21.795Z.
+Revisão dos dados — 22415 editais coletados em 2026-12-09T19:28:32.756Z.
 
-ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 24 foram coletadas por inteiro, 3 ficaram parciais e 0 não trouxeram nada.
+ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 25 foram coletadas por inteiro, 2 ficaram parciais e 0 não trouxeram nada.
 
-  Completas (representadas por inteiro nos números abaixo): AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, SC, SE, TO
+  Completas (representadas por inteiro nos números abaixo): AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, TO
   Parciais (o que entrou ANTES da interrupção está nos números abaixo; o restante da UF, não):
-    MG: 1950 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
-    RS: 2050 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
-    SP: 2100 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
+    MG: 2300 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
+    SP: 2300 editais coletados, interrompida — orçamento de tempo esgotado durante a consulta (último erro: The operation was aborted due to timeout)
 
-  Os 21700 editais revisados vêm de AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO.
+  Os 22415 editais revisados vêm de AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO.
 
-Encontrados 0 erro(s), 6 suspeita(s) e 51 aviso(s).
+Encontrados 0 erro(s), 6 suspeita(s) e 57 aviso(s).
 
 [AVISO] O edital 17963083000117-1-000082/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "s"
@@ -76,6 +75,10 @@ Encontrados 0 erro(s), 6 suspeita(s) e 51 aviso(s).
 [AVISO] O edital 63025530000104-1-004753/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Álcool etílico"
   Edital: https://pncp.gov.br/app/editais/63025530000104/2026/4753
+
+[AVISO] O edital 60747318000162-1-001672/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "SONDAS"
+  Edital: https://pncp.gov.br/app/editais/60747318000162/2026/1672
 
 [AVISO] O edital 49269251000165-1-000057/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "1 Imóvel"
@@ -146,6 +149,10 @@ Encontrados 0 erro(s), 6 suspeita(s) e 51 aviso(s).
   Evidência: objeto declarado: "1 Imóvel"
   Edital: https://pncp.gov.br/app/editais/49269251000165/2026/58
 
+[AVISO] O edital 08046438000112-1-000016/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "MAQUINA"
+  Edital: https://pncp.gov.br/app/editais/08046438000112/2026/16
+
 [AVISO] O edital 04214401000103-1-000397/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "COMBUSTÍVEIS"
   Edital: https://pncp.gov.br/app/editais/04214401000103/2026/397
@@ -182,10 +189,18 @@ Encontrados 0 erro(s), 6 suspeita(s) e 51 aviso(s).
   Evidência: objeto declarado: "Serviço"
   Edital: https://pncp.gov.br/app/editais/88067780000138/2026/161
 
+[AVISO] O edital 88818299000137-1-000435/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "PEDRAS"
+  Edital: https://pncp.gov.br/app/editais/88818299000137/2026/435
+
 [SUSPEITA] No edital 06553481000300-1-000033/2026, do órgão ESTADO DO PIAUI, o valor estimado parece incoerente — possivelmente erro de digitação na fonte.
   Evidência: valor declarado R$ 16.000.001.325,00, contra máximo de R$ 2.410.340.000,00 entre os demais Pregão - Eletrônico deste conjunto
   Hipótese: Mais de uma correção de escala é compatível com a faixa observada em Pregão - Eletrônico (dividido por 10 daria R$ 1.600.000.132,50; dividido por 100 daria R$ 160.000.013,25; dividido por 1.000 daria R$ 16.000.001,33; dividido por 10.000 daria R$ 1.600.000,13). **Não é possível determinar qual seria o valor correto** a partir do dado disponível.
   Edital: https://pncp.gov.br/app/editais/06553481000300/2026/33
+
+[AVISO] O edital 94577632000166-1-000221/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "MEDICAMENTOS"
+  Edital: https://pncp.gov.br/app/editais/94577632000166/2026/221
 
 [AVISO] O edital 02931604000187-1-000402/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Obras comuns"
@@ -194,6 +209,14 @@ Encontrados 0 erro(s), 6 suspeita(s) e 51 aviso(s).
 [AVISO] O edital 87843819000107-1-001851/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "CONTRATAÇÃO"
   Edital: https://pncp.gov.br/app/editais/87843819000107/2026/1851
+
+[AVISO] O edital 88067780000138-1-000163/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "MATERIAL"
+  Edital: https://pncp.gov.br/app/editais/88067780000138/2026/163
+
+[AVISO] O edital 94706033000103-1-000222/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "MEIAS"
+  Edital: https://pncp.gov.br/app/editais/94706033000103/2026/222
 
 [SUSPEITA] No edital 04246653000106-1-000005/2026, do órgão FUNDO DE ASSISTENCIA SOCIAL DA POLICIA MILITAR, o valor estimado parece incoerente — possivelmente erro de digitação na fonte.
   Evidência: valor declarado R$ 3.900.000.000,00, contra máximo de R$ 10.418.282.688,00 entre os demais Credenciamento deste conjunto
