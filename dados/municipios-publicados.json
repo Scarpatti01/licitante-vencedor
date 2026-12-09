@@ -25,6 +25,10 @@
    "slug": "sena-madureira"
   },
   {
+   "uf": "AC",
+   "slug": "tarauaca"
+  },
+  {
    "uf": "AL",
    "slug": "arapiraca"
   },
@@ -295,6 +299,10 @@
   {
    "uf": "BA",
    "slug": "formosa-do-rio-preto"
+  },
+  {
+   "uf": "BA",
+   "slug": "gloria"
   },
   {
    "uf": "BA",
@@ -991,6 +999,10 @@
   {
    "uf": "DF",
    "slug": "brasilia"
+  },
+  {
+   "uf": "ES",
+   "slug": "afonso-claudio"
   },
   {
    "uf": "ES",
@@ -3378,6 +3390,10 @@
   },
   {
    "uf": "PA",
+   "slug": "alenquer"
+  },
+  {
+   "uf": "PA",
    "slug": "almeirim"
   },
   {
@@ -4882,6 +4898,10 @@
   },
   {
    "uf": "RJ",
+   "slug": "cordeiro"
+  },
+  {
+   "uf": "RJ",
    "slug": "duque-de-caxias"
   },
   {
@@ -5171,6 +5191,10 @@
   {
    "uf": "RN",
    "slug": "pau-dos-ferros"
+  },
+  {
+   "uf": "RN",
+   "slug": "pedro-avelino"
   },
   {
    "uf": "RN",
@@ -5991,6 +6015,10 @@
   {
    "uf": "SC",
    "slug": "dionisio-cerqueira"
+  },
+  {
+   "uf": "SC",
+   "slug": "dona-emma"
   },
   {
    "uf": "SC",
@@ -7767,6 +7795,10 @@
   {
    "uf": "TO",
    "slug": "palmeirante"
+  },
+  {
+   "uf": "TO",
+   "slug": "palmeiropolis"
   },
   {
    "uf": "TO",
