@@ -1338,6 +1338,10 @@
   },
   {
    "uf": "GO",
+   "slug": "campos-belos"
+  },
+  {
+   "uf": "GO",
    "slug": "catalao"
   },
   {
@@ -2411,6 +2415,10 @@
   {
    "uf": "MG",
    "slug": "jacinto"
+  },
+  {
+   "uf": "MG",
+   "slug": "jacui"
   },
   {
    "uf": "MG",
@@ -3662,6 +3670,10 @@
   },
   {
    "uf": "PB",
+   "slug": "uirauna"
+  },
+  {
+   "uf": "PB",
    "slug": "umbuzeiro"
   },
   {
@@ -4587,6 +4599,10 @@
   {
    "uf": "PR",
    "slug": "paulo-frontin"
+  },
+  {
+   "uf": "PR",
+   "slug": "perobal"
   },
   {
    "uf": "PR",
@@ -6266,6 +6282,10 @@
   },
   {
    "uf": "SC",
+   "slug": "piratuba"
+  },
+  {
+   "uf": "SC",
    "slug": "planalto-alegre"
   },
   {
@@ -6662,6 +6682,10 @@
   },
   {
    "uf": "SP",
+   "slug": "avanhandava"
+  },
+  {
+   "uf": "SP",
    "slug": "avare"
   },
   {
@@ -6963,6 +6987,10 @@
   {
    "uf": "SP",
    "slug": "ibiuna"
+  },
+  {
+   "uf": "SP",
+   "slug": "icem"
   },
   {
    "uf": "SP",
