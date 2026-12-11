@@ -482,6 +482,10 @@
   },
   {
    "uf": "BA",
+   "slug": "santo-amaro"
+  },
+  {
+   "uf": "BA",
    "slug": "santo-antonio-de-jesus"
   },
   {
@@ -818,6 +822,10 @@
   },
   {
    "uf": "CE",
+   "slug": "mauriti"
+  },
+  {
+   "uf": "CE",
    "slug": "milagres"
   },
   {
@@ -891,6 +899,10 @@
   {
    "uf": "CE",
    "slug": "pires-ferreira"
+  },
+  {
+   "uf": "CE",
+   "slug": "poranga"
   },
   {
    "uf": "CE",
@@ -2203,6 +2215,10 @@
   {
    "uf": "MG",
    "slug": "coronel-fabriciano"
+  },
+  {
+   "uf": "MG",
+   "slug": "corrego-fundo"
   },
   {
    "uf": "MG",
@@ -3574,6 +3590,10 @@
   },
   {
    "uf": "PB",
+   "slug": "alagoa-grande"
+  },
+  {
+   "uf": "PB",
    "slug": "areia"
   },
   {
@@ -3727,6 +3747,10 @@
   {
    "uf": "PE",
    "slug": "cabo-de-santo-agostinho"
+  },
+  {
+   "uf": "PE",
+   "slug": "cabrobo"
   },
   {
    "uf": "PE",
@@ -4047,6 +4071,10 @@
   {
    "uf": "PI",
    "slug": "campinas-do-piaui"
+  },
+  {
+   "uf": "PI",
+   "slug": "campo-maior"
   },
   {
    "uf": "PI",
@@ -5159,6 +5187,10 @@
   {
    "uf": "RN",
    "slug": "goianinha"
+  },
+  {
+   "uf": "RN",
+   "slug": "ipanguacu"
   },
   {
    "uf": "RN",
@@ -7303,6 +7335,10 @@
   {
    "uf": "SP",
    "slug": "paraguacu-paulista"
+  },
+  {
+   "uf": "SP",
+   "slug": "paraibuna"
   },
   {
    "uf": "SP",
