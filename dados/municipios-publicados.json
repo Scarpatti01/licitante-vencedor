@@ -3366,6 +3366,10 @@
   },
   {
    "uf": "MT",
+   "slug": "nova-ubirata"
+  },
+  {
+   "uf": "MT",
    "slug": "peixoto-de-azevedo"
   },
   {
@@ -3499,6 +3503,10 @@
   {
    "uf": "PA",
    "slug": "marituba"
+  },
+  {
+   "uf": "PA",
+   "slug": "mocajuba"
   },
   {
    "uf": "PA",
@@ -4362,6 +4370,10 @@
   },
   {
    "uf": "PR",
+   "slug": "guaporema"
+  },
+  {
+   "uf": "PR",
    "slug": "guaraci"
   },
   {
@@ -4955,6 +4967,10 @@
   {
    "uf": "RJ",
    "slug": "guapimirim"
+  },
+  {
+   "uf": "RJ",
+   "slug": "iguaba-grande"
   },
   {
    "uf": "RJ",
