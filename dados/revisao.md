@@ -1,9 +1,18 @@
 # Revisão da coleta
 
 ```
-Revisão dos dados — 26445 editais coletados em 2026-12-12T18:56:23.333Z.
+Revisão dos dados — 25606 editais coletados em 2026-12-12T21:05:26.545Z.
 
-Encontrados 0 erro(s), 4 suspeita(s) e 97 aviso(s).
+ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 25 foram coletadas por inteiro, 0 ficaram parciais e 2 não trouxeram nada.
+
+  Completas (representadas por inteiro nos números abaixo): AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PB, PE, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO
+  Sem coleta (nenhum edital; NÃO estão representadas nos números abaixo):
+    PA: não coletada nesta rodada
+    PI: não coletada nesta rodada
+
+  Os 25606 editais revisados vêm de AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PB, PE, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO.
+
+Encontrados 0 erro(s), 2 suspeita(s) e 96 aviso(s).
 
 [AVISO] O edital 15126437000305-1-004861/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "SSD M2 NVME"
@@ -209,11 +218,6 @@ Encontrados 0 erro(s), 4 suspeita(s) e 97 aviso(s).
   Evidência: objeto declarado: "PEDRAS"
   Edital: https://pncp.gov.br/app/editais/88818299000137/2026/435
 
-[SUSPEITA] No edital 06553481000300-1-000033/2026, do órgão ESTADO DO PIAUI, o valor estimado parece incoerente — possivelmente erro de digitação na fonte.
-  Evidência: valor declarado R$ 16.000.001.325,00, contra máximo de R$ 11.121.040.000,00 entre os demais Pregão - Eletrônico deste conjunto
-  Hipótese: Mais de uma correção de escala é compatível com a faixa observada em Pregão - Eletrônico (dividido por 10 daria R$ 1.600.000.132,50; dividido por 100 daria R$ 160.000.013,25; dividido por 1.000 daria R$ 16.000.001,33; dividido por 10.000 daria R$ 1.600.000,13). **Não é possível determinar qual seria o valor correto** a partir do dado disponível.
-  Edital: https://pncp.gov.br/app/editais/06553481000300/2026/33
-
 [AVISO] O edital 94577632000166-1-000221/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "MEDICAMENTOS"
   Edital: https://pncp.gov.br/app/editais/94577632000166/2026/221
@@ -258,11 +262,6 @@ Encontrados 0 erro(s), 4 suspeita(s) e 97 aviso(s).
   Evidência: objeto declarado: "MEDICAMENTOS"
   Edital: https://pncp.gov.br/app/editais/24082016000159/2026/788
 
-[SUSPEITA] No edital 04246653000106-1-000005/2026, do órgão FUNDO DE ASSISTENCIA SOCIAL DA POLICIA MILITAR, o valor estimado parece incoerente — possivelmente erro de digitação na fonte.
-  Evidência: valor declarado R$ 3.900.000.000,00, contra máximo de R$ 10.418.282.688,00 entre os demais Credenciamento deste conjunto
-  Hipótese: Mais de uma correção de escala é compatível com a faixa observada em Credenciamento (dividido por 10 daria R$ 390.000.000,00; dividido por 100 daria R$ 39.000.000,00; dividido por 1.000 daria R$ 3.900.000,00; dividido por 10.000 daria R$ 390.000,00). **Não é possível determinar qual seria o valor correto** a partir do dado disponível.
-  Edital: https://pncp.gov.br/app/editais/04246653000106/2026/5
-
 [AVISO] O edital 13927801000300-1-000202/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Café"
   Edital: https://pncp.gov.br/app/editais/13927801000300/2026/202
@@ -298,10 +297,6 @@ Encontrados 0 erro(s), 4 suspeita(s) e 97 aviso(s).
 [AVISO] O edital 24082016000159-1-000780/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "FIOS-GUIA"
   Edital: https://pncp.gov.br/app/editais/24082016000159/2026/780
-
-[AVISO] O edital 09025418000128-1-000010/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "TERCEIRIZADO"
-  Edital: https://pncp.gov.br/app/editais/09025418000128/2026/10
 
 [AVISO] O edital 16695025000197-1-001470/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "persianas"
