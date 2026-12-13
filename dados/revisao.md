@@ -1,17 +1,9 @@
 # Revisão da coleta
 
 ```
-Revisão dos dados — 25976 editais coletados em 2026-12-13T18:28:21.074Z.
+Revisão dos dados — 26463 editais coletados em 2026-12-13T20:25:11.719Z.
 
-ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 26 foram coletadas por inteiro, 0 ficaram parciais e 1 não trouxe nada.
-
-  Completas (representadas por inteiro nos números abaixo): AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO
-  Sem coleta (nenhum edital; NÃO estão representadas nos números abaixo):
-    PA: não coletada nesta rodada
-
-  Os 25976 editais revisados vêm de AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP, TO.
-
-Encontrados 0 erro(s), 3 suspeita(s) e 96 aviso(s).
+Encontrados 0 erro(s), 4 suspeita(s) e 97 aviso(s).
 
 [AVISO] O edital 15126437000305-1-004861/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "SSD M2 NVME"
@@ -266,6 +258,11 @@ Encontrados 0 erro(s), 3 suspeita(s) e 96 aviso(s).
   Evidência: objeto declarado: "MEDICAMENTOS"
   Edital: https://pncp.gov.br/app/editais/24082016000159/2026/788
 
+[SUSPEITA] No edital 04246653000106-1-000005/2026, do órgão FUNDO DE ASSISTENCIA SOCIAL DA POLICIA MILITAR, o valor estimado parece incoerente — possivelmente erro de digitação na fonte.
+  Evidência: valor declarado R$ 3.900.000.000,00, contra máximo de R$ 10.418.282.688,00 entre os demais Credenciamento deste conjunto
+  Hipótese: Mais de uma correção de escala é compatível com a faixa observada em Credenciamento (dividido por 10 daria R$ 390.000.000,00; dividido por 100 daria R$ 39.000.000,00; dividido por 1.000 daria R$ 3.900.000,00; dividido por 10.000 daria R$ 390.000,00). **Não é possível determinar qual seria o valor correto** a partir do dado disponível.
+  Edital: https://pncp.gov.br/app/editais/04246653000106/2026/5
+
 [AVISO] O edital 13927801000300-1-000202/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Café"
   Edital: https://pncp.gov.br/app/editais/13927801000300/2026/202
@@ -301,6 +298,10 @@ Encontrados 0 erro(s), 3 suspeita(s) e 96 aviso(s).
 [AVISO] O edital 24082016000159-1-000780/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "FIOS-GUIA"
   Edital: https://pncp.gov.br/app/editais/24082016000159/2026/780
+
+[AVISO] O edital 09025418000128-1-000010/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "TERCEIRIZADO"
+  Edital: https://pncp.gov.br/app/editais/09025418000128/2026/10
 
 [AVISO] O edital 16695025000197-1-001470/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "persianas"
