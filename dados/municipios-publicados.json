@@ -2918,6 +2918,10 @@
   },
   {
    "uf": "MG",
+   "slug": "sao-pedro-do-suacui"
+  },
+  {
+   "uf": "MG",
    "slug": "sao-roque-de-minas"
   },
   {
@@ -3875,6 +3879,10 @@
   {
    "uf": "PE",
    "slug": "machados"
+  },
+  {
+   "uf": "PE",
+   "slug": "moreno"
   },
   {
    "uf": "PE",
@@ -5423,6 +5431,10 @@
   {
    "uf": "RR",
    "slug": "boa-vista"
+  },
+  {
+   "uf": "RR",
+   "slug": "canta"
   },
   {
    "uf": "RR",
