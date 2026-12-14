@@ -1,57 +1,17 @@
 # Revisão da coleta
 
 ```
-Revisão dos dados — 25380 editais coletados em 2026-12-14T20:01:32.179Z.
+Revisão dos dados — 23452 editais coletados em 2026-12-14T23:32:20.515Z.
 
-Encontrados 12 erro(s), 4 suspeita(s) e 93 aviso(s).
+ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 26 foram coletadas por inteiro, 0 ficaram parciais e 1 não trouxe nada.
 
-[ERRO] O edital 10565000000192-1-000972/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-14T16:59:00-03:00, coleta em 2026-12-14T20:01:32.179Z
-  Edital: https://pncp.gov.br/app/editais/10565000000192/2026/972
+  Completas (representadas por inteiro nos números abaixo): AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, RJ, RN, RO, RR, RS, SC, SE, SP, TO
+  Sem coleta (nenhum edital; NÃO estão representadas nos números abaixo):
+    PR: não coletada nesta rodada
 
-[ERRO] O edital 23555196000186-1-000260/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-14T17:00:00-03:00, coleta em 2026-12-14T20:01:32.179Z
-  Edital: https://pncp.gov.br/app/editais/23555196000186/2026/260
+  Os 23452 editais revisados vêm de AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, RJ, RN, RO, RR, RS, SC, SE, SP, TO.
 
-[ERRO] O edital 07438468000101-1-000041/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-14T17:00:00-03:00, coleta em 2026-12-14T20:01:32.179Z
-  Edital: https://pncp.gov.br/app/editais/07438468000101/2026/41
-
-[ERRO] O edital 07683188000169-1-000151/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-14T17:00:00-03:00, coleta em 2026-12-14T20:01:32.179Z
-  Edital: https://pncp.gov.br/app/editais/07683188000169/2026/151
-
-[ERRO] O edital 00119784000171-1-000001/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-14T17:00:00-03:00, coleta em 2026-12-14T20:01:32.179Z
-  Edital: https://pncp.gov.br/app/editais/00119784000171/2026/1
-
-[ERRO] O edital 01612323000107-1-000032/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-14T17:00:00-03:00, coleta em 2026-12-14T20:01:32.179Z
-  Edital: https://pncp.gov.br/app/editais/01612323000107/2026/32
-
-[ERRO] O edital 18650945000114-1-000054/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-14T17:00:00-03:00, coleta em 2026-12-14T20:01:32.179Z
-  Edital: https://pncp.gov.br/app/editais/18650945000114/2026/54
-
-[ERRO] O edital 75801738000157-1-000041/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-14T17:00:00-03:00, coleta em 2026-12-14T20:01:32.179Z
-  Edital: https://pncp.gov.br/app/editais/75801738000157/2026/41
-
-[ERRO] O edital 16595731000167-1-000033/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-14T17:00:00-03:00, coleta em 2026-12-14T20:01:32.179Z
-  Edital: https://pncp.gov.br/app/editais/16595731000167/2026/33
-
-[ERRO] O edital 46523122000163-1-000281/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-14T17:00:00-03:00, coleta em 2026-12-14T20:01:32.179Z
-  Edital: https://pncp.gov.br/app/editais/46523122000163/2026/281
-
-[ERRO] O edital 03060918000114-1-000001/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-14T17:00:00-03:00, coleta em 2026-12-14T20:01:32.179Z
-  Edital: https://pncp.gov.br/app/editais/03060918000114/2026/1
-
-[ERRO] O edital 02160863000151-1-000005/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-14T17:00:00-03:00, coleta em 2026-12-14T20:01:32.179Z
-  Edital: https://pncp.gov.br/app/editais/02160863000151/2026/5
+Encontrados 0 erro(s), 4 suspeita(s) e 95 aviso(s).
 
 [AVISO] O edital 87860763000190-1-000152/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "CESTA BÁSICA"
@@ -327,6 +287,14 @@ Encontrados 12 erro(s), 4 suspeita(s) e 93 aviso(s).
   Evidência: objeto declarado: "KIT ESCOLAR"
   Edital: https://pncp.gov.br/app/editais/46362927000172/2026/919
 
+[AVISO] O edital 46374500000194-1-010386/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "CONFORME TR"
+  Edital: https://pncp.gov.br/app/editais/46374500000194/2026/10386
+
+[AVISO] O edital 46374500000194-1-010388/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "CONFORME TR"
+  Edital: https://pncp.gov.br/app/editais/46374500000194/2026/10388
+
 [AVISO] O edital 24082016000159-1-000798/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "MEDICAMENTOS"
   Edital: https://pncp.gov.br/app/editais/24082016000159/2026/798
@@ -445,5 +413,5 @@ Encontrados 12 erro(s), 4 suspeita(s) e 93 aviso(s).
   Hipótese: Mais de uma correção de escala é compatível com a faixa observada em Concorrência - Presencial (dividido por 10 daria R$ 1.365.200.516,75; dividido por 100 daria R$ 136.520.051,68; dividido por 1.000 daria R$ 13.652.005,17; dividido por 10.000 daria R$ 1.365.200,52). **Não é possível determinar qual seria o valor correto** a partir do dado disponível.
   Edital: https://pncp.gov.br/app/editais/03353358000196/2027/2
 
-87% dos editais têm valor estimado informado pelo órgão; nos demais o campo veio vazio na fonte e nenhum valor foi estimado por nós.
+86% dos editais têm valor estimado informado pelo órgão; nos demais o campo veio vazio na fonte e nenhum valor foi estimado por nós.
 ```

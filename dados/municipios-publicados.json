@@ -2794,6 +2794,10 @@
   },
   {
    "uf": "MG",
+   "slug": "rio-casca"
+  },
+  {
+   "uf": "MG",
    "slug": "rio-piracicaba"
   },
   {
@@ -4111,6 +4115,10 @@
   {
    "uf": "PI",
    "slug": "massape-do-piaui"
+  },
+  {
+   "uf": "PI",
+   "slug": "oeiras"
   },
   {
    "uf": "PI",
