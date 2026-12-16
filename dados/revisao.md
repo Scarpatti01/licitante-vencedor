@@ -1,41 +1,20 @@
 # Revisão da coleta
 
 ```
-Revisão dos dados — 24487 editais coletados em 2026-12-16T01:36:29.902Z.
+Revisão dos dados — 20073 editais coletados em 2026-12-16T14:52:53.300Z.
 
-ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 26 foram coletadas por inteiro, 0 ficaram parciais e 1 não trouxe nada.
+ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 23 foram coletadas por inteiro, 0 ficaram parciais e 4 não trouxeram nada.
 
-  Completas (representadas por inteiro nos números abaixo): AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RR, RS, SC, SE, SP, TO
+  Completas (representadas por inteiro nos números abaixo): AC, AL, AM, AP, BA, CE, DF, ES, GO, MG, MS, MT, PA, PB, PE, PI, PR, RN, RO, RS, SE, SP, TO
   Sem coleta (nenhum edital; NÃO estão representadas nos números abaixo):
-    RO: não coletada nesta rodada
+    MA: não coletada nesta rodada
+    RJ: não coletada nesta rodada
+    RR: não coletada nesta rodada
+    SC: não coletada nesta rodada
 
-  Os 24487 editais revisados vêm de AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RR, RS, SC, SE, SP, TO.
+  Os 20073 editais revisados vêm de AC, AL, AM, AP, BA, CE, DF, ES, GO, MG, MS, MT, PA, PB, PE, PI, PR, RN, RO, RS, SE, SP, TO.
 
-Encontrados 0 erro(s), 4 suspeita(s) e 92 aviso(s).
-
-[AVISO] O edital 01179647000195-1-000413/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "EPI’S"
-  Edital: https://pncp.gov.br/app/editais/01179647000195/2026/413
-
-[AVISO] O edital 00394494000136-1-001508/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "Lanternas"
-  Edital: https://pncp.gov.br/app/editais/00394494000136/2026/1508
-
-[AVISO] O edital 16695025000197-1-001476/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "Bandeirão CME"
-  Edital: https://pncp.gov.br/app/editais/16695025000197/2026/1476
-
-[AVISO] O edital 18313833000178-1-000108/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "COMBUSTÍVEL"
-  Edital: https://pncp.gov.br/app/editais/18313833000178/2026/108
-
-[AVISO] O edital 63025530000104-1-000048/2027 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "407/2026"
-  Edital: https://pncp.gov.br/app/editais/63025530000104/2027/48
-
-[AVISO] O edital 05467476000150-1-000150/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "HEADSET"
-  Edital: https://pncp.gov.br/app/editais/05467476000150/2026/150
+Encontrados 0 erro(s), 3 suspeita(s) e 84 aviso(s).
 
 [AVISO] O edital 13221247000180-1-000053/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "estebilizador"
@@ -48,10 +27,6 @@ Encontrados 0 erro(s), 4 suspeita(s) e 92 aviso(s).
 [AVISO] O edital 49269251000165-1-000058/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "1 Imóvel"
   Edital: https://pncp.gov.br/app/editais/49269251000165/2026/58
-
-[AVISO] O edital 42498733000148-1-002427/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "ALCOOL"
-  Edital: https://pncp.gov.br/app/editais/42498733000148/2026/2427
 
 [AVISO] O edital 05816630000152-1-009507/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "SACO"
@@ -68,10 +43,6 @@ Encontrados 0 erro(s), 4 suspeita(s) e 92 aviso(s).
 [AVISO] O edital 08046438000112-1-000016/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "MAQUINA"
   Edital: https://pncp.gov.br/app/editais/08046438000112/2026/16
-
-[AVISO] O edital 00394452000103-1-026202/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "Neocate 400g"
-  Edital: https://pncp.gov.br/app/editais/00394452000103/2026/26202
 
 [AVISO] O edital 04214401000103-1-000397/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "COMBUSTÍVEIS"
@@ -109,9 +80,9 @@ Encontrados 0 erro(s), 4 suspeita(s) e 92 aviso(s).
   Evidência: objeto declarado: "Buffet"
   Edital: https://pncp.gov.br/app/editais/13927801000300/2026/200
 
-[AVISO] O edital 01704460000163-1-000022/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "Notebook"
-  Edital: https://pncp.gov.br/app/editais/01704460000163/2026/22
+[AVISO] O edital 00402552000126-1-000781/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "Geladeira."
+  Edital: https://pncp.gov.br/app/editais/00402552000126/2026/781
 
 [AVISO] O edital 92454776000108-1-000151/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "COMBUSTÍVEIS"
@@ -282,11 +253,6 @@ Encontrados 0 erro(s), 4 suspeita(s) e 92 aviso(s).
 [AVISO] O edital 46374500000194-1-010367/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "FILTRO PRIMING"
   Edital: https://pncp.gov.br/app/editais/46374500000194/2026/10367
-
-[SUSPEITA] No edital 28741080000155-1-000003/2026, do órgão MUNICIPIO DE ITABORAI, o valor estimado parece incoerente — possivelmente erro de digitação na fonte.
-  Evidência: valor declarado R$ 7.871.553.320,00, contra máximo de R$ 10.418.282.688,00 entre os demais Credenciamento deste conjunto
-  Hipótese: Mais de uma correção de escala é compatível com a faixa observada em Credenciamento (dividido por 10 daria R$ 787.155.332,00; dividido por 100 daria R$ 78.715.533,20; dividido por 1.000 daria R$ 7.871.553,32; dividido por 10.000 daria R$ 787.155,33). **Não é possível determinar qual seria o valor correto** a partir do dado disponível.
-  Edital: https://pncp.gov.br/app/editais/28741080000155/2026/3
 
 [AVISO] O edital 46374500000194-1-010364/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Aquisição"

@@ -3646,6 +3646,10 @@
   },
   {
    "uf": "PB",
+   "slug": "capim"
+  },
+  {
+   "uf": "PB",
    "slug": "cuite"
   },
   {
@@ -5295,6 +5299,10 @@
   {
    "uf": "RN",
    "slug": "pedro-avelino"
+  },
+  {
+   "uf": "RN",
+   "slug": "pendencias"
   },
   {
    "uf": "RN",
