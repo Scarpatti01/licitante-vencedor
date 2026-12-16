@@ -1,23 +1,25 @@
 # Revisão da coleta
 
 ```
-Revisão dos dados — 23412 editais coletados em 2026-12-15T23:49:56.930Z.
+Revisão dos dados — 24487 editais coletados em 2026-12-16T01:36:29.902Z.
 
-ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 24 foram coletadas por inteiro, 0 ficaram parciais e 3 não trouxeram nada.
+ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 26 foram coletadas por inteiro, 0 ficaram parciais e 1 não trouxe nada.
 
-  Completas (representadas por inteiro nos números abaixo): AC, AL, AM, AP, BA, CE, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RO, RR, RS, SC, SE, SP
+  Completas (representadas por inteiro nos números abaixo): AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RR, RS, SC, SE, SP, TO
   Sem coleta (nenhum edital; NÃO estão representadas nos números abaixo):
-    DF: não coletada nesta rodada
-    RN: não coletada nesta rodada
-    TO: não coletada nesta rodada
+    RO: não coletada nesta rodada
 
-  Os 23412 editais revisados vêm de AC, AL, AM, AP, BA, CE, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RO, RR, RS, SC, SE, SP.
+  Os 24487 editais revisados vêm de AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RR, RS, SC, SE, SP, TO.
 
-Encontrados 0 erro(s), 3 suspeita(s) e 91 aviso(s).
+Encontrados 0 erro(s), 4 suspeita(s) e 92 aviso(s).
 
 [AVISO] O edital 01179647000195-1-000413/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "EPI’S"
   Edital: https://pncp.gov.br/app/editais/01179647000195/2026/413
+
+[AVISO] O edital 00394494000136-1-001508/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "Lanternas"
+  Edital: https://pncp.gov.br/app/editais/00394494000136/2026/1508
 
 [AVISO] O edital 16695025000197-1-001476/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Bandeirão CME"
@@ -393,6 +395,11 @@ Encontrados 0 erro(s), 3 suspeita(s) e 91 aviso(s).
 [AVISO] O edital 00394502000144-1-001059/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Credenciamento"
   Edital: https://pncp.gov.br/app/editais/00394502000144/2026/1059
+
+[SUSPEITA] No edital 03353358000196-1-000002/2027, do órgão MINISTERIO DO DESENVOLVIMENTO REGIONAL, o valor estimado parece incoerente — possivelmente erro de digitação na fonte.
+  Evidência: valor declarado R$ 13.652.005.167,54, contra máximo de R$ 7.592.989.827,96 entre os demais Concorrência - Presencial deste conjunto
+  Hipótese: Mais de uma correção de escala é compatível com a faixa observada em Concorrência - Presencial (dividido por 10 daria R$ 1.365.200.516,75; dividido por 100 daria R$ 136.520.051,68; dividido por 1.000 daria R$ 13.652.005,17; dividido por 10.000 daria R$ 1.365.200,52). **Não é possível determinar qual seria o valor correto** a partir do dado disponível.
+  Edital: https://pncp.gov.br/app/editais/03353358000196/2027/2
 
 87% dos editais têm valor estimado informado pelo órgão; nos demais o campo veio vazio na fonte e nenhum valor foi estimado por nós.
 ```
