@@ -1502,6 +1502,10 @@
   },
   {
    "uf": "GO",
+   "slug": "itapirapua"
+  },
+  {
+   "uf": "GO",
    "slug": "itapuranga"
   },
   {
@@ -1843,6 +1847,10 @@
   {
    "uf": "MA",
    "slug": "imperatriz"
+  },
+  {
+   "uf": "MA",
+   "slug": "itapecuru-mirim"
   },
   {
    "uf": "MA",
@@ -2547,6 +2555,10 @@
   {
    "uf": "MG",
    "slug": "matozinhos"
+  },
+  {
+   "uf": "MG",
+   "slug": "merces"
   },
   {
    "uf": "MG",
@@ -6547,6 +6559,10 @@
   {
    "uf": "SC",
    "slug": "xanxere"
+  },
+  {
+   "uf": "SC",
+   "slug": "xavantina"
   },
   {
    "uf": "SE",
