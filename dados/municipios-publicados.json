@@ -2850,6 +2850,10 @@
   },
   {
    "uf": "MG",
+   "slug": "santa-cruz-do-escalvado"
+  },
+  {
+   "uf": "MG",
    "slug": "santa-luzia"
   },
   {
@@ -3611,6 +3615,10 @@
   {
    "uf": "PA",
    "slug": "trairao"
+  },
+  {
+   "uf": "PA",
+   "slug": "tucurui"
   },
   {
    "uf": "PA",
@@ -5930,6 +5938,10 @@
   },
   {
    "uf": "SC",
+   "slug": "anchieta"
+  },
+  {
+   "uf": "SC",
    "slug": "anita-garibaldi"
   },
   {
@@ -6274,6 +6286,10 @@
   },
   {
    "uf": "SC",
+   "slug": "laurentino"
+  },
+  {
+   "uf": "SC",
    "slug": "lauro-muller"
   },
   {
@@ -6379,6 +6395,10 @@
   {
    "uf": "SC",
    "slug": "pinhalzinho"
+  },
+  {
+   "uf": "SC",
+   "slug": "pinheiro-preto"
   },
   {
    "uf": "SC",
@@ -7979,6 +7999,10 @@
   {
    "uf": "TO",
    "slug": "santa-fe-do-araguaia"
+  },
+  {
+   "uf": "TO",
+   "slug": "santa-terezinha-do-tocantins"
   },
   {
    "uf": "TO",
