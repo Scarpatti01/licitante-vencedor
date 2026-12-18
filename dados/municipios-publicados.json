@@ -1502,6 +1502,10 @@
   },
   {
    "uf": "GO",
+   "slug": "itaja"
+  },
+  {
+   "uf": "GO",
    "slug": "itapirapua"
   },
   {
@@ -5194,6 +5198,10 @@
   },
   {
    "uf": "RJ",
+   "slug": "trajano-de-moraes"
+  },
+  {
+   "uf": "RJ",
    "slug": "tres-rios"
   },
   {
@@ -5423,6 +5431,10 @@
   {
    "uf": "RO",
    "slug": "nova-uniao"
+  },
+  {
+   "uf": "RO",
+   "slug": "novo-horizonte-do-oeste"
   },
   {
    "uf": "RO",
@@ -7911,6 +7923,10 @@
   {
    "uf": "TO",
    "slug": "esperantina"
+  },
+  {
+   "uf": "TO",
+   "slug": "figueiropolis"
   },
   {
    "uf": "TO",
