@@ -60,11 +60,51 @@ export function textoRico(texto: string): ReactNode[] {
   return nos;
 }
 
-export function Corpo({ blocos, origem }: { blocos: BlocoDeConteudo[]; origem: string }) {
+/**
+ * Onde o conteúdo do `meio` entra: antes do subtítulo mais perto da metade do
+ * artigo.
+ *
+ * Antes de um subtítulo, e não no meio de uma seção, para o bloco não cortar
+ * um raciocínio ao meio. E nunca encostado numa captura, antes ou depois: duas
+ * chamadas em seguida viram um muro de venda no meio do texto, que é o
+ * contrário do que a home passou a fazer em 20/12/2026.
+ *
+ * Sem subtítulo que sirva, devolve `null` e o artigo segue sem o bloco no
+ * meio. A guarda `corpo-meio.test.ts` confere que todo artigo publicado tem
+ * um lugar.
+ */
+export function posicaoDoMeio(blocos: readonly BlocoDeConteudo[]): number | null {
+  const metade = blocos.length / 2;
+  let melhor: number | null = null;
+
+  blocos.forEach((bloco, i) => {
+    if (bloco.tipo !== "subtitulo" || i === 0) return;
+    if (blocos[i - 1]?.tipo === "captura" || blocos[i + 1]?.tipo === "captura") return;
+    if (melhor === null || Math.abs(i - metade) < Math.abs(melhor - metade)) melhor = i;
+  });
+
+  return melhor;
+}
+
+export function Corpo({
+  blocos,
+  origem,
+  meio,
+}: {
+  blocos: BlocoDeConteudo[];
+  origem: string;
+  /** O que entra no meio do artigo; ver `posicaoDoMeio`. */
+  meio?: ReactNode;
+}) {
+  const posicao = meio ? posicaoDoMeio(blocos) : null;
+
   return (
     <div className="mt-10 space-y-6">
       {blocos.map((bloco, i) => (
-        <Fragment key={i}>{renderizar(bloco, origem, i)}</Fragment>
+        <Fragment key={i}>
+          {i === posicao ? meio : null}
+          {renderizar(bloco, origem, i)}
+        </Fragment>
       ))}
     </div>
   );

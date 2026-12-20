@@ -4,6 +4,7 @@ import { Citacao, Faq, Indice, P, RespostaDireta, Secao, Tabela } from "@/compon
 import { AutorBio } from "@/components/AutorBio";
 import { CabecalhoSite, Trilha } from "@/components/Navegacao";
 import { RodapeSite } from "@/components/RodapeSite";
+import { OfertaDoWorkbook } from "@/components/venda/OfertaDoWorkbook";
 import { CapturaAlerta } from "@/components/CapturaAlerta";
 import { artigosDoGuia } from "@/lib/blog";
 
@@ -326,6 +327,8 @@ export default function Legislacao() {
             </P>
           </Secao>
 
+          <OfertaDoWorkbook embutida />
+
           <Secao id="conferir" titulo="Como conferir o status de qualquer norma sozinho">
             <P>
               Este é o trecho que continua valendo depois que este guia
@@ -470,7 +473,7 @@ export default function Legislacao() {
         </p>
       </main>
 
-      <RodapeSite />
+      <RodapeSite oferta={false} />
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
     </div>

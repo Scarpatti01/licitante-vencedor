@@ -4,6 +4,7 @@ import { Faq, Indice, P, RespostaDireta, Secao, Tabela } from "@/components/Pros
 import { AutorBio } from "@/components/AutorBio";
 import { CabecalhoSite, Trilha } from "@/components/Navegacao";
 import { RodapeSite } from "@/components/RodapeSite";
+import { OfertaDoWorkbook } from "@/components/venda/OfertaDoWorkbook";
 import { CapturaAlerta } from "@/components/CapturaAlerta";
 import { MATERIAIS } from "@/lib/materiais";
 import { artigosDoGuia } from "@/lib/blog";
@@ -279,6 +280,8 @@ export default function Jurisprudencia() {
             </P>
           </Secao>
 
+          <OfertaDoWorkbook embutida />
+
           <Secao id="onde-consultar" titulo="Onde consultar, de graça">
             <P>
               Todo esse conteúdo é público. O portal do TCU tem busca aberta de
@@ -399,7 +402,7 @@ export default function Jurisprudencia() {
         </p>
       </main>
 
-      <RodapeSite />
+      <RodapeSite oferta={false} />
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
     </div>

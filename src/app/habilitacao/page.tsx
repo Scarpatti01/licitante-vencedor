@@ -4,6 +4,7 @@ import { Citacao, Faq, Indice, P, RespostaDireta, Secao, Tabela } from "@/compon
 import { AutorBio } from "@/components/AutorBio";
 import { CabecalhoSite, Trilha } from "@/components/Navegacao";
 import { RodapeSite } from "@/components/RodapeSite";
+import { OfertaDoWorkbook } from "@/components/venda/OfertaDoWorkbook";
 import { CapturaAlerta } from "@/components/CapturaAlerta";
 import { MATERIAIS } from "@/lib/materiais";
 import { artigosDoGuia } from "@/lib/blog";
@@ -369,6 +370,8 @@ export default function Habilitacao() {
             </P>
           </Secao>
 
+          <OfertaDoWorkbook embutida />
+
           <Secao id="amostra" titulo="Amostra e prova de conceito">
             <P>
               Quatro dos endereços que este site mantinha tratavam de amostra,
@@ -542,7 +545,7 @@ export default function Habilitacao() {
         </p>
       </main>
 
-      <RodapeSite />
+      <RodapeSite oferta={false} />
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
     </div>

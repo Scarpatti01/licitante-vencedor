@@ -4,6 +4,7 @@ import { Citacao, Faq, Indice, P, RespostaDireta, Secao, Tabela } from "@/compon
 import { AutorBio } from "@/components/AutorBio";
 import { CabecalhoSite, Trilha } from "@/components/Navegacao";
 import { RodapeSite } from "@/components/RodapeSite";
+import { OfertaDoWorkbook } from "@/components/venda/OfertaDoWorkbook";
 import { CapturaAlerta } from "@/components/CapturaAlerta";
 import { limitarDescricao } from "@/lib/seo/resultado-de-busca";
 import {
@@ -260,6 +261,8 @@ export default function Limites() {
             </P>
           </Secao>
 
+          <OfertaDoWorkbook embutida />
+
           <Secao
             id="fracionamento"
             titulo="O que o limite não autoriza: fracionar a despesa"
@@ -412,7 +415,7 @@ export default function Limites() {
         }}
       />
 
-      <RodapeSite />
+      <RodapeSite oferta={false} />
     </>
   );
 }

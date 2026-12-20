@@ -4,6 +4,7 @@ import { Faq, Indice, P, RespostaDireta, Secao, Tabela } from "@/components/Pros
 import { AutorBio } from "@/components/AutorBio";
 import { CabecalhoSite, Trilha } from "@/components/Navegacao";
 import { RodapeSite } from "@/components/RodapeSite";
+import { OfertaDoWorkbook } from "@/components/venda/OfertaDoWorkbook";
 import { CapturaAlerta } from "@/components/CapturaAlerta";
 import { artigosDoGuia } from "@/lib/blog";
 
@@ -372,6 +373,8 @@ export default function VenderParaOGoverno() {
             </P>
           </Secao>
 
+          <OfertaDoWorkbook embutida />
+
           <Secao id="disputa" titulo="O dia da disputa: como funciona o pregão eletrônico">
             <P>
               O pregão eletrônico é a modalidade em que a maior parte das
@@ -591,7 +594,7 @@ export default function VenderParaOGoverno() {
         </p>
       </main>
 
-      <RodapeSite />
+      <RodapeSite oferta={false} />
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
     </div>

@@ -5,6 +5,7 @@ import { ARTIGOS_PUBLICADOS, artigoPorSlug, artigosRelacionados } from "@/lib/bl
 import { GUIAS } from "@/lib/guias";
 import { CabecalhoSite, Trilha } from "@/components/Navegacao";
 import { RodapeSite } from "@/components/RodapeSite";
+import { OfertaDoWorkbook } from "@/components/venda/OfertaDoWorkbook";
 import { Corpo, ancora } from "@/components/blog/Corpo";
 import { CardAssinatura } from "@/components/CardAssinatura";
 import { ConviteAoWorkbook } from "@/components/ConviteAoWorkbook";
@@ -163,7 +164,16 @@ export default async function PaginaDoArtigo({
           </nav>
         ) : null}
 
-        <Corpo blocos={artigo.corpo} origem={`blog/${artigo.slug}`} />
+        {/*
+          O Workbook no meio do artigo, a pedido do dono em 20/12/2026, e não
+          mais no rodapé: quem chega ao meio de um texto sobre licitação está
+          no meio do problema que o Workbook resolve.
+        */}
+        <Corpo
+          blocos={artigo.corpo}
+          origem={`blog/${artigo.slug}`}
+          meio={<OfertaDoWorkbook embutida />}
+        />
 
         {artigo.faq.length > 0 ? (
           <section className="mt-16">
@@ -257,7 +267,7 @@ export default async function PaginaDoArtigo({
         </p>
       </main>
 
-      <RodapeSite />
+      <RodapeSite oferta={false} />
 
       <script
         type="application/ld+json"
