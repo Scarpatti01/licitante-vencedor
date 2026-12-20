@@ -18,6 +18,8 @@ import { DIAS_DE_TESTE } from "@/lib/assinatura/teste";
 import { Logo } from "@/components/Logo";
 import { VideoDoYoutube } from "@/components/VideoDoYoutube";
 import { OFERTA } from "@/lib/jornada/oferta";
+import { SEMANA_MEDIDA } from "@/lib/dominio/semana-medida";
+import { DiagnosticoDaRotina } from "@/components/DiagnosticoDaRotina";
 
 /** O vídeo abaixo do hero. Título conferido no oEmbed do YouTube em 12/10/2026. */
 const VIDEO_DA_HOME = {
@@ -40,21 +42,81 @@ const LIVRO_ENTREGA = [
   "Um glossário de 89 termos do edital, para a leitura não travar na primeira palavra que ninguém explicou",
 ];
 
-const PILARES = [
+/**
+ * Problema, no SPIN: os três lugares onde a licitação se perde antes da
+ * sessão. Cada um termina numa pergunta para o visitante, e não numa oferta.
+ */
+const ONDE_SE_PERDE = [
+  {
+    titulo: "No edital que você não viu",
+    texto: `Na semana que medimos, ${SEMANA_MEDIDA.percentualEmMenosDeOitoDias} dos editais encerraram em menos de oito dias. Quem olha o portal uma vez por semana chega tarde nessa fatia inteira, por melhor que seja o preço.`,
+    pergunta: "Quantos editais do seu ramo passaram assim no último mês?",
+  },
+  {
+    titulo: "No papel que venceu",
+    texto:
+      "Certidão vencida derruba a habilitação, e a proposta sai da disputa por um documento que custava uma tarde para renovar.",
+    pergunta: "Sem abrir a pasta, você sabe qual certidão da sua empresa vence primeiro?",
+  },
+  {
+    titulo: "No edital lido pela metade",
+    texto:
+      "A exigência que desclassifica costuma estar num anexo, longe do objeto. Ler tudo de todos não cabe na semana, e ler pela metade custa a disputa.",
+    pergunta: "Quanto tempo a sua equipe gastou lendo edital que não servia?",
+  },
+];
+
+/**
+ * A mesma semana, contada duas vezes. A coluna do depois só afirma o que o
+ * produto faz hoje, com o mesmo limite de plano dos textos de preço.
+ */
+const ANTES_E_DEPOIS = [
+  {
+    momento: "Segunda de manhã",
+    antes: "Abrir o PNCP, os portais estaduais e o grupo de mensagens, e torcer para não ter passado nada.",
+    depois: "Ler um e-mail com o que saiu para o seu ramo e a sua região desde o último dia útil.",
+  },
+  {
+    momento: "Triagem",
+    antes: "Abrir edital por edital para descobrir, na página dez, que o objeto não é seu.",
+    depois: "Cada edital chega com objeto, órgão, valor, prazo e nota de aderência. Você abre só os que merecem.",
+  },
+  {
+    momento: "Habilitação",
+    antes: "Descobrir na véspera que a certidão venceu.",
+    depois:
+      "Ver as exigências de habilitação ao lado dos documentos que a sua empresa declarou, nos planos Empresa e Consultoria.",
+  },
+  {
+    momento: "Proposta",
+    antes: "Montar a proposta em dois dias porque o edital chegou tarde.",
+    depois: "Começar no dia em que o edital foi publicado, com o prazo inteiro pela frente.",
+  },
+];
+
+/**
+ * A ponte, no método FAB: o que é, o que faz, o que a pessoa ganha. O "o que
+ * é" repete os pilares que estavam aqui até 20/12/2026, sem prometer nada
+ * além deles.
+ */
+const PONTE = [
   {
     titulo: "Triagem diária do PNCP",
-    texto:
-      "Varremos as publicações do Portal Nacional de Contratações Públicas e separamos o que serve para o seu CNAE, o seu porte e a sua região. O que não serve, você nem vê.",
+    e: "A varredura das publicações do Portal Nacional de Contratações Públicas em todos os dias úteis.",
+    faz: "Separa o que serve para o seu CNAE, o seu porte e a sua região. O que não serve, você nem vê.",
+    ganho: "Você fica sabendo no dia da publicação e tem o prazo inteiro para a proposta, e não o que sobrou dele.",
   },
   {
     titulo: "Checklist de habilitação",
-    texto:
-      "Nos planos Empresa e Consultoria, os editais analisados mostram exigências de habilitação e a comparação com os documentos declarados pela sua empresa. Confira validade e anexos antes de disputar.",
+    e: "Nos planos Empresa e Consultoria, as exigências de habilitação de cada edital analisado.",
+    faz: "Compara o que o edital pede com os documentos declarados pela sua empresa.",
+    ganho: "O papel vencido aparece antes da disputa, quando ainda dá tempo de renovar.",
   },
   {
     titulo: "Prazo e risco na frente",
-    texto:
-      "Data da sessão, tempo restante e os pontos do edital que mais desclassificam fornecedor. Em português, sem juridiquês.",
+    e: "Data da sessão, tempo restante e os pontos do edital que mais desclassificam fornecedor.",
+    faz: "Põe isso no topo de cada edital, em português e sem juridiquês.",
+    ganho: "Você decide em minutos se vale ler o edital inteiro, e quando lê, já sabe onde está o risco.",
   },
 ];
 
@@ -137,6 +199,15 @@ export default function Home() {
           O gradiente é pintado no CSS, e não pelo canvas: assim ele aparece no
           primeiro quadro, antes de qualquer JavaScript — e continua lá se o
           canvas nunca montar.
+
+          ## A home abre com uma pergunta, e não com o produto (20/12/2026)
+
+          Pedido do dono: o site estava comercial demais. A página passou a
+          seguir a ordem do SPIN Selling: Situação, Problema, Implicação e
+          Necessidade, e só então o produto. Por isso o hero não oferece preço:
+          o botão principal leva ao diagnóstico, e preço e teste aparecem no
+          fim, para quem já fez a conta da própria rotina. O preço continua a
+          um clique, no cabeçalho do bloco final e em /precos/.
         */}
         <section className="relative isolate overflow-hidden bg-[#030814] pb-20 sm:pb-28">
           <ChuvaDeDados />
@@ -160,49 +231,27 @@ export default function Home() {
             </p>
 
             <h1 className="max-w-3xl text-4xl leading-[1.1] font-semibold tracking-tight text-balance text-white sm:text-6xl">
-              Encontre os editais do seu ramo. Saiba quais merecem sua atenção.
+              Quantas licitações do seu ramo encerraram esta semana sem você saber?
             </h1>
 
             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-300">
-              Receba nos dias úteis os editais publicados no PNCP que combinam
-              com a sua empresa, com objeto, órgão, valor, prazo e nota de aderência.
-              Nos planos Empresa e Consultoria, os mais aderentes também recebem
-              leitura do documento, com exigências e pontos de atenção.
+              Na semana que medimos, {SEMANA_MEDIDA.percentualEmMenosDeOitoDias} dos editais deram
+              menos de oito dias entre a publicação e o fim das propostas. Quem perde licitação
+              raramente perde no preço. Perde no edital que não viu, no papel que venceu e no
+              edital lido pela metade.
             </p>
 
             <p className="mt-6 max-w-2xl leading-relaxed text-slate-400">
-              O teste de {DIAS_DE_TESTE} dias funciona no plano Leve: alertas e filtros,
-              sem leitura do arquivo do edital. Não exige cartão e termina
-              sem cobrança automática.
+              Antes de falar de ferramenta, vale saber onde a sua rotina está deixando contrato na
+              mesa. São quatro perguntas e menos de um minuto.
             </p>
 
-            {/*
-              O botão principal leva a PREÇOS, e não ao teste.
-
-              Era a incoerência mais cara da página: o texto acima vende a
-              leitura diária comparada ao perfil da empresa — que é o produto
-              pago — e o botão entregava o alerta por cidade, que não lê nada.
-              Quem clicava atrás do que acabou de ler recebia outra coisa, e a
-              única forma de descobrir o preço era não existir.
-
-              Em 25/08 o botão do meio deixou de oferecer o alerta gratuito, que
-              acabou, e passou a oferecer os 14 dias de teste. A hierarquia é a
-              mesma e o destino também (`/alerta-de-licitacao/`, reescrita): o
-              principal mostra o preço, o do meio dá o caminho para quem quer
-              ver antes de decidir.
-            */}
             <div className="mt-10 flex flex-wrap items-center gap-4">
               <Link
-                href="/precos/"
+                href="#diagnostico"
                 className="inline-flex min-h-11 items-center rounded-md bg-sky-400 px-5 py-2.5 text-sm font-semibold text-[#030814] transition-colors hover:bg-sky-300"
               >
-                Ver planos e preços
-              </Link>
-              <Link
-                href="/alerta-de-licitacao/"
-                className="inline-flex min-h-11 items-center rounded-md border border-slate-600 px-5 py-2.5 text-sm font-medium text-slate-200 transition-colors hover:border-slate-400"
-              >
-                Testar {DIAS_DE_TESTE} dias, sem cartão
+                Fazer o diagnóstico da minha rotina
               </Link>
               <Link
                 href="#demonstracao"
@@ -211,12 +260,6 @@ export default function Home() {
                 Ver uma análise real
               </Link>
             </div>
-
-            {!pagamentoLigado() && (
-              <p className="mt-5 max-w-2xl text-sm leading-relaxed text-slate-300">
-                O teste já está disponível por convite. As assinaturas pagas ainda não estão abertas.
-              </p>
-            )}
 
             {/*
               A procedência do número, junto do número.
@@ -234,6 +277,10 @@ export default function Home() {
               em {dataEHoraDeBrasilia(coleta.medidoEm)}, horário de Brasília · {coleta.siglas.join(", ")} ·{" "}
               <Link href="/metodologia/" className="underline underline-offset-4">
                 como medimos
+              </Link>{" "}
+              · prazos da{" "}
+              <Link href={SEMANA_MEDIDA.fonte} className="underline underline-offset-4">
+                semana de {SEMANA_MEDIDA.periodo}
               </Link>
             </p>
           </div>
@@ -268,44 +315,34 @@ export default function Home() {
           </div>
         </section>
 
-        <AmostraDoPainel />
+        {/*
+          ## Problema: onde a licitação se perde
 
-        <DemonstracaoDoProduto />
-
-        <section aria-labelledby="seu-momento" className="border-t">
+          Três lugares, cada um com a pergunta que faz o visitante olhar para a
+          própria rotina. Só o primeiro tem número, porque só ele foi medido:
+          não temos medição de quantas empresas são inabilitadas por papel, e
+          inventar uma seria pior do que não dizer.
+        */}
+        <section aria-labelledby="onde-se-perde" className="border-t bg-[var(--surface)]">
           <div className="mx-auto max-w-5xl px-6 py-16">
-            <h2 id="seu-momento" className="text-2xl font-semibold">Por onde você quer começar?</h2>
-            <div className="mt-6 grid gap-5 sm:grid-cols-3">
-              {[
-                { titulo: "Nunca participei", texto: "Entenda os cadastros, os documentos e o caminho até a primeira disputa.", href: "/vender-para-o-governo/", botao: "Ver o guia para começar" },
-                { titulo: "Minha empresa já participa", texto: "Experimente os alertas do seu ramo e organize a busca por oportunidades.", href: "/alerta-de-licitacao/", botao: "Conhecer o teste do Leve" },
-                { titulo: "Atendo vários clientes", texto: "Compare os planos para acompanhar mais de uma empresa na mesma conta.", href: "/precos/#comparar-planos", botao: "Comparar planos para escritórios" },
-              ].map((item) => (
-                <div key={item.titulo} className="rounded-xl border bg-[var(--surface)] p-6">
+            <h2 id="onde-se-perde" className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
+              Onde a licitação se perde, antes de a sessão começar
+            </h2>
+            <p className="mt-4 max-w-2xl leading-relaxed text-[var(--muted)]">
+              Nenhum desses três lugares aparece na ata. Por isso a empresa que perde por eles
+              costuma achar que perdeu no preço.
+            </p>
+            <div className="mt-8 grid gap-5 sm:grid-cols-3">
+              {ONDE_SE_PERDE.map((item) => (
+                <div key={item.titulo} className="flex flex-col rounded-xl border bg-[var(--background)] p-6">
                   <h3 className="font-semibold">{item.titulo}</h3>
                   <p className="mt-3 text-sm leading-relaxed text-[var(--muted)]">{item.texto}</p>
-                  <Link href={item.href} className="mt-5 inline-block text-sm font-medium underline underline-offset-4">{item.botao}</Link>
+                  <p className="mt-auto border-t pt-4 text-sm font-medium italic">{item.pergunta}</p>
                 </div>
               ))}
             </div>
           </div>
         </section>
-
-        <section className="border-y bg-[var(--surface)]">
-          <div className="mx-auto grid max-w-5xl gap-10 px-6 py-16 sm:grid-cols-3">
-            {PILARES.map((pilar) => (
-              <div key={pilar.titulo}>
-                <h2 className="text-lg font-semibold tracking-tight">
-                  {pilar.titulo}
-                </h2>
-                <p className="mt-3 leading-relaxed text-[var(--muted)]">
-                  {pilar.texto}
-                </p>
-              </div>
-            ))}
-          </div>
-        </section>
-
         {/*
           ## De onde vêm as licitações, medido e não desenhado
 
@@ -355,6 +392,123 @@ export default function Home() {
           </section>
         )}
 
+        {/*
+          ## Implicação e Necessidade: a conta feita pelo próprio visitante
+
+          É o passo que o SPIN chama de mais importante, e por isso ele é
+          interativo: a pessoa responde sobre a rotina dela e lê o custo na tela.
+          O produto só aparece depois, como link. Ver `DiagnosticoDaRotina`.
+        */}
+        <section id="diagnostico" aria-labelledby="titulo-diagnostico" className="scroll-mt-8 border-t">
+          <div className="mx-auto max-w-3xl px-6 py-16">
+            <p className="text-sm font-semibold text-[var(--accent)]">Diagnóstico da rotina</p>
+            <h2 id="titulo-diagnostico" className="mt-3 text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
+              Faça a conta da sua rotina antes de olhar qualquer ferramenta
+            </h2>
+            <p className="mt-4 leading-relaxed text-[var(--muted)]">
+              Quatro perguntas, menos de um minuto, sem cadastro. A conta acontece aqui, na sua tela.
+            </p>
+            <DiagnosticoDaRotina />
+          </div>
+        </section>
+
+        {/*
+          ## Antes e depois
+
+          A mesma semana, contada duas vezes. A coluna da direita só promete o
+          que o produto entrega hoje, e diz em que plano, como os pilares que
+          ocupavam este lugar até 20/12/2026.
+        */}
+        <section aria-labelledby="antes-e-depois" className="border-t bg-[var(--surface)]">
+          <div className="mx-auto max-w-5xl px-6 py-16">
+            <h2 id="antes-e-depois" className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
+              A mesma semana, de dois jeitos
+            </h2>
+            <div className="mt-8 overflow-hidden rounded-xl border">
+              <div className="hidden grid-cols-[10rem_1fr_1fr] border-b bg-[var(--background)] text-sm font-semibold sm:grid">
+                <p className="p-4" />
+                <p className="p-4 text-[var(--muted)]">Como costuma ser</p>
+                <p className="p-4 text-[var(--accent)]">Com uma rotina diária</p>
+              </div>
+              {ANTES_E_DEPOIS.map((linha) => (
+                <div key={linha.momento} className="grid gap-2 border-b p-4 last:border-b-0 sm:grid-cols-[10rem_1fr_1fr] sm:gap-0 sm:p-0">
+                  <p className="font-semibold sm:p-4">{linha.momento}</p>
+                  <p className="text-sm leading-relaxed text-[var(--muted)] sm:p-4">
+                    <span className="font-semibold sm:hidden">Como costuma ser: </span>
+                    {linha.antes}
+                  </p>
+                  <p className="text-sm leading-relaxed sm:p-4">
+                    <span className="font-semibold text-[var(--accent)] sm:hidden">Com uma rotina diária: </span>
+                    {linha.depois}
+                  </p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/*
+          ## A ponte: o produto, traduzido em ganho
+
+          Cada item diz o que é, o que faz e o que muda na semana de quem
+          assina (o método FAB). O texto de "o que é" repete o que os pilares
+          já afirmavam, com os mesmos limites de plano.
+        */}
+        <section id="como-ajudamos" aria-labelledby="titulo-como-ajudamos" className="scroll-mt-8 border-t">
+          <div className="mx-auto max-w-5xl px-6 py-16">
+            <h2 id="titulo-como-ajudamos" className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
+              O que fazemos, e o que isso muda na sua semana
+            </h2>
+            <p className="mt-4 max-w-2xl leading-relaxed text-[var(--muted)]">
+              Uma função só vale pelo que devolve a você. Por isso cada uma vem com a conta do que
+              ela muda.
+            </p>
+            <div className="mt-8 grid gap-5 lg:grid-cols-3">
+              {PONTE.map((item) => (
+                <div key={item.titulo} className="rounded-xl border bg-[var(--surface)] p-6">
+                  <h3 className="text-lg font-semibold">{item.titulo}</h3>
+                  <dl className="mt-4 space-y-4 text-sm leading-relaxed">
+                    <div>
+                      <dt className="font-semibold text-[var(--muted)]">O que é</dt>
+                      <dd className="mt-1">{item.e}</dd>
+                    </div>
+                    <div>
+                      <dt className="font-semibold text-[var(--muted)]">O que faz</dt>
+                      <dd className="mt-1">{item.faz}</dd>
+                    </div>
+                    <div>
+                      <dt className="font-semibold text-[var(--accent)]">O que você ganha</dt>
+                      <dd className="mt-1 font-medium">{item.ganho}</dd>
+                    </div>
+                  </dl>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        <AmostraDoPainel />
+
+        <DemonstracaoDoProduto />
+        <section aria-labelledby="seu-momento" className="border-t">
+          <div className="mx-auto max-w-5xl px-6 py-16">
+            <h2 id="seu-momento" className="text-2xl font-semibold">Por onde você quer começar?</h2>
+            <div className="mt-6 grid gap-5 sm:grid-cols-3">
+              {[
+                { titulo: "Nunca participei", texto: "Entenda os cadastros, os documentos e o caminho até a primeira disputa.", href: "/vender-para-o-governo/", botao: "Ver o guia para começar" },
+                { titulo: "Minha empresa já participa", texto: "Experimente os alertas do seu ramo e organize a busca por oportunidades.", href: "/alerta-de-licitacao/", botao: "Conhecer o teste do Leve" },
+                { titulo: "Atendo vários clientes", texto: "Compare os planos para acompanhar mais de uma empresa na mesma conta.", href: "/precos/#comparar-planos", botao: "Comparar planos para escritórios" },
+              ].map((item) => (
+                <div key={item.titulo} className="rounded-xl border bg-[var(--surface)] p-6">
+                  <h3 className="font-semibold">{item.titulo}</h3>
+                  <p className="mt-3 text-sm leading-relaxed text-[var(--muted)]">{item.texto}</p>
+                  <Link href={item.href} className="mt-5 inline-block text-sm font-medium underline underline-offset-4">{item.botao}</Link>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+
         <section className="mx-auto max-w-5xl px-6 py-16">
           <h2 className="text-2xl font-semibold tracking-tight">
             Guias para quem vende ao governo
@@ -396,7 +550,55 @@ export default function Home() {
         </section>
 
         {/*
-          O livro entra depois dos pilares e antes do autor, que é onde a
+          ## O custo de esperar, e só então o convite
+
+          Aversão à perda com número que se confere: a contagem da coleta, que
+          anda todo dia. O preço só aparece aqui, depois de a pessoa ter visto o
+          problema, feito a conta e conhecido o produto. O teste vem primeiro
+          porque é o passo que deixa ela conferir com os editais do próprio
+          ramo antes de pagar.
+        */}
+        <section aria-labelledby="custo-de-esperar" className="border-t bg-[var(--surface)]">
+          <div className="mx-auto max-w-3xl px-6 py-16">
+            <h2 id="custo-de-esperar" className="text-2xl font-semibold tracking-tight text-balance sm:text-3xl">
+              Edital que encerra não volta
+            </h2>
+            <p className="mt-4 leading-relaxed">
+              A coleta de {dataDeBrasilia(coleta.medidoEm)} encontrou{" "}
+              {coleta.editais.toLocaleString("pt-BR")} editais {coleta.abrangencia}. Cada um deles
+              já está contando prazo. Os que encerrarem antes de você saber vão para quem soube.
+            </p>
+            <p className="mt-4 leading-relaxed text-[var(--muted)]">
+              Se o diagnóstico mostrou que a sua rotina está custando, confira com os editais do seu
+              ramo antes de decidir. O teste de {DIAS_DE_TESTE} dias funciona no plano Leve: alertas
+              e filtros, sem leitura do arquivo do edital. Não exige cartão e termina sem cobrança
+              automática.
+            </p>
+
+            <div className="mt-8 flex flex-wrap items-center gap-4">
+              <Link
+                href="/alerta-de-licitacao/"
+                className="inline-flex min-h-11 items-center rounded-md bg-[var(--accent)] px-5 py-2.5 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+              >
+                Testar {DIAS_DE_TESTE} dias, sem cartão
+              </Link>
+              <Link
+                href="/precos/"
+                className="inline-flex min-h-11 items-center rounded-md border px-5 py-2.5 text-sm font-medium transition-colors hover:bg-[var(--background)]"
+              >
+                Ver planos e preços
+              </Link>
+            </div>
+
+            {!pagamentoLigado() && (
+              <p className="mt-5 text-sm leading-relaxed text-[var(--muted)]">
+                O teste já está disponível por convite. As assinaturas pagas ainda não estão abertas.
+              </p>
+            )}
+          </div>
+        </section>
+        {/*
+          O livro entra depois do convite final e antes do autor, que é onde a
           pessoa já entendeu o que o produto faz e ainda não sabe o que leva
           junto.
 
