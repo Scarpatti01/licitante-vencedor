@@ -167,16 +167,27 @@ describe("a página de preços não promete o que não existe", () => {
 });
 
 describe("o caminho até os preços existe", () => {
-  it("o botão principal da home leva a preços", () => {
+  it("o botão principal da home leva ao que o hero promete", () => {
     /*
-     * A incoerência que o dono apontou: o texto do hero vende a leitura diária
-     * comparada ao perfil — o produto PAGO — e o botão entregava o alerta
-     * gratuito por cidade, que não lê nada.
+     * A regra de fundo, desde agosto: o botão entrega o que o texto acima dele
+     * promete. Na época o hero vendia a leitura diária comparada ao perfil, o
+     * produto PAGO, e o botão entregava o alerta gratuito por cidade. Por isso
+     * o botão passou a levar a preços.
+     *
+     * Em 20/12/2026 o dono pediu a home menos comercial, na ordem do SPIN: o
+     * hero passou a fazer uma pergunta e prometer um diagnóstico de quatro
+     * perguntas. O botão coerente com isso é o diagnóstico, e preço vem no fim.
      */
     const hero = HOME.slice(HOME.indexOf("mt-10 flex flex-wrap"));
     const primeiroLink = hero.slice(hero.indexOf("href="), hero.indexOf("href=") + 40);
 
-    expect(primeiroLink).toContain("/precos/");
+    expect(primeiroLink).toContain("#diagnostico");
+    expect(HOME).toContain('id="diagnostico"');
+  });
+
+  it("a home continua levando a preços", () => {
+    // Menos comercial não é esconder o preço: quem já decidiu precisa achar.
+    expect(HOME).toContain('href="/precos/"');
   });
 
   it("preços está no sitemap", () => {

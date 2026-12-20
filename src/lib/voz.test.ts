@@ -124,6 +124,12 @@ const VIGIADOS = [
    */
   "components/venda/OfertaDoWorkbook.tsx",
   "app/jornada/page.tsx",
+  /*
+   * A home, em 20/12, quando passou a abrir com o diagnóstico da rotina em vez
+   * da oferta. É a primeira página que quase todo visitante lê.
+   */
+  "app/page.tsx",
+  "components/DiagnosticoDaRotina.tsx",
   "components/jornada/SemAcessoAJornada.tsx",
   "components/jornada/ReenviarConvite.tsx",
   "components/jornada/FormularioDaEtapa.tsx",
@@ -195,8 +201,9 @@ describe("a guarda vigia o que foi limpo", () => {
     // vermelha nunca mais.
     expect(VIGIADOS.filter((c) => c.startsWith("lib/blog/artigos/"))).toHaveLength(15);
     // 17 desde 28/08, com a rota que entrega o livro carimbado; 18 desde
-    // 17/10, com a tela de confirmação que entrega os materiais.
-    expect(VIGIADOS.filter((c) => c.startsWith("app/"))).toHaveLength(18);
+    // 17/10, com a tela de confirmação que entrega os materiais; 19 desde
+    // 20/12, com a home.
+    expect(VIGIADOS.filter((c) => c.startsWith("app/"))).toHaveLength(19);
     expect(VIGIADOS).toContain("lib/resumo/plano.ts");
 
     /*
