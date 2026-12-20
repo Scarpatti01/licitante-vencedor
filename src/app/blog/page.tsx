@@ -5,9 +5,13 @@ import { ARTIGOS_PUBLICADOS } from "@/lib/blog";
 import { redirecionamentosAtivos, urlsDoAcervo } from "@/lib/legacy";
 import { CabecalhoSite, Trilha } from "@/components/Navegacao";
 import { RodapeSite } from "@/components/RodapeSite";
+import { OfertaDoWorkbook } from "@/components/venda/OfertaDoWorkbook";
 import { CapturaAlerta } from "@/components/CapturaAlerta";
 import { CartaoDeConteudo } from "@/components/CartaoDeConteudo";
 import { dataDeBrasilia } from "@/lib/dominio/datas";
+
+/** Onde a oferta do Workbook entra na lista de guias: no meio, arredondado para cima. */
+const METADE_DOS_GUIAS = Math.ceil(GUIAS_PUBLICADOS.length / 2);
 
 const TITULO = "Guias e artigos sobre licitações públicas";
 const DESCRICAO =
@@ -148,8 +152,32 @@ export default function Blog() {
         {/* O h3 dentro do cartão é deliberado: existe um h2 "Guias" acima de
             toda a lista. E `prefetch={false}` porque são nove hubs pesados
             numa lista só, como na home. */}
+        {/*
+          O Workbook no meio da lista de guias, a pedido do dono em 20/12/2026.
+
+          Quem rola até aqui está escolhendo o que estudar, e o Workbook é o
+          estudo inteiro em ordem. Por isso ele entra entre os guias, e não só
+          no rodapé, que pouca gente alcança numa lista longa. O rodapé desta
+          página perdeu a oferta para ela não aparecer duas vezes.
+        */}
         <section className="mt-6 space-y-4">
-          {GUIAS_PUBLICADOS.map((guia) => (
+          {GUIAS_PUBLICADOS.slice(0, METADE_DOS_GUIAS).map((guia) => (
+            <CartaoDeConteudo
+              key={guia.href}
+              href={guia.href}
+              titulo={guia.titulo}
+              resumo={guia.resumo}
+              chamada="Ler o guia"
+              destaque
+              prefetch={false}
+            />
+          ))}
+        </section>
+
+        <OfertaDoWorkbook embutida />
+
+        <section className="space-y-4">
+          {GUIAS_PUBLICADOS.slice(METADE_DOS_GUIAS).map((guia) => (
             <CartaoDeConteudo
               key={guia.href}
               href={guia.href}
@@ -206,7 +234,8 @@ export default function Blog() {
         </p>
       </main>
 
-      <RodapeSite />
+      {/* Sem a oferta no rodapé: ela já aparece no meio da lista de guias. */}
+      <RodapeSite oferta={false} />
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
     </div>

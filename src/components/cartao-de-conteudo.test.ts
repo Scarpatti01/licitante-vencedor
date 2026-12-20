@@ -70,11 +70,23 @@ describe("as listas de conteúdo usam o cartão, e não markup próprio", () => 
   });
 
   it("o índice do blog monta artigos e guias com ele", () => {
-    for (const catalogo of ["{ARTIGOS_PUBLICADOS.map(", "{GUIAS_PUBLICADOS.map("]) {
-      const lista = BLOG.slice(BLOG.indexOf(catalogo));
-      expect(lista.slice(0, 400), `${catalogo} não usa o cartão`).toContain(
-        "<CartaoDeConteudo",
-      );
+    const artigos = BLOG.slice(BLOG.indexOf("{ARTIGOS_PUBLICADOS.map("));
+    expect(artigos.slice(0, 400), "a lista de artigos não usa o cartão").toContain(
+      "<CartaoDeConteudo",
+    );
+
+    /*
+     * Desde 20/12/2026 a lista de guias vem em duas metades, com a oferta do
+     * Workbook entre elas. As duas precisam usar o cartão: conferir só a
+     * primeira deixaria a segunda voltar ao markup próprio sem ninguém ver.
+     */
+    const metades = [...BLOG.matchAll(/\{GUIAS_PUBLICADOS(?:\.slice\([^)]*\))?\.map\(/g)];
+    expect(metades.length, "não achei a lista de guias do índice").toBeGreaterThan(0);
+    for (const metade of metades) {
+      expect(
+        BLOG.slice(metade.index, metade.index + 400),
+        `${metade[0]} não usa o cartão`,
+      ).toContain("<CartaoDeConteudo");
     }
   });
 });
