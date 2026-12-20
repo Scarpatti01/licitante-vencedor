@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import { Fragment } from "react";
 import Link from "next/link";
+import { SEMANA_MEDIDA } from "@/lib/dominio/semana-medida";
 import { SITE, IMAGENS_DE_COMPARTILHAMENTO } from "@/lib/site";
 import {
   PLANOS,
@@ -46,12 +48,14 @@ const TITULO = "Planos e preços para acompanhar licitações";
 const GRUPOS = [
   {
     profundidade: "lista" as const,
+    pergunta: "Só preciso saber que existe",
     titulo: "Sem abrir o arquivo do edital",
     explicacao:
       "Você fica sabendo que o edital existe, onde, de quanto e até quando, com um score de aderência ao seu perfil. É o que a publicação informa, chegando cedo e filtrado.",
   },
   {
     profundidade: "documento" as const,
+    pergunta: "Preciso saber o que ele exige",
     titulo: "Com a leitura do documento",
     explicacao:
       "Além do acima, alguém lê o arquivo: exigências de habilitação, garantia, visita técnica, riscos, e o que falta na sua documentação para cada edital.",
@@ -61,6 +65,36 @@ const GRUPOS = [
 const MAIS_BARATO = PLANOS.reduce((a, b) =>
   a.mensalidadeEmCentavos <= b.mensalidadeEmCentavos ? a : b,
 );
+
+/**
+ * O que cada plano muda na semana de quem assina (o "benefício" do método
+ * FAB). Uma frase por plano, e só o que o plano entrega: os de lista não falam
+ * de leitura, e a guarda de preços confere isso nas listas de cada plano.
+ *
+ * Indexado por `codigo` porque o código é estável. Um plano novo sem frase
+ * aqui faz `precos.test.ts` reprovar, que é melhor que um cartão com buraco.
+ */
+const NA_SUA_SEMANA: Record<string, string> = {
+  leve: "você para de abrir portal atrás de edital. O que é do seu ramo chega cedo, e você decide o que merece atenção.",
+  leve_escritorio: "um painel para todos os clientes, no lugar de uma rotina de busca para cada um.",
+  empresa: "a exigência que desclassifica aparece antes da disputa, quando ainda dá tempo de providenciar o documento.",
+  consultoria: "as exigências e a comparação documental de cada cliente, sem multiplicar a equipe.",
+};
+
+/**
+ * Dias úteis num mês, para o custo por dia útil. Vinte e um é a média de um
+ * mês sem feriado; com feriado são menos dias e o custo por dia sobe um pouco,
+ * por isso o texto diz "cerca de".
+ */
+const DIAS_UTEIS_NO_MES = 21;
+
+/** A mensalidade dividida pelos dias úteis, com centavos, que é onde ela faz sentido. */
+function porDiaUtil(centavos: number): string {
+  return (centavos / DIAS_UTEIS_NO_MES / 100).toLocaleString("pt-BR", {
+    style: "currency",
+    currency: "BRL",
+  });
+}
 
 const DESCRICAO = limitarDescricao(
   `${QUANTOS_PLANOS} planos, a partir de ${emReais(MAIS_BARATO.mensalidadeEmCentavos)} por mês. ` +
@@ -95,7 +129,7 @@ export default function Precos() {
       <main className="mx-auto max-w-3xl px-6 py-12">
         <Trilha atual="Preços" />
 
-        <h1 className="mt-6 text-3xl font-semibold tracking-tight sm:text-4xl">
+        <h1 className="mt-6 text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
           Planos de alertas e leitura de editais
         </h1>
 
@@ -107,6 +141,22 @@ export default function Precos() {
           </P>
         </div>
 
+        {/*
+          O convite ao diagnóstico, antes de qualquer número.
+
+          A mesma ordem da home desde 20/12/2026: o preço só faz sentido para
+          quem já sabe quanto a rotina atual custa. Quem chegou direto aqui por
+          uma busca de preço não precisa rolar para achar os planos; o convite
+          é uma linha, e os planos vêm logo abaixo.
+        */}
+        <p className="mt-5 text-sm leading-relaxed text-[var(--muted)]">
+          Antes de comparar preço, vale saber quanto a sua rotina atual custa.{" "}
+          <Link href="/#diagnostico" className="font-medium text-[var(--foreground)] underline underline-offset-4">
+            Faça o diagnóstico de quatro perguntas
+          </Link>
+          , sem cadastro.
+        </p>
+
         <p className="mt-5 rounded-lg border bg-[var(--surface)] p-4 text-sm leading-relaxed">
           {pagamentoLigado()
             ? "As assinaturas estão disponíveis. Compare os recursos antes de escolher."
@@ -115,11 +165,58 @@ export default function Precos() {
         </p>
 
         {/*
+          ## Qual plano é o seu
+
+          As duas perguntas que separam os planos, em grade. Cada célula é um
+          plano e leva ao cartão dele. Sai de `PLANOS`, e não de nomes escritos
+          à mão: um plano novo, ou um nome trocado, aparece aqui sozinho.
+        */}
+        <section aria-labelledby="qual-plano" className="mt-10">
+          <h2 id="qual-plano" className="text-lg font-semibold tracking-tight">
+            Qual plano é o seu
+          </h2>
+          <p className="mt-1 text-sm text-[var(--muted)]">
+            Duas perguntas: você precisa que alguém abra o arquivo do edital? E quantas empresas acompanha?
+          </p>
+          <div className="mt-5 grid grid-cols-[auto_1fr_1fr] overflow-hidden rounded-xl border text-sm">
+            <p className="border-b bg-[var(--surface)] p-3" />
+            <p className="border-b border-l bg-[var(--surface)] p-3 font-semibold">1 empresa</p>
+            <p className="border-b border-l bg-[var(--surface)] p-3 font-semibold">Várias empresas</p>
+            {GRUPOS.map((grupo, i) => (
+              <Fragment key={grupo.profundidade}>
+                <p className={`bg-[var(--surface)] p-3 font-semibold ${i === 0 ? "border-b" : ""}`}>
+                  {grupo.pergunta}
+                </p>
+                {[1, 5].map((empresas) => {
+                  const plano = PLANOS.find(
+                    (p) => p.profundidade === grupo.profundidade && (empresas === 1 ? p.empresas === 1 : p.empresas > 1),
+                  );
+                  return plano ? (
+                    <a
+                      key={empresas}
+                      href={`#plano-${plano.codigo}`}
+                      className={`group border-l p-3 transition-colors hover:bg-[var(--surface)] ${i === 0 ? "border-b" : ""}`}
+                    >
+                      <span className="block font-semibold text-[var(--accent)] group-hover:underline">
+                        {plano.nome}
+                      </span>
+                      <span className="text-[var(--muted)]">{emReais(plano.mensalidadeEmCentavos)}/mês</span>
+                    </a>
+                  ) : (
+                    <p key={empresas} className={`border-l p-3 ${i === 0 ? "border-b" : ""}`} />
+                  );
+                })}
+              </Fragment>
+            ))}
+          </div>
+        </section>
+
+        {/*
           Os planos ANTES de qualquer outra coisa. Quem abre esta página veio
           por um número; fazer a pessoa rolar por três parágrafos até achá-lo é
           o que transforma interesse em desistência.
         */}
-        <div className="mt-10 space-y-10">
+        <div className="mt-12 space-y-12">
           {/*
             Agrupado por PROFUNDIDADE, e não por preço crescente.
 
@@ -132,16 +229,23 @@ export default function Precos() {
           */}
           {GRUPOS.map((grupo) => (
             <section key={grupo.profundidade}>
-              <h2 className="text-lg font-semibold tracking-tight">{grupo.titulo}</h2>
+              <p className="text-xs font-semibold tracking-wide text-[var(--accent)] uppercase">
+                {grupo.pergunta}
+              </p>
+              <h2 className="mt-1 text-xl font-semibold tracking-tight">{grupo.titulo}</h2>
               <p className="mt-1 max-w-2xl text-sm text-[var(--muted)]">{grupo.explicacao}</p>
 
               <div className="mt-5 grid gap-5 sm:grid-cols-2">
                 {PLANOS.filter((p) => p.profundidade === grupo.profundidade).map((plano) => (
-                  <div key={plano.codigo} className="rounded-xl border p-6">
-                    <p className="text-sm font-semibold">{plano.nome}</p>
+                  <div
+                    key={plano.codigo}
+                    id={`plano-${plano.codigo}`}
+                    className="flex scroll-mt-24 flex-col rounded-xl border bg-[var(--surface)] p-6 shadow-sm"
+                  >
+                    <p className="text-lg font-semibold">{plano.nome}</p>
                     <p className="mt-1 text-sm text-[var(--muted)]">{plano.paraQuem}</p>
 
-                    <p className="mt-5 text-3xl font-semibold tracking-tight">
+                    <p className="mt-5 text-4xl font-semibold tracking-tight">
                       {emReais(plano.mensalidadeEmCentavos)}
                       <span className="text-base font-normal text-[var(--muted)]"> /mês</span>
                     </p>
@@ -151,29 +255,89 @@ export default function Precos() {
                       {plano.empresas > 1 ? ` · ${porEmpresa(plano)}` : ""}
                       {plano.recortes !== null ? ` · até ${plano.recortes} recortes` : ""}
                     </p>
+                    <p className="mt-1 text-xs text-[var(--muted)]">
+                      Cerca de {porDiaUtil(plano.mensalidadeEmCentavos)} por dia útil
+                    </p>
 
-                    {pagamentoLigado() ? (
-                      <div className="mt-5">
-                        <BotaoDeAssinatura plano={plano.codigo} nome={plano.nome} />
-                      </div>
-                    ) : null}
+                    <p className="mt-5 rounded-lg border-l-4 border-l-[var(--accent)] bg-[var(--background)] p-3 text-sm leading-relaxed">
+                      <span className="font-semibold">Na sua semana: </span>
+                      {NA_SUA_SEMANA[plano.codigo]}
+                    </p>
 
-                    <ul className="mt-5 space-y-2 border-t pt-4">
+                    <ul className="mt-5 space-y-2">
                       {oQueIncluiO(plano).map((item) => (
                         <li key={item} className="flex gap-2 text-sm leading-relaxed">
-                          <span aria-hidden className="text-[var(--accent)]">
-                            •
+                          <span aria-hidden className="mt-0.5 font-semibold text-[var(--accent)]">
+                            ✓
                           </span>
                           <span>{item}</span>
                         </li>
                       ))}
                     </ul>
+
+                    <div className="mt-auto pt-6">
+                      {pagamentoLigado() ? (
+                        <BotaoDeAssinatura plano={plano.codigo} nome={plano.nome} />
+                      ) : plano.profundidade === "lista" ? (
+                        <Link
+                          href="/alerta-de-licitacao/"
+                          className="flex min-h-11 w-full items-center justify-center rounded-md bg-[var(--accent)] px-4 py-2.5 text-sm font-semibold text-white transition-opacity hover:opacity-90"
+                        >
+                          Testar o Leve por {DIAS_DE_TESTE} dias, sem cartão
+                        </Link>
+                      ) : (
+                        <Link
+                          href="/#demonstracao"
+                          className="flex min-h-11 w-full items-center justify-center rounded-md border px-4 py-2.5 text-sm font-semibold transition-colors hover:bg-[var(--background)]"
+                        >
+                          Ver uma análise real de edital
+                        </Link>
+                      )}
+                    </div>
                   </div>
                 ))}
               </div>
             </section>
           ))}
         </div>
+
+        {/*
+          ## O custo de ficar sem
+
+          Aversão à perda com número que se confere. O primeiro dado é a mesma
+          medição da home (`SEMANA_MEDIDA`, conferida contra o guia que a
+          publicou); os outros dois são fatos do processo, sem número, porque
+          não medimos quantas empresas são inabilitadas por papel.
+        */}
+        <section aria-labelledby="custo-de-ficar-sem" className="mt-14 rounded-xl border bg-[var(--surface)] p-6 sm:p-8">
+          <h2 id="custo-de-ficar-sem" className="text-xl font-semibold tracking-tight">
+            O que custa continuar sem
+          </h2>
+          <ul className="mt-5 space-y-4 text-sm leading-relaxed">
+            <li>
+              <strong>{SEMANA_MEDIDA.percentualEmMenosDeOitoDias} dos editais</strong> da semana que
+              medimos encerraram em menos de oito dias. Olhando o portal uma vez por semana, essa
+              fatia passa antes de você ver.{" "}
+              <Link href={SEMANA_MEDIDA.fonte} className="underline underline-offset-4">
+                Ver a medição
+              </Link>
+            </li>
+            <li>
+              <strong>Uma certidão vencida</strong> tira a proposta da disputa antes de o preço ser
+              aberto. O melhor preço da sessão não serve de nada se a habilitação cair.
+            </li>
+            <li>
+              <strong>Um contrato que escapa</strong> não aparece no extrato. É dinheiro que não entrou,
+              e por isso ninguém soma.
+            </li>
+          </ul>
+          <p className="mt-5 text-sm leading-relaxed text-[var(--muted)]">
+            Compare qualquer mensalidade desta página com o valor de um único contrato do seu ramo.{" "}
+            <Link href="/#diagnostico" className="font-medium text-[var(--foreground)] underline underline-offset-4">
+              Fazer a conta da minha rotina
+            </Link>
+          </p>
+        </section>
 
         <ComparacaoDePlanos />
 
