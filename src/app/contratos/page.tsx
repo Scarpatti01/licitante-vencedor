@@ -4,6 +4,7 @@ import { Faq, Indice, P, RespostaDireta, Secao, Tabela } from "@/components/Pros
 import { AutorBio } from "@/components/AutorBio";
 import { CabecalhoSite, Trilha } from "@/components/Navegacao";
 import { RodapeSite } from "@/components/RodapeSite";
+import { OfertaDoWorkbook } from "@/components/venda/OfertaDoWorkbook";
 import { CapturaAlerta } from "@/components/CapturaAlerta";
 import { artigosDoGuia } from "@/lib/blog";
 
@@ -365,6 +366,8 @@ export default function Contratos() {
             </P>
           </Secao>
 
+          <OfertaDoWorkbook embutida />
+
           <Secao id="pagamento" titulo="Pagamento, ordem cronológica e retenções">
             <P>
               O pagamento deve ocorrer no prazo de até trinta dias contados da
@@ -571,7 +574,7 @@ export default function Contratos() {
         </p>
       </main>
 
-      <RodapeSite />
+      <RodapeSite oferta={false} />
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
     </div>

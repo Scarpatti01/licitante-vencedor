@@ -4,6 +4,7 @@ import { Citacao, Faq, Indice, P, RespostaDireta, Secao, Tabela } from "@/compon
 import { AutorBio } from "@/components/AutorBio";
 import { CabecalhoSite, Trilha } from "@/components/Navegacao";
 import { RodapeSite } from "@/components/RodapeSite";
+import { OfertaDoWorkbook } from "@/components/venda/OfertaDoWorkbook";
 import { CapturaAlerta } from "@/components/CapturaAlerta";
 import { artigosDoGuia } from "@/lib/blog";
 import { municipiosPublicaveis, pracasPorUf } from "@/lib/regioes";
@@ -306,6 +307,8 @@ export default function PortaisDeLicitacao() {
             </P>
           </Secao>
 
+          <OfertaDoWorkbook embutida />
+
           <Secao id="descobrir" titulo="Como descobrir em qual portal disputar um edital">
             <P>
               Você achou o edital no PNCP e quer dar lance. O caminho é este, na
@@ -440,7 +443,7 @@ export default function PortaisDeLicitacao() {
         </p>
       </main>
 
-      <RodapeSite />
+      <RodapeSite oferta={false} />
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
     </div>

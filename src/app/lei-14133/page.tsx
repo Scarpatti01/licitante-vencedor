@@ -4,6 +4,7 @@ import { Faq, Indice, P, RespostaDireta, Secao, Tabela } from "@/components/Pros
 import { AutorBio } from "@/components/AutorBio";
 import { CabecalhoSite, Trilha } from "@/components/Navegacao";
 import { RodapeSite } from "@/components/RodapeSite";
+import { OfertaDoWorkbook } from "@/components/venda/OfertaDoWorkbook";
 import { CapturaAlerta } from "@/components/CapturaAlerta";
 import { artigosDoGuia } from "@/lib/blog";
 import {
@@ -324,6 +325,8 @@ export default function Lei14133() {
             </P>
           </Secao>
 
+          <OfertaDoWorkbook embutida />
+
           <Secao id="auxiliares" titulo="Os procedimentos auxiliares">
             <P>
               A lei criou instrumentos que não são licitação, mas orbitam em torno
@@ -485,7 +488,7 @@ export default function Lei14133() {
         </p>
       </main>
 
-      <RodapeSite />
+      <RodapeSite oferta={false} />
 
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
     </div>

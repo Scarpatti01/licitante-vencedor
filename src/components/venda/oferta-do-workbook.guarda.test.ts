@@ -2,6 +2,9 @@ import { readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { describe, expect, it } from "vitest";
 import { OFERTA } from "@/lib/jornada/oferta";
+import { GUIAS_PUBLICADOS } from "@/lib/guias";
+import { ARTIGOS_PUBLICADOS } from "@/lib/blog";
+import { posicaoDoMeio } from "@/components/blog/Corpo";
 
 /**
  * O convite ao Workbook aparece em toda página aberta ao público, e página
@@ -36,7 +39,6 @@ const SEM_OFERTA: Record<string, string> = {
   "privacidade/page.tsx": "página legal: venda no meio de política de privacidade confunde aviso com anúncio",
   "termos/page.tsx": "página legal",
   "aviso-legal/page.tsx": "página legal",
-  "blog/page.tsx": "a oferta já aparece no meio da lista de guias, a pedido do dono em 20/12/2026",
   "boas-vindas/page.tsx": "é a tela de quem acabou de comprar o Workbook; oferecer de novo o que a pessoa já pagou confunde",
 };
 
@@ -54,6 +56,11 @@ const TODAS = paginas(APP).map((caminho) => ({
   caminho: caminho.slice(APP.length + 1),
   texto: readFileSync(caminho, "utf8"),
 }));
+
+/** A página põe o bloco no próprio conteúdo, e não só no rodapé. */
+function temOfertaNoCorpo(texto: string): boolean {
+  return /<OfertaDoWorkbook\b/.test(texto);
+}
 
 /** Página aberta ao público é a que traz o rodapé do site. */
 const PUBLICAS = TODAS.filter(({ texto }) => texto.includes("<RodapeSite"));
@@ -78,14 +85,21 @@ describe("a oferta nasce ligada em toda página pública", () => {
     ).toBe(true);
   });
 
-  it("só desliga quem tem motivo escrito aqui", () => {
+  it("só desliga quem tem motivo escrito aqui, ou mostra a oferta no corpo", () => {
+    /*
+     * Desde 20/12/2026, a pedido do dono, os guias, os artigos e o índice do
+     * blog mostram a oferta no MEIO do conteúdo, e desligam a do rodapé para
+     * ela não aparecer duas vezes. Desligar o rodapé continua exigindo um
+     * motivo escrito, a menos que a página ponha o bloco no corpo.
+     */
     for (const { caminho, texto } of PUBLICAS) {
       const desliga = /<RodapeSite\s+oferta=\{false\}/.test(texto);
       if (desliga) {
         expect(
-          caminho in SEM_OFERTA,
-          `${caminho} desliga a oferta do Workbook sem motivo declarado. ` +
-            `Se é para desligar mesmo, escreva o porquê em SEM_OFERTA nesta guarda.`,
+          caminho in SEM_OFERTA || temOfertaNoCorpo(texto),
+          `${caminho} desliga a oferta do Workbook sem motivo declarado e sem ` +
+            `pôr o bloco no corpo. Se é para desligar mesmo, escreva o porquê ` +
+            `em SEM_OFERTA nesta guarda.`,
         ).toBe(true);
       } else {
         expect(
@@ -109,8 +123,11 @@ describe("a oferta nasce ligada em toda página pública", () => {
 
   it("a maioria esmagadora das páginas públicas fica com a oferta", () => {
     // Se um dia as exceções virarem a regra, alguém transformou o padrão em
-    // exceção sem dizer, e a intenção do pedido se perdeu.
-    const com = PUBLICAS.length - Object.keys(SEM_OFERTA).length;
+    // exceção sem dizer, e a intenção do pedido se perdeu. Conta quem mostra
+    // a oferta no rodapé ou no corpo.
+    const com = PUBLICAS.filter(
+      ({ texto }) => !/<RodapeSite\s+oferta=\{false\}/.test(texto) || temOfertaNoCorpo(texto),
+    ).length;
     expect(com).toBeGreaterThan(PUBLICAS.length * 0.7);
   });
 });
@@ -163,6 +180,52 @@ describe("o bloco diz a verdade sobre a oferta", () => {
       expect(promessa.test(FONTE_DO_BLOCO), `o bloco promete resultado: ${promessa}`).toBe(
         false,
       );
+    }
+  });
+});
+
+describe("a oferta fica no meio dos guias e dos artigos", () => {
+  /*
+   * Pedido do dono em 20/12/2026: o Workbook no meio do conteúdo, e não no
+   * fim da página. Guia novo precisa nascer assim também, e a forma de não
+   * esquecer é esta lista sair do catálogo de guias publicados.
+   */
+  const GUIAS = GUIAS_PUBLICADOS.map((g) => `${g.href.replaceAll("/", "")}/page.tsx`);
+
+  it("acha os guias para medir", () => {
+    expect(GUIAS.length).toBeGreaterThan(5);
+  });
+
+  for (const caminho of GUIAS) {
+    it(`${caminho} põe a oferta entre as seções, e não no rodapé`, () => {
+      const pagina = TODAS.find((p) => p.caminho === caminho);
+      expect(pagina, `não achei ${caminho}`).toBeDefined();
+      const texto = pagina!.texto;
+
+      expect(texto).toContain("<OfertaDoWorkbook embutida />");
+      expect(texto).toMatch(/<RodapeSite\s+oferta=\{false\}/);
+
+      // No meio, e não na ponta: há seção antes e depois do bloco.
+      const bloco = texto.indexOf("<OfertaDoWorkbook embutida />");
+      expect(texto.lastIndexOf("<Secao", bloco), "nenhuma seção antes da oferta").toBeGreaterThan(-1);
+      expect(texto.indexOf("<Secao", bloco), "nenhuma seção depois da oferta").toBeGreaterThan(-1);
+    });
+  }
+
+  it("o artigo do blog passa a oferta para o meio do corpo", () => {
+    const artigo = TODAS.find((p) => p.caminho === join("blog", "[slug]", "page.tsx"))!;
+    expect(artigo.texto).toMatch(/meio=\{<OfertaDoWorkbook embutida \/>\}/);
+    expect(artigo.texto).toMatch(/<RodapeSite\s+oferta=\{false\}/);
+  });
+
+  it("todo artigo publicado tem um lugar no meio para a oferta", () => {
+    for (const artigo of ARTIGOS_PUBLICADOS) {
+      const posicao = posicaoDoMeio(artigo.corpo);
+      expect(posicao, `${artigo.slug} não tem subtítulo onde a oferta caiba`).not.toBeNull();
+      // Nem na primeira nem na última quinta parte: "no meio" é no meio.
+      expect(posicao!).toBeGreaterThan(artigo.corpo.length * 0.2);
+      expect(posicao!).toBeLessThan(artigo.corpo.length * 0.8);
+      expect(artigo.corpo[posicao! - 1].tipo, `${artigo.slug}: oferta colada numa captura`).not.toBe("captura");
     }
   });
 });
