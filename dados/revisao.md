@@ -1,127 +1,196 @@
 # Revisão da coleta
 
 ```
-Revisão dos dados — 16910 editais coletados em 2026-12-18T11:38:51.644Z.
+Revisão dos dados — 12817 editais coletados em 2026-12-21T11:12:52.298Z.
 
-ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 24 foram coletadas por inteiro, 0 ficaram parciais e 3 não trouxeram nada.
+ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 23 foram coletadas por inteiro, 0 ficaram parciais e 4 não trouxeram nada.
 
-  Completas (representadas por inteiro nos números abaixo): AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RN, RO, RR, RS, SC, SE
+  Completas (representadas por inteiro nos números abaixo): AC, AL, AP, BA, CE, DF, ES, GO, MA, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SE, TO
   Sem coleta (nenhum edital; NÃO estão representadas nos números abaixo):
-    RJ: não coletada nesta rodada
+    AM: não coletada nesta rodada
+    MG: não coletada nesta rodada
+    SC: não coletada nesta rodada
     SP: não coletada nesta rodada
-    TO: não coletada nesta rodada
 
-  Os 16910 editais revisados vêm de AC, AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RN, RO, RR, RS, SC, SE.
+  Os 12817 editais revisados vêm de AC, AL, AP, BA, CE, DF, ES, GO, MA, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SE, TO.
 
-Encontrados 21 erro(s), 4 suspeita(s) e 50 aviso(s).
+Encontrados 44 erro(s), 5 suspeita(s) e 41 aviso(s).
 
-[ERRO] O edital 02215275000178-1-001200/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:29:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/02215275000178/2026/1200
+[ERRO] O edital 06138150000142-1-000062/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T07:50:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/06138150000142/2026/62
 
-[ERRO] O edital 02215275000178-1-001226/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:29:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/02215275000178/2026/1226
+[ERRO] O edital 06089668000133-1-000081/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T07:55:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/06089668000133/2026/81
 
-[ERRO] O edital 16870974000166-1-000164/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:29:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/16870974000166/2026/164
+[ERRO] O edital 06096853000155-1-000064/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T07:59:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/06096853000155/2026/64
 
-[ERRO] O edital 95719449000110-1-000263/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:29:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/95719449000110/2026/263
+[ERRO] O edital 36388445000138-1-000272/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T07:59:59-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/36388445000138/2026/272
 
-[ERRO] O edital 04194239000109-1-000044/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/04194239000109/2026/44
+[ERRO] O edital 00508903000188-1-002470/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/00508903000188/2026/2470
 
-[ERRO] O edital 13795380000140-1-000090/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/13795380000140/2026/90
+[ERRO] O edital 00394452000103-1-026318/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/00394452000103/2026/26318
 
-[ERRO] O edital 13782461000105-1-000052/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/13782461000105/2026/52
+[ERRO] O edital 00394452000103-1-026319/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/00394452000103/2026/26319
 
-[ERRO] O edital 01616519000161-1-000103/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/01616519000161/2026/103
+[ERRO] O edital 27165638000139-1-000326/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/27165638000139/2026/326
 
-[ERRO] O edital 44956238000160-1-000064/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/44956238000160/2026/64
+[ERRO] O edital 27080605000196-1-001476/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/27080605000196/2026/1476
 
-[ERRO] O edital 10459591000113-1-000107/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/10459591000113/2026/107
+[ERRO] O edital 27167444000172-1-000248/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/27167444000172/2026/248
 
-[ERRO] O edital 01105329000180-1-000214/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/01105329000180/2026/214
+[ERRO] O edital 27165562000141-1-000123/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/27165562000141/2026/123
 
-[ERRO] O edital 25107525000151-1-000482/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/25107525000151/2026/482
+[ERRO] O edital 27108141000189-1-000069/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/27108141000189/2026/69
 
-[ERRO] O edital 04750108000152-1-000043/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/04750108000152/2026/43
+[ERRO] O edital 27167444000172-1-000249/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/27167444000172/2026/249
 
-[ERRO] O edital 03532661000156-1-000097/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/03532661000156/2026/97
+[ERRO] O edital 06082820000156-1-000121/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/06082820000156/2026/121
 
-[ERRO] O edital 01137116000130-1-000049/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/01137116000130/2026/49
+[ERRO] O edital 06082820000156-1-000122/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/06082820000156/2026/122
 
-[ERRO] O edital 01006232000110-1-000059/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/01006232000110/2026/59
+[ERRO] O edital 05303144000130-1-000027/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/05303144000130/2026/27
 
-[ERRO] O edital 18186718000180-1-000057/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/18186718000180/2026/57
+[ERRO] O edital 06307102000130-1-000628/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/06307102000130/2026/628
 
-[ERRO] O edital 76205814000124-1-000226/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/76205814000124/2026/226
+[ERRO] O edital 10735145000194-1-000361/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/10735145000194/2026/361
 
-[ERRO] O edital 76282656000106-1-000780/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/76282656000106/2026/780
+[ERRO] O edital 15126437000305-1-005118/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/15126437000305/2026/5118
 
-[ERRO] O edital 95719449000110-1-000262/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/95719449000110/2026/262
+[ERRO] O edital 10735145000194-1-000362/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/10735145000194/2026/362
 
-[ERRO] O edital 76282656000106-1-000919/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-18T08:30:00-03:00, coleta em 2026-12-18T11:38:51.644Z
-  Edital: https://pncp.gov.br/app/editais/76282656000106/2026/919
+[ERRO] O edital 01608475000128-1-000033/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/01608475000128/2026/33
 
-[AVISO] O edital 01602022000194-1-000003/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "SERVIÇOS"
-  Edital: https://pncp.gov.br/app/editais/01602022000194/2026/3
+[ERRO] O edital 12600146000157-1-000078/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/12600146000157/2026/78
 
-[AVISO] O edital 01602022000194-1-000004/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "SERVIÇOS"
-  Edital: https://pncp.gov.br/app/editais/01602022000194/2026/4
+[ERRO] O edital 12600146000157-1-000086/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/12600146000157/2026/86
 
-[AVISO] O edital 13595251000108-1-000074/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "Obras comuns"
-  Edital: https://pncp.gov.br/app/editais/13595251000108/2026/74
+[ERRO] O edital 15358498000136-1-000010/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/15358498000136/2026/10
 
-[AVISO] O edital 13420609000161-1-000150/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "NOBREAK"
-  Edital: https://pncp.gov.br/app/editais/13420609000161/2026/150
+[ERRO] O edital 33772773000145-1-000009/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/33772773000145/2026/9
 
-[AVISO] O edital 13927801000300-1-000200/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "Buffet"
-  Edital: https://pncp.gov.br/app/editais/13927801000300/2026/200
+[ERRO] O edital 00394502000144-1-013922/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/00394502000144/2026/13922
 
-[AVISO] O edital 00402552000126-1-000781/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "Geladeira."
-  Edital: https://pncp.gov.br/app/editais/00402552000126/2026/781
+[ERRO] O edital 29141322000132-1-000288/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/29141322000132/2026/288
+
+[ERRO] O edital 29141322000132-1-000289/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/29141322000132/2026/289
+
+[ERRO] O edital 29141322000132-1-000293/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/29141322000132/2026/293
+
+[ERRO] O edital 29141322000132-1-000295/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/29141322000132/2026/295
+
+[ERRO] O edital 00394502000144-1-018258/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/00394502000144/2026/18258
+
+[ERRO] O edital 27759380000107-1-000021/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/27759380000107/2026/21
+
+[ERRO] O edital 00394460000141-1-000892/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/00394460000141/2026/892
+
+[ERRO] O edital 27759380000107-1-000022/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/27759380000107/2026/22
+
+[ERRO] O edital 27759380000107-1-000023/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/27759380000107/2026/23
+
+[ERRO] O edital 42498733000148-1-002428/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/42498733000148/2026/2428
+
+[ERRO] O edital 42521088000137-1-000094/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/42521088000137/2026/94
+
+[ERRO] O edital 39563911000162-1-000274/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/39563911000162/2026/274
+
+[ERRO] O edital 00662270000168-1-000104/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/00662270000168/2026/104
+
+[ERRO] O edital 34164319000174-1-000230/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/34164319000174/2026/230
+
+[ERRO] O edital 42498733000148-1-002430/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:00:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/42498733000148/2026/2430
+
+[ERRO] O edital 77819605000133-1-000068/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:10:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/77819605000133/2026/68
+
+[ERRO] O edital 78600491000107-1-000132/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:10:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/78600491000107/2026/132
+
+[ERRO] O edital 01254422000156-1-000146/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
+  Evidência: encerrou em 2026-12-21T08:10:00-03:00, coleta em 2026-12-21T11:12:52.298Z
+  Edital: https://pncp.gov.br/app/editais/01254422000156/2026/146
 
 [AVISO] O edital 92454776000108-1-000151/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "COMBUSTÍVEIS"
@@ -164,16 +233,12 @@ Encontrados 21 erro(s), 4 suspeita(s) e 50 aviso(s).
   Evidência: objeto declarado: "MATERIAL"
   Edital: https://pncp.gov.br/app/editais/88067780000138/2026/163
 
-[AVISO] O edital 03389126000198-1-000184/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "câmera 360°"
-  Edital: https://pncp.gov.br/app/editais/03389126000198/2026/184
-
 [AVISO] O edital 94706033000103-1-000222/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "MEIAS"
   Edital: https://pncp.gov.br/app/editais/94706033000103/2026/222
 
 [SUSPEITA] No edital 04246653000106-1-000005/2026, do órgão FUNDO DE ASSISTENCIA SOCIAL DA POLICIA MILITAR, o valor estimado parece incoerente — possivelmente erro de digitação na fonte.
-  Evidência: valor declarado R$ 3.900.000.000,00, contra máximo de R$ 2.440.448.947,19 entre os demais Credenciamento deste conjunto
+  Evidência: valor declarado R$ 3.900.000.000,00, contra máximo de R$ 906.460.674,00 entre os demais Credenciamento deste conjunto
   Hipótese: Mais de uma correção de escala é compatível com a faixa observada em Credenciamento (dividido por 10 daria R$ 390.000.000,00; dividido por 100 daria R$ 39.000.000,00; dividido por 1.000 daria R$ 3.900.000,00; dividido por 10.000 daria R$ 390.000,00). **Não é possível determinar qual seria o valor correto** a partir do dado disponível.
   Edital: https://pncp.gov.br/app/editais/04246653000106/2026/5
 
@@ -205,10 +270,6 @@ Encontrados 21 erro(s), 4 suspeita(s) e 50 aviso(s).
   Evidência: objeto declarado: "OBRAS"
   Edital: https://pncp.gov.br/app/editais/92402510000103/2026/178
 
-[AVISO] O edital 16695025000197-1-001532/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "tinta"
-  Edital: https://pncp.gov.br/app/editais/16695025000197/2026/1532
-
 [AVISO] O edital 01740588000182-1-000114/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "PLATAFORMA BNC"
   Edital: https://pncp.gov.br/app/editais/01740588000182/2026/114
@@ -221,25 +282,26 @@ Encontrados 21 erro(s), 4 suspeita(s) e 50 aviso(s).
   Evidência: objeto declarado: "EQUIPAMENTOS"
   Edital: https://pncp.gov.br/app/editais/88349238000178/2026/296
 
-[AVISO] O edital 16695025000197-1-001470/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "persianas"
-  Edital: https://pncp.gov.br/app/editais/16695025000197/2026/1470
+[AVISO] O edital 88349238000178-1-000300/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "EQUIPAMENTOS"
+  Edital: https://pncp.gov.br/app/editais/88349238000178/2026/300
 
 [AVISO] O edital 93235950000186-1-000866/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "OBRAS EM GERAL"
   Edital: https://pncp.gov.br/app/editais/93235950000186/2026/866
 
+[AVISO] O edital 91987719000113-1-000262/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "BENS"
+  Edital: https://pncp.gov.br/app/editais/91987719000113/2026/262
+
 [AVISO] O edital 92122712000100-1-000340/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "ARBITRAGEM"
   Edital: https://pncp.gov.br/app/editais/92122712000100/2026/340
 
-[AVISO] O edital 15180714000104-1-000323/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "OPME"
-  Edital: https://pncp.gov.br/app/editais/15180714000104/2026/323
-
-[AVISO] O edital 16695025000197-1-001540/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "Memorando 631"
-  Edital: https://pncp.gov.br/app/editais/16695025000197/2026/1540
+[SUSPEITA] No edital 28741080000155-1-000003/2026, do órgão MUNICIPIO DE ITABORAI, o valor estimado parece incoerente — possivelmente erro de digitação na fonte.
+  Evidência: valor declarado R$ 7.871.553.320,00, contra máximo de R$ 906.460.674,00 entre os demais Credenciamento deste conjunto
+  Hipótese: Mais de uma correção de escala é compatível com a faixa observada em Credenciamento (dividido por 10 daria R$ 787.155.332,00; dividido por 100 daria R$ 78.715.533,20; dividido por 1.000 daria R$ 7.871.553,32; dividido por 10.000 daria R$ 787.155,33). **Não é possível determinar qual seria o valor correto** a partir do dado disponível.
+  Edital: https://pncp.gov.br/app/editais/28741080000155/2026/3
 
 [AVISO] O edital 01298975000100-1-000233/2025 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "CREDENCIAMENTO"
@@ -248,6 +310,10 @@ Encontrados 21 erro(s), 4 suspeita(s) e 50 aviso(s).
 [AVISO] O edital 00394494011332-1-000007/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "C3R Sul"
   Edital: https://pncp.gov.br/app/editais/00394494011332/2026/7
+
+[AVISO] O edital 00394452000103-1-001311/2027 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "Medicamentos"
+  Edital: https://pncp.gov.br/app/editais/00394452000103/2027/1311
 
 [AVISO] O edital 13937032000160-1-003276/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "RAÇÃO HUMANA."
@@ -265,9 +331,9 @@ Encontrados 21 erro(s), 4 suspeita(s) e 50 aviso(s).
   Evidência: objeto declarado: "CONTENTORES"
   Edital: https://pncp.gov.br/app/editais/88818299000137/2026/442
 
-[AVISO] O edital 21154877000107-1-000353/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "RP DIVISÓRIAS"
-  Edital: https://pncp.gov.br/app/editais/21154877000107/2026/353
+[AVISO] O edital 15180714000104-1-000323/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "OPME"
+  Edital: https://pncp.gov.br/app/editais/15180714000104/2026/323
 
 [AVISO] O edital 88067780000138-1-000165/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Obras"
@@ -276,14 +342,6 @@ Encontrados 21 erro(s), 4 suspeita(s) e 50 aviso(s).
 [AVISO] O edital 88818299000137-1-000429/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "PAVIMENTAÇÃO"
   Edital: https://pncp.gov.br/app/editais/88818299000137/2026/429
-
-[AVISO] O edital 17503475000101-1-000257/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "REAGENTES"
-  Edital: https://pncp.gov.br/app/editais/17503475000101/2026/257
-
-[AVISO] O edital 17503475000101-1-000264/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "REAGENTES"
-  Edital: https://pncp.gov.br/app/editais/17503475000101/2026/264
 
 [AVISO] O edital 88818299000137-1-000438/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "PAVIMENTAÇÃO"
@@ -313,6 +371,10 @@ Encontrados 21 erro(s), 4 suspeita(s) e 50 aviso(s).
 [AVISO] O edital 00394502000144-1-001059/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "Credenciamento"
   Edital: https://pncp.gov.br/app/editais/00394502000144/2026/1059
+
+[AVISO] O edital 13595251000108-1-000082/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
+  Evidência: objeto declarado: "Obras comuns"
+  Edital: https://pncp.gov.br/app/editais/13595251000108/2026/82
 
 [SUSPEITA] No edital 03353358000196-1-000002/2027, do órgão MINISTERIO DO DESENVOLVIMENTO REGIONAL, o valor estimado parece incoerente — possivelmente erro de digitação na fonte.
   Evidência: valor declarado R$ 13.652.005.167,54, contra máximo de R$ 1.004.249.630,25 entre os demais Concorrência - Presencial deste conjunto
