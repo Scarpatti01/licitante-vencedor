@@ -150,6 +150,10 @@
   },
   {
    "uf": "AP",
+   "slug": "porto-grande"
+  },
+  {
+   "uf": "AP",
    "slug": "santana"
   },
   {
@@ -319,6 +323,10 @@
   {
    "uf": "BA",
    "slug": "ibirapua"
+  },
+  {
+   "uf": "BA",
+   "slug": "ibotirama"
   },
   {
    "uf": "BA",
@@ -2182,6 +2190,10 @@
   },
   {
    "uf": "MG",
+   "slug": "claudio"
+  },
+  {
+   "uf": "MG",
    "slug": "coimbra"
   },
   {
@@ -2231,6 +2243,10 @@
   {
    "uf": "MG",
    "slug": "coronel-fabriciano"
+  },
+  {
+   "uf": "MG",
+   "slug": "coronel-murta"
   },
   {
    "uf": "MG",
@@ -6310,6 +6326,10 @@
   },
   {
    "uf": "SC",
+   "slug": "luzerna"
+  },
+  {
+   "uf": "SC",
    "slug": "mafra"
   },
   {
@@ -7279,6 +7299,10 @@
   {
    "uf": "SP",
    "slug": "juquia"
+  },
+  {
+   "uf": "SP",
+   "slug": "juquitiba"
   },
   {
    "uf": "SP",
