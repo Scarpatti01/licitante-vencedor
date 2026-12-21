@@ -129,6 +129,26 @@ describe("a página de preços não promete o que não existe", () => {
     expect(codigo).not.toMatch(/\b(Um|Dois|Três|Quatro|Cinco|Seis) planos\b/);
   });
 
+  it("todo plano tem a frase do que muda na semana de quem assina", () => {
+    // O cartão mostra `NA_SUA_SEMANA[plano.codigo]`. Plano novo sem frase
+    // apareceria com "Na sua semana:" seguido de nada.
+    const bloco = PAGINA.slice(PAGINA.indexOf("const NA_SUA_SEMANA"), PAGINA.indexOf("const DIAS_UTEIS_NO_MES"));
+    for (const p of PLANOS) {
+      expect(bloco, `${p.codigo} não tem frase em NA_SUA_SEMANA`).toMatch(new RegExp(`\\b${p.codigo}:`));
+    }
+  });
+
+  it("a frase dos planos de lista não promete leitura", () => {
+    // A mesma régua das listas de cada plano, aplicada à frase do cartão.
+    const bloco = PAGINA.slice(PAGINA.indexOf("const NA_SUA_SEMANA"), PAGINA.indexOf("const DIAS_UTEIS_NO_MES"));
+    for (const p of PLANOS.filter((x) => x.profundidade === "lista")) {
+      const linha = bloco.split("\n").find((l) => l.trim().startsWith(`${p.codigo}:`)) ?? "";
+      expect(linha, `${p.codigo} promete leitura na frase do cartão`).not.toMatch(
+        /leitura|lemos|lido|exigência|habilitação/i,
+      );
+    }
+  });
+
   it("diz que ainda não dá para assinar", () => {
     // O dia em que a cobrança abrir, esta seção sai — e o teste cai, obrigando
     // quem ligou o checkout a conferir o resto do texto junto.
