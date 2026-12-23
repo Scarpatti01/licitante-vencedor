@@ -3782,6 +3782,10 @@
   },
   {
    "uf": "PE",
+   "slug": "afranio"
+  },
+  {
+   "uf": "PE",
    "slug": "alianca"
   },
   {
@@ -5263,6 +5267,10 @@
   {
    "uf": "RN",
    "slug": "caico"
+  },
+  {
+   "uf": "RN",
+   "slug": "campo-redondo"
   },
   {
    "uf": "RN",
@@ -8071,6 +8079,10 @@
   {
    "uf": "TO",
    "slug": "wanderlandia"
+  },
+  {
+   "uf": "TO",
+   "slug": "xambioa"
   }
  ]
 }
