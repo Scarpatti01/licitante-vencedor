@@ -1,24 +1,18 @@
 # Revisão da coleta
 
 ```
-Revisão dos dados — 19285 editais coletados em 2026-12-24T10:55:52.506Z.
+Revisão dos dados — 19840 editais coletados em 2026-12-24T12:50:09.347Z.
 
-ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 23 foram coletadas por inteiro, 0 ficaram parciais e 4 não trouxeram nada.
+ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 25 foram coletadas por inteiro, 0 ficaram parciais e 2 não trouxeram nada.
 
-  Completas (representadas por inteiro nos números abaixo): AC, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SP
+  Completas (representadas por inteiro nos números abaixo): AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP
   Sem coleta (nenhum edital; NÃO estão representadas nos números abaixo):
-    AL: não coletada nesta rodada
-    PB: não coletada nesta rodada
-    SE: não coletada nesta rodada
+    AC: não coletada nesta rodada
     TO: não coletada nesta rodada
 
-  Os 19285 editais revisados vêm de AC, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SP.
+  Os 19840 editais revisados vêm de AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP.
 
-Encontrados 1 erro(s), 2 suspeita(s) e 55 aviso(s).
-
-[ERRO] O edital 76247352000108-1-000130/2026 veio na consulta de propostas abertas, mas o prazo já havia encerrado no momento da coleta.
-  Evidência: encerrou em 2026-12-24T07:50:00-03:00, coleta em 2026-12-24T10:55:52.506Z
-  Edital: https://pncp.gov.br/app/editais/76247352000108/2026/130
+Encontrados 0 erro(s), 2 suspeita(s) e 55 aviso(s).
 
 [AVISO] O edital 03277610000125-1-000676/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "OXIMETAZOLINA"
