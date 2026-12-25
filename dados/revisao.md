@@ -1,22 +1,18 @@
 # Revisão da coleta
 
 ```
-Revisão dos dados — 19840 editais coletados em 2026-12-24T12:50:09.347Z.
+Revisão dos dados — 18402 editais coletados em 2026-12-25T11:06:08.670Z.
 
 ATENÇÃO — cobertura incompleta. Das 27 UFs solicitadas, 25 foram coletadas por inteiro, 0 ficaram parciais e 2 não trouxeram nada.
 
-  Completas (representadas por inteiro nos números abaixo): AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP
+  Completas (representadas por inteiro nos números abaixo): AC, AL, AM, AP, BA, CE, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SE, SP, TO
   Sem coleta (nenhum edital; NÃO estão representadas nos números abaixo):
-    AC: não coletada nesta rodada
-    TO: não coletada nesta rodada
+    DF: não coletada nesta rodada
+    SC: não coletada nesta rodada
 
-  Os 19840 editais revisados vêm de AL, AM, AP, BA, CE, DF, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SC, SE, SP.
+  Os 18402 editais revisados vêm de AC, AL, AM, AP, BA, CE, ES, GO, MA, MG, MS, MT, PA, PB, PE, PI, PR, RJ, RN, RO, RR, RS, SE, SP, TO.
 
-Encontrados 0 erro(s), 2 suspeita(s) e 55 aviso(s).
-
-[AVISO] O edital 03277610000125-1-000676/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
-  Evidência: objeto declarado: "OXIMETAZOLINA"
-  Edital: https://pncp.gov.br/app/editais/03277610000125/2026/676
+Encontrados 0 erro(s), 2 suspeita(s) e 54 aviso(s).
 
 [AVISO] O edital 09025418000128-1-000010/2026 tem descrição de objeto curta demais para dizer o que está sendo comprado.
   Evidência: objeto declarado: "TERCEIRIZADO"
@@ -228,7 +224,7 @@ Encontrados 0 erro(s), 2 suspeita(s) e 55 aviso(s).
   Edital: https://pncp.gov.br/app/editais/94706132000187/2026/4
 
 [SUSPEITA] No edital 07820337000194-1-000021/2026, do órgão COORDENACAO DA REGIAO METROPOLITANA DE CURTIBA - COMEC, o valor estimado parece incoerente — possivelmente erro de digitação na fonte.
-  Evidência: valor declarado R$ 8.800.215.723,37, contra máximo de R$ 13.652.005.167,54 entre os demais Concorrência - Presencial deste conjunto
+  Evidência: valor declarado R$ 8.800.215.723,37, contra máximo de R$ 1.145.256.787,91 entre os demais Concorrência - Presencial deste conjunto
   Hipótese: Mais de uma correção de escala é compatível com a faixa observada em Concorrência - Presencial (dividido por 10 daria R$ 880.021.572,34; dividido por 100 daria R$ 88.002.157,23; dividido por 1.000 daria R$ 8.800.215,72). **Não é possível determinar qual seria o valor correto** a partir do dado disponível.
   Edital: https://pncp.gov.br/app/editais/07820337000194/2026/21
 
@@ -244,5 +240,5 @@ Encontrados 0 erro(s), 2 suspeita(s) e 55 aviso(s).
   Evidência: objeto declarado: "Obras comuns"
   Edital: https://pncp.gov.br/app/editais/13595251000108/2026/82
 
-87% dos editais têm valor estimado informado pelo órgão; nos demais o campo veio vazio na fonte e nenhum valor foi estimado por nós.
+86% dos editais têm valor estimado informado pelo órgão; nos demais o campo veio vazio na fonte e nenhum valor foi estimado por nós.
 ```
