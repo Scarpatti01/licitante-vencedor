@@ -1,8 +1,8 @@
 {
-  "coletadoEm": "2026-12-26T10:47:57.246Z",
+  "coletadoEm": "2026-12-26T12:10:34.955Z",
   "totais": {
-    "abertos": 20532,
-    "novos": 3,
+    "abertos": 20541,
+    "novos": 5,
     "encerramEm24h": 4
   },
   "ufs": [
@@ -594,8 +594,8 @@
     },
     {
       "uf": "MG",
-      "abertos": 3148,
-      "novos": 0,
+      "abertos": 3158,
+      "novos": 2,
       "encerramEm24h": 0,
       "perfil": {
         "porCategoria": [
@@ -613,11 +613,11 @@
           },
           {
             "rotulo": "Medicamentos e insumos de saúde",
-            "quantidade": 154
+            "quantidade": 155
           },
           {
             "rotulo": "Limpeza e conservação",
-            "quantidade": 150
+            "quantidade": 151
           },
           {
             "rotulo": "Alimentação escolar",
@@ -625,17 +625,17 @@
           },
           {
             "rotulo": "Outros",
-            "quantidade": 1692
+            "quantidade": 1700
           }
         ],
         "porModalidade": [
           {
             "rotulo": "Pregão - Eletrônico",
-            "quantidade": 1552
+            "quantidade": 1553
           },
           {
             "rotulo": "Credenciamento",
-            "quantidade": 916
+            "quantidade": 924
           },
           {
             "rotulo": "Concorrência - Eletrônica",
@@ -643,7 +643,7 @@
           },
           {
             "rotulo": "Dispensa",
-            "quantidade": 236
+            "quantidade": 237
           },
           {
             "rotulo": "Pregão - Presencial",
@@ -656,19 +656,6 @@
         ]
       },
       "editais": [
-        {
-          "id": "18332619000169-1-000030/2026",
-          "objeto": "aquisição de material esportivo",
-          "orgao": "MUNICIPIO DE MATHIAS LOBATO",
-          "uf": "MG",
-          "municipio": "Mathias Lobato",
-          "municipioSlug": "mathias-lobato",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 296972.65,
-          "publicadoEm": "2026-12-16T16:37:40+00:00",
-          "encerramentoProposta": "2026-12-28T10:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/18332619000169/2026/30"
-        },
         {
           "id": "25206558000159-1-000022/2026",
           "objeto": "Contratação de solução de correio eletrônico corporativo em nuvem, baseada no Google Workspace Business Standard ou solução equivalente, para disponibilização de 30 (trinta) contas individuais, com caixas postais próprias, administração centralizada e manutenção do domínio institucional @camarasaofrancisco.mg.gov.br, pelo período de 12 (doze) meses, incluindo implantação, migração do provedor atual, configuração, testes, suporte e orientação inicial.",
@@ -683,6 +670,19 @@
           "link": "https://pncp.gov.br/app/editais/25206558000159/2026/22"
         },
         {
+          "id": "18332619000169-1-000030/2026",
+          "objeto": "aquisição de material esportivo",
+          "orgao": "MUNICIPIO DE MATHIAS LOBATO",
+          "uf": "MG",
+          "municipio": "Mathias Lobato",
+          "municipioSlug": "mathias-lobato",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 296972.65,
+          "publicadoEm": "2026-12-16T16:37:40+00:00",
+          "encerramentoProposta": "2026-12-28T10:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/18332619000169/2026/30"
+        },
+        {
           "id": "05461142000170-1-000179/2026",
           "objeto": "Concessão onerosa de espaço público no Centro de Convivência da Cidade Administrativa Presidente Tancredo de Almeida Neves, para exploração de serviço de restaurante ¿ recadastramento do Pregão Eletrônico nº 1501561 44/2026 - ¿ data da sessão 06/10/2026 ¿ data da homologação 23/11/2026",
           "orgao": "SECRETARIA DE ESTADO DE PLANEJAMENTO E GESTAO",
@@ -694,6 +694,19 @@
           "publicadoEm": "2026-12-15T13:26:06+00:00",
           "encerramentoProposta": "2026-12-28T10:00:18+00:00",
           "link": "https://pncp.gov.br/app/editais/05461142000170/2026/179"
+        },
+        {
+          "id": "19110162000100-1-000345/2026",
+          "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO DE PEÇAS DE REPOSIÇÃO PARA EQUIPAMENTOS LABORATORIAIS",
+          "orgao": "FUNDACAO HOSPITALAR DO MUNICIPIO DE VARGINHA FHOMUV",
+          "uf": "MG",
+          "municipio": "Varginha",
+          "municipioSlug": "varginha",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 173168.26,
+          "publicadoEm": "2026-12-11T10:13:29+00:00",
+          "encerramentoProposta": "2026-12-28T10:30:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/19110162000100/2026/345"
         },
         {
           "id": "22679153000140-1-000122/2026",
@@ -720,19 +733,6 @@
           "publicadoEm": "2026-12-21T19:04:13+00:00",
           "encerramentoProposta": "2026-12-28T10:30:00+00:00",
           "link": "https://pncp.gov.br/app/editais/73920332000168/2026/30"
-        },
-        {
-          "id": "19110162000100-1-000345/2026",
-          "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO DE PEÇAS DE REPOSIÇÃO PARA EQUIPAMENTOS LABORATORIAIS",
-          "orgao": "FUNDACAO HOSPITALAR DO MUNICIPIO DE VARGINHA FHOMUV",
-          "uf": "MG",
-          "municipio": "Varginha",
-          "municipioSlug": "varginha",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 173168.26,
-          "publicadoEm": "2026-12-11T10:13:29+00:00",
-          "encerramentoProposta": "2026-12-28T10:30:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/19110162000100/2026/345"
         },
         {
           "id": "01620744000171-1-000080/2026",
@@ -785,6 +785,110 @@
           "publicadoEm": "2026-11-13T16:10:51+00:00",
           "encerramentoProposta": "2026-12-28T11:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/18132464000117/2026/84"
+        },
+        {
+          "id": "18296673000104-1-000085/2026",
+          "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO, EM PONTOS PREVIAMENTE CADASTRADOS DO MUNICÍPIO DE PAINEIRAS/MG, DE ALTEAMENTO, ADEQUAÇÃO E RECOMPOSIÇÃO DOS POÇOS DE VISITA (PVS) INTEGRANTES DO SISTEMA DE ESGOTAMENTO SANITÁRIO, INCLUINDO DEMOLIÇÕES LOCALIZADAS, REGULARIZAÇÃO DO GREIDE, INTERVENÇÕES ESTRUTURAIS JUSTIFICADAS, FORNECIMENTO E INSTALAÇÃO DE COMPONENTES, SUBSTITUIÇÃO DE TAMPÕES E RECOMPOSIÇÃO DOS PAVIMENTOS AFETADOS, CONFORME PROJETO, LEVANTAMENTO TÉCNICO, ORÇAMENTO E ESPECIFICAÇÕES., com critério de julgamento: MENOR PREÇO POR ITEM.",
+          "orgao": "MUNICIPIO DE PAINEIRAS",
+          "uf": "MG",
+          "municipio": "Paineiras",
+          "municipioSlug": "paineiras",
+          "modalidade": "Concorrência - Eletrônica",
+          "valorEstimado": 219241.59,
+          "publicadoEm": "2026-11-18T15:08:27+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/18296673000104/2026/85"
+        },
+        {
+          "id": "22680672000128-1-000089/2026",
+          "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE GERENCIAMENTO ELETRÔNICO DA FROTA MUNICIPAL, COM ADMINISTRAÇÃO DE REDE CREDENCIADA, FORNECIMENTO PARCELADO DE PEÇAS, ACESSÓRIOS E INSUMOS E PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA DOS VEÍCULOS, MÁQUINAS E EQUIPAMENTOS DA PREFEITURA DE CORAÇÃO DE JESUS/MG",
+          "orgao": "MUNICIPIO DE CORACAO DE JESUS",
+          "uf": "MG",
+          "municipio": "Coração de Jesus",
+          "municipioSlug": "coracao-de-jesus",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 9536608.99,
+          "publicadoEm": "2026-12-16T16:29:06+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/22680672000128/2026/89"
+        },
+        {
+          "id": "17879859000115-1-000169/2026",
+          "objeto": "Aquisição de material de consumo, em atendimento a Faculdade de Ciências Farmacêuticas, da Universidade Federal de Alfenas – UNIFAL-MG. Todos os encargos e frete deverão estar inclusos. Todas as informações e descrição detalhada dos itens/serviços encontram-se no Termo de Referência e Aviso de Dispensa Eletrônica publicados na página de licitações da Unifal-MG, www.unifal-mg.edu.br/licitacoes, link Dispensa de Licitação Eletrônica em andamento.",
+          "orgao": "UNIVERSIDADE FEDERAL DE ALFENAS - UNIFAL-MG",
+          "uf": "MG",
+          "municipio": "Alfenas",
+          "municipioSlug": "alfenas",
+          "modalidade": "Dispensa",
+          "valorEstimado": 17077.8,
+          "publicadoEm": "2026-12-17T14:26:55+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/17879859000115/2026/169"
+        },
+        {
+          "id": "17879859000115-1-000171/2026",
+          "objeto": "Aquisição de camisetas, em atendimento a Pró-Reitoria de Extensão e Cultura (PROEC), da Universidade Federal de Alfenas – UNIFAL-MG. Todos os encargos e frete deverão estar inclusos. Todas as informações e descrição detalhada dos itens/serviços encontram-se no Termo de Referência e Aviso de Dispensa Eletrônica publicados na página de licitações da Unifal-MG, www.unifal-mg.edu.br/licitacoes, link Dispensa de Licitação Eletrônica em andamento.",
+          "orgao": "UNIVERSIDADE FEDERAL DE ALFENAS - UNIFAL-MG",
+          "uf": "MG",
+          "municipio": "Alfenas",
+          "municipioSlug": "alfenas",
+          "modalidade": "Dispensa",
+          "valorEstimado": 2175,
+          "publicadoEm": "2026-12-21T19:04:47+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/17879859000115/2026/171"
+        },
+        {
+          "id": "00394460000141-1-000911/2026",
+          "objeto": "Aquisição de compressores de ar e calibradores de pneus conforme Termo de Referência,",
+          "orgao": "MINISTERIO DA FAZENDA",
+          "uf": "MG",
+          "municipio": "Belo Horizonte",
+          "municipioSlug": "belo-horizonte",
+          "modalidade": "Dispensa",
+          "valorEstimado": null,
+          "publicadoEm": "2026-12-21T19:33:56+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/00394460000141/2026/911"
+        },
+        {
+          "id": "16888315000157-1-000067/2026",
+          "objeto": "Contratação serviços de engenharia para instalação de 22 aparelhos de ar - condicionado, com insumos, com capacidades diversificadas, sendo 7( sete) aparelhos tipo split de 60.000 BTUs, 6(seis) de 48.000 BTUs, 8( oito) de 30.000 BTUs e 1( um) de 18.000 BTUs no Campus do Janaúba da Universidade Federal dos Vales do Jequitinhonha e Mucuri - UFVJM.",
+          "orgao": "UNIVERSIDADE FEDERAL DOS VALES DO JEQUITINHONHA E MUCURI",
+          "uf": "MG",
+          "municipio": "Diamantina",
+          "municipioSlug": "diamantina",
+          "modalidade": "Dispensa",
+          "valorEstimado": 16941.23,
+          "publicadoEm": "2026-12-21T20:44:02+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/16888315000157/2026/67"
+        },
+        {
+          "id": "23278690000140-1-000117/2026",
+          "objeto": "Aquisição de 04 (quatro) aparelhos de ar-condicionado, do tipo Split Hi-Wall, com tecnologia Inverter, nas capacidades nominais de 12.000, 18.000, 24.000 e 30.000 BTU/h, destinados à climatização de unidades operacionais e administrativas do Serviço Autônomo de Água e Esgoto - SAAE de Passos/MG.",
+          "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO",
+          "uf": "MG",
+          "municipio": "Passos",
+          "municipioSlug": "passos",
+          "modalidade": "Dispensa",
+          "valorEstimado": 16901.92,
+          "publicadoEm": "2026-12-22T10:35:46+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/23278690000140/2026/117"
+        },
+        {
+          "id": "25769548000121-1-000297/2026",
+          "objeto": "Certificado Digital E-CNPJ A1, sem fornecimento de token que será utilizado na prestação de contas junto aos órgãos Federais e Estaduais e junto a Receita Federal",
+          "orgao": "DEPARTAMENTO MUNICIPAL DE AGUA E ESGOTO",
+          "uf": "MG",
+          "municipio": "Uberlândia",
+          "municipioSlug": "uberlandia",
+          "modalidade": "Dispensa",
+          "valorEstimado": 97.44,
+          "publicadoEm": "2026-12-22T12:04:42+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/25769548000121/2026/297"
         },
         {
           "id": "18244418000100-1-000124/2026",
@@ -1021,19 +1125,6 @@
           "link": "https://pncp.gov.br/app/editais/17879859000115/2026/172"
         },
         {
-          "id": "18296673000104-1-000085/2026",
-          "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO, EM PONTOS PREVIAMENTE CADASTRADOS DO MUNICÍPIO DE PAINEIRAS/MG, DE ALTEAMENTO, ADEQUAÇÃO E RECOMPOSIÇÃO DOS POÇOS DE VISITA (PVS) INTEGRANTES DO SISTEMA DE ESGOTAMENTO SANITÁRIO, INCLUINDO DEMOLIÇÕES LOCALIZADAS, REGULARIZAÇÃO DO GREIDE, INTERVENÇÕES ESTRUTURAIS JUSTIFICADAS, FORNECIMENTO E INSTALAÇÃO DE COMPONENTES, SUBSTITUIÇÃO DE TAMPÕES E RECOMPOSIÇÃO DOS PAVIMENTOS AFETADOS, CONFORME PROJETO, LEVANTAMENTO TÉCNICO, ORÇAMENTO E ESPECIFICAÇÕES., com critério de julgamento: MENOR PREÇO POR ITEM.",
-          "orgao": "MUNICIPIO DE PAINEIRAS",
-          "uf": "MG",
-          "municipio": "Paineiras",
-          "municipioSlug": "paineiras",
-          "modalidade": "Concorrência - Eletrônica",
-          "valorEstimado": 219241.59,
-          "publicadoEm": "2026-11-18T15:08:27+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/18296673000104/2026/85"
-        },
-        {
           "id": "18385088000172-1-000218/2026",
           "objeto": "Registro de Preços para futura e eventual aquisição parcelada de materiais de limpeza, higiene pessoal, descartáveis, utensílios, materiais de consumo, equipamentos auxiliares e Equipamentos de Proteção Individual (EPIs), destinados ao atendimento das necessidades das Secretarias Municipais, departamentos e demais unidades administrativas da Prefeitura Municipal de Manhuaçu/MG.",
           "orgao": "MUNICIPIO DE MANHUACU",
@@ -1084,105 +1175,14 @@
           "publicadoEm": "2026-12-14T18:01:58+00:00",
           "encerramentoProposta": "2026-12-28T11:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/17695032000151/2026/43"
-        },
-        {
-          "id": "22680672000128-1-000089/2026",
-          "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS DE GERENCIAMENTO ELETRÔNICO DA FROTA MUNICIPAL, COM ADMINISTRAÇÃO DE REDE CREDENCIADA, FORNECIMENTO PARCELADO DE PEÇAS, ACESSÓRIOS E INSUMOS E PRESTAÇÃO DE SERVIÇOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA DOS VEÍCULOS, MÁQUINAS E EQUIPAMENTOS DA PREFEITURA DE CORAÇÃO DE JESUS/MG",
-          "orgao": "MUNICIPIO DE CORACAO DE JESUS",
-          "uf": "MG",
-          "municipio": "Coração de Jesus",
-          "municipioSlug": "coracao-de-jesus",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 9536608.99,
-          "publicadoEm": "2026-12-16T16:29:06+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/22680672000128/2026/89"
-        },
-        {
-          "id": "17879859000115-1-000169/2026",
-          "objeto": "Aquisição de material de consumo, em atendimento a Faculdade de Ciências Farmacêuticas, da Universidade Federal de Alfenas – UNIFAL-MG. Todos os encargos e frete deverão estar inclusos. Todas as informações e descrição detalhada dos itens/serviços encontram-se no Termo de Referência e Aviso de Dispensa Eletrônica publicados na página de licitações da Unifal-MG, www.unifal-mg.edu.br/licitacoes, link Dispensa de Licitação Eletrônica em andamento.",
-          "orgao": "UNIVERSIDADE FEDERAL DE ALFENAS - UNIFAL-MG",
-          "uf": "MG",
-          "municipio": "Alfenas",
-          "municipioSlug": "alfenas",
-          "modalidade": "Dispensa",
-          "valorEstimado": 17077.8,
-          "publicadoEm": "2026-12-17T14:26:55+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/17879859000115/2026/169"
-        },
-        {
-          "id": "17879859000115-1-000171/2026",
-          "objeto": "Aquisição de camisetas, em atendimento a Pró-Reitoria de Extensão e Cultura (PROEC), da Universidade Federal de Alfenas – UNIFAL-MG. Todos os encargos e frete deverão estar inclusos. Todas as informações e descrição detalhada dos itens/serviços encontram-se no Termo de Referência e Aviso de Dispensa Eletrônica publicados na página de licitações da Unifal-MG, www.unifal-mg.edu.br/licitacoes, link Dispensa de Licitação Eletrônica em andamento.",
-          "orgao": "UNIVERSIDADE FEDERAL DE ALFENAS - UNIFAL-MG",
-          "uf": "MG",
-          "municipio": "Alfenas",
-          "municipioSlug": "alfenas",
-          "modalidade": "Dispensa",
-          "valorEstimado": 2175,
-          "publicadoEm": "2026-12-21T19:04:47+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/17879859000115/2026/171"
-        },
-        {
-          "id": "00394460000141-1-000911/2026",
-          "objeto": "Aquisição de compressores de ar e calibradores de pneus conforme Termo de Referência,",
-          "orgao": "MINISTERIO DA FAZENDA",
-          "uf": "MG",
-          "municipio": "Belo Horizonte",
-          "municipioSlug": "belo-horizonte",
-          "modalidade": "Dispensa",
-          "valorEstimado": null,
-          "publicadoEm": "2026-12-21T19:33:56+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/00394460000141/2026/911"
-        },
-        {
-          "id": "16888315000157-1-000067/2026",
-          "objeto": "Contratação serviços de engenharia para instalação de 22 aparelhos de ar - condicionado, com insumos, com capacidades diversificadas, sendo 7( sete) aparelhos tipo split de 60.000 BTUs, 6(seis) de 48.000 BTUs, 8( oito) de 30.000 BTUs e 1( um) de 18.000 BTUs no Campus do Janaúba da Universidade Federal dos Vales do Jequitinhonha e Mucuri - UFVJM.",
-          "orgao": "UNIVERSIDADE FEDERAL DOS VALES DO JEQUITINHONHA E MUCURI",
-          "uf": "MG",
-          "municipio": "Diamantina",
-          "municipioSlug": "diamantina",
-          "modalidade": "Dispensa",
-          "valorEstimado": 16941.23,
-          "publicadoEm": "2026-12-21T20:44:02+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/16888315000157/2026/67"
-        },
-        {
-          "id": "23278690000140-1-000117/2026",
-          "objeto": "Aquisição de 04 (quatro) aparelhos de ar-condicionado, do tipo Split Hi-Wall, com tecnologia Inverter, nas capacidades nominais de 12.000, 18.000, 24.000 e 30.000 BTU/h, destinados à climatização de unidades operacionais e administrativas do Serviço Autônomo de Água e Esgoto - SAAE de Passos/MG.",
-          "orgao": "SERVICO AUTONOMO DE AGUA E ESGOTO",
-          "uf": "MG",
-          "municipio": "Passos",
-          "municipioSlug": "passos",
-          "modalidade": "Dispensa",
-          "valorEstimado": 16901.92,
-          "publicadoEm": "2026-12-22T10:35:46+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/23278690000140/2026/117"
-        },
-        {
-          "id": "25769548000121-1-000297/2026",
-          "objeto": "Certificado Digital E-CNPJ A1, sem fornecimento de token que será utilizado na prestação de contas junto aos órgãos Federais e Estaduais e junto a Receita Federal",
-          "orgao": "DEPARTAMENTO MUNICIPAL DE AGUA E ESGOTO",
-          "uf": "MG",
-          "municipio": "Uberlândia",
-          "municipioSlug": "uberlandia",
-          "modalidade": "Dispensa",
-          "valorEstimado": 97.44,
-          "publicadoEm": "2026-12-22T12:04:42+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/25769548000121/2026/297"
         }
       ]
     },
     {
       "uf": "RS",
-      "abertos": 1749,
+      "abertos": 1748,
       "novos": 0,
-      "encerramEm24h": 1,
+      "encerramEm24h": 0,
       "perfil": {
         "porCategoria": [
           {
@@ -1211,7 +1211,7 @@
           },
           {
             "rotulo": "Outros",
-            "quantidade": 885
+            "quantidade": 884
           }
         ],
         "porModalidade": [
@@ -1225,7 +1225,7 @@
           },
           {
             "rotulo": "Credenciamento",
-            "quantidade": 223
+            "quantidade": 222
           },
           {
             "rotulo": "Dispensa",
@@ -1462,6 +1462,32 @@
           "publicadoEm": "2026-12-16T17:06:44+00:00",
           "encerramentoProposta": "2026-12-28T10:59:00+00:00",
           "link": "https://pncp.gov.br/app/editais/94707494000192/2026/993"
+        },
+        {
+          "id": "10729992000146-1-000310/2026",
+          "objeto": "Contratação de empresa especializada para recarga de extintores de incêndio.",
+          "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA SUL-RIO-GRANDENSE - RS",
+          "uf": "RS",
+          "municipio": "Charqueadas",
+          "municipioSlug": "charqueadas",
+          "modalidade": "Dispensa",
+          "valorEstimado": 5357.67,
+          "publicadoEm": "2026-12-21T19:49:53+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/10729992000146/2026/310"
+        },
+        {
+          "id": "00394452000103-1-026558/2026",
+          "objeto": "aquisição de material de expediente para comunicação visual do CMSM, conforme\ncondições, quantidades e exigências estabelecidas neste Aviso de Contratação Direta e seus anexos",
+          "orgao": "COMANDO DO EXERCITO",
+          "uf": "RS",
+          "municipio": "Santa Maria",
+          "municipioSlug": "santa-maria",
+          "modalidade": "Dispensa",
+          "valorEstimado": 8576.77,
+          "publicadoEm": "2026-12-22T19:37:59+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/00394452000103/2026/26558"
         },
         {
           "id": "00394452000103-1-026534/2026",
@@ -1735,32 +1761,6 @@
           "publicadoEm": "2026-12-09T12:42:10+00:00",
           "encerramentoProposta": "2026-12-28T11:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/87568911000106/2026/175"
-        },
-        {
-          "id": "87564381000110-1-000328/2026",
-          "objeto": "Registro de preços para a aquisição futura, eventual e parcelada de combustíveis automotivos (gasolina C comum, gasolina C aditivada, óleo diesel B S10 e óleo diesel B S500) e de Agente Redutor Líquido Automotivo (ARLA 32), fornecidos no posto revendedor localizado no perímetro urbano do Município de Ibirubá/RS.",
-          "orgao": "MUNICIPIO DE IBIRUBA",
-          "uf": "RS",
-          "municipio": "Ibirubá",
-          "municipioSlug": "ibiruba",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": null,
-          "publicadoEm": "2026-12-11T12:42:50+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/87564381000110/2026/328"
-        },
-        {
-          "id": "89030639000123-1-000065/2026",
-          "objeto": "Contratação de empresa especializada para execução da construção de uma ponte de concreto sobre o Rio Baitaca, na localidade de Linha Peixe Baixo, interior do Município de Liberato Salzano/RS, em conformidade com o Convênio FPE nº 1988/2026 - Processo n° 26/2600-0000580-9, celebrado com o Estado do Rio Grande do Sul, por intermédio da Secretaria de Desenvolvimento Urbano e Metropolitano, no âmbito do Programa Conexões RS.",
-          "orgao": "MUNICIPIO DE LIBERATO SALZANO",
-          "uf": "RS",
-          "municipio": "Liberato Salzano",
-          "municipioSlug": "liberato-salzano",
-          "modalidade": "Concorrência - Eletrônica",
-          "valorEstimado": 2119149.87,
-          "publicadoEm": "2026-11-13T18:38:46+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/89030639000123/2026/65"
         }
       ]
     },
@@ -1907,6 +1907,32 @@
           "link": "https://pncp.gov.br/app/editais/00394544000185/2026/2788"
         },
         {
+          "id": "83021881000154-1-000153/2026",
+          "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA EVENTUAL AQUISIÇÃO E INSTALAÇÃO DE ASSENTOS CONVENCIONAIS, DE PLÁSTICO, EM POLIPROPILENO, DESTINADOS À ARQUIBANCADA DO GINÁSIO MUNICIPAL DE ESPORTES THEOBALDO ROOS, VISANDO SUPRIR AS NECESSIDADES DA SECRETARIA MUNICIPAL DE ESPORTE E CULTURA DO MUNICÍPIO DE SAUDADES/SC",
+          "orgao": "MUNICIPIO DE SAUDADES",
+          "uf": "SC",
+          "municipio": "Saudades",
+          "municipioSlug": "saudades",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 100761.6,
+          "publicadoEm": "2026-12-07T16:10:45+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/83021881000154/2026/153"
+        },
+        {
+          "id": "95995247000100-1-000220/2026",
+          "objeto": "CONTRATAÇÃO DE EMPRESAS ESPECIALIZADAS PARA FORNECIMENTO DE INFRAESTRUTURA E PRESTAÇÃO DE SERVIÇOS NECESSÁRIOS À REALIZAÇÃO DA FESTA DO MUNICÍPIO DE ARVOREDO E DO ATO DE ESCOLHA DAS SOBERANAS, NO DIA 09 DE JANEIRO DE 2027, NO CENTRO COMUNITÁRIO DE ARVOREDO/SC, COMPREENDENDO LOCAÇÃO DE GERADOR DE ENERGIA ELÉTRICA DE 260 KVA, SERVIÇOS DE SEGURANÇA, FOTOGRAFIA, FILMAGEM E TRANSMISSÃO SIMULTÂNEA DE IMAGENS PARA PAINEL DE LED EXISTENTE NO LOCAL, BEM COMO SERVIÇOS DE DECORAÇÃO DOS AMBIENTES DO EVENTO.",
+          "orgao": "MUNICIPIO DE ARVOREDO",
+          "uf": "SC",
+          "municipio": "Arvoredo",
+          "municipioSlug": "arvoredo",
+          "modalidade": "Dispensa",
+          "valorEstimado": 24755.36,
+          "publicadoEm": "2026-12-18T13:13:43+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/95995247000100/2026/220"
+        },
+        {
           "id": "16780795000138-1-000061/2026",
           "objeto": "Contratação de pessoa jurídica especializada para a execução dos serviços de reforma da EEB Taquaraçu, com área total de 427,47m², localizada na Rua Vinícius de Jordão, localizada no bairro Taquaraçu, no Município de Pescaria Brava no Estado de Santa Catarina, conforme condições, quantidades e exigências estabelecidas neste Edital e seus anexos.",
           "orgao": "MUNICIPIO DE PESCARIA BRAVA",
@@ -1944,19 +1970,6 @@
           "publicadoEm": "2026-12-10T11:52:40+00:00",
           "encerramentoProposta": "2026-12-28T11:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/16780795000138/2026/60"
-        },
-        {
-          "id": "95995247000100-1-000220/2026",
-          "objeto": "CONTRATAÇÃO DE EMPRESAS ESPECIALIZADAS PARA FORNECIMENTO DE INFRAESTRUTURA E PRESTAÇÃO DE SERVIÇOS NECESSÁRIOS À REALIZAÇÃO DA FESTA DO MUNICÍPIO DE ARVOREDO E DO ATO DE ESCOLHA DAS SOBERANAS, NO DIA 09 DE JANEIRO DE 2027, NO CENTRO COMUNITÁRIO DE ARVOREDO/SC, COMPREENDENDO LOCAÇÃO DE GERADOR DE ENERGIA ELÉTRICA DE 260 KVA, SERVIÇOS DE SEGURANÇA, FOTOGRAFIA, FILMAGEM E TRANSMISSÃO SIMULTÂNEA DE IMAGENS PARA PAINEL DE LED EXISTENTE NO LOCAL, BEM COMO SERVIÇOS DE DECORAÇÃO DOS AMBIENTES DO EVENTO.",
-          "orgao": "MUNICIPIO DE ARVOREDO",
-          "uf": "SC",
-          "municipio": "Arvoredo",
-          "municipioSlug": "arvoredo",
-          "modalidade": "Dispensa",
-          "valorEstimado": 24755.36,
-          "publicadoEm": "2026-12-18T13:13:43+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/95995247000100/2026/220"
         },
         {
           "id": "78486198000152-1-000382/2026",
@@ -2024,17 +2037,17 @@
           "link": "https://pncp.gov.br/app/editais/78486198000152/2026/383"
         },
         {
-          "id": "83021881000154-1-000153/2026",
-          "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA EVENTUAL AQUISIÇÃO E INSTALAÇÃO DE ASSENTOS CONVENCIONAIS, DE PLÁSTICO, EM POLIPROPILENO, DESTINADOS À ARQUIBANCADA DO GINÁSIO MUNICIPAL DE ESPORTES THEOBALDO ROOS, VISANDO SUPRIR AS NECESSIDADES DA SECRETARIA MUNICIPAL DE ESPORTE E CULTURA DO MUNICÍPIO DE SAUDADES/SC",
-          "orgao": "MUNICIPIO DE SAUDADES",
+          "id": "80912140000175-1-000201/2026",
+          "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE COMBUSTÍVEIS AUTOMOTIVOS DE PRIMEIRA QUALIDADE DESTINADOS À FROTA DE MÁQUINAS E VEÍCULOS DAS DIVERSAS SECRETARIAS DO MUNICÍPIO DE SANTA HELENA.",
+          "orgao": "MUNICIPIO DE SANTA HELENA",
           "uf": "SC",
-          "municipio": "Saudades",
-          "municipioSlug": "saudades",
+          "municipio": "Santa Helena",
+          "municipioSlug": "santa-helena",
           "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 100761.6,
-          "publicadoEm": "2026-12-07T16:10:45+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/83021881000154/2026/153"
+          "valorEstimado": 1828140,
+          "publicadoEm": "2026-12-11T17:43:47+00:00",
+          "encerramentoProposta": "2026-12-28T11:15:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/80912140000175/2026/201"
         },
         {
           "id": "83028415000109-1-000181/2026",
@@ -2061,19 +2074,6 @@
           "publicadoEm": "2026-12-11T17:55:48+00:00",
           "encerramentoProposta": "2026-12-28T11:15:00+00:00",
           "link": "https://pncp.gov.br/app/editais/80912140000175/2026/202"
-        },
-        {
-          "id": "80912140000175-1-000201/2026",
-          "objeto": "REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE COMBUSTÍVEIS AUTOMOTIVOS DE PRIMEIRA QUALIDADE DESTINADOS À FROTA DE MÁQUINAS E VEÍCULOS DAS DIVERSAS SECRETARIAS DO MUNICÍPIO DE SANTA HELENA.",
-          "orgao": "MUNICIPIO DE SANTA HELENA",
-          "uf": "SC",
-          "municipio": "Santa Helena",
-          "municipioSlug": "santa-helena",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 1828140,
-          "publicadoEm": "2026-12-11T17:43:47+00:00",
-          "encerramentoProposta": "2026-12-28T11:15:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/80912140000175/2026/201"
         },
         {
           "id": "82815481000158-1-000127/2026",
@@ -2154,6 +2154,19 @@
           "link": "https://pncp.gov.br/app/editais/83779462000186/2026/141"
         },
         {
+          "id": "03111139000109-1-000262/2026",
+          "objeto": "CONTRATAÇÃO DE SISTEMAS DE GESTÃO PÚBLICA PARA GERENCIAMENTO DE PROCESSOS E PROCEDIMENTOS CONTÁBEIS, PLANEJAMENTO ORÇAMENTÁRIO, TESOURARIA, PROCESSOS LICITATÓRIOS, COMPRAS, CONTRATOS, PATRIMÔNIO, FROTAS, RECURSOS HUMANOS, PROCESSOS DIGITAIS, AUTOATENDIMENTO (CIDADÃO E FUNCIONÁRIOS), PORTAL DA TRANSPARÊNCIA, ACESSO À INFORMAÇÃO PARA ATENDIMENTO DAS NECESSIDADES DO CONSÓRCIO INTERMUNICIPAL DO MÉDIO VALE DO ITAJAÍ - CIMVI",
+          "orgao": "CONSORCIO INTERMUNICIPAL DO MEDIO VALE DO ITAJAI",
+          "uf": "SC",
+          "municipio": "Timbó",
+          "municipioSlug": "timbo",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 117215.48,
+          "publicadoEm": "2026-12-09T19:47:17+00:00",
+          "encerramentoProposta": "2026-12-28T11:59:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/03111139000109/2026/262"
+        },
+        {
           "id": "95780458000117-1-000165/2026",
           "objeto": "[Portal de Compras Públicas] - O presente procedimento licitatório tem por objeto a contratação de empresa especializada em engenharia para a execução das obras de infraestrutura viária na Rua Natal Bertan, Bairro Orvalho, no Município de Sangão/SC, em trecho de 294,84 metros, compreendendo os serviços preliminares, a terraplenagem, a regularização do subleito, a execução de sub-base em macadame seco e de base em brita graduada, o fornecimento e assentamento de meio-fio e a sinalização viária horizontal e vertical, conforme o projeto executivo, o memorial descritivo, a planilha orçamentária, o cronograma físico-financeiro, o Termo de Referência e os demais anexos deste edital.",
           "orgao": "MUNICIPIO DE SANGAO",
@@ -2180,17 +2193,17 @@
           "link": "https://pncp.gov.br/app/editais/03111139000109/2026/263"
         },
         {
-          "id": "03111139000109-1-000262/2026",
-          "objeto": "CONTRATAÇÃO DE SISTEMAS DE GESTÃO PÚBLICA PARA GERENCIAMENTO DE PROCESSOS E PROCEDIMENTOS CONTÁBEIS, PLANEJAMENTO ORÇAMENTÁRIO, TESOURARIA, PROCESSOS LICITATÓRIOS, COMPRAS, CONTRATOS, PATRIMÔNIO, FROTAS, RECURSOS HUMANOS, PROCESSOS DIGITAIS, AUTOATENDIMENTO (CIDADÃO E FUNCIONÁRIOS), PORTAL DA TRANSPARÊNCIA, ACESSO À INFORMAÇÃO PARA ATENDIMENTO DAS NECESSIDADES DO CONSÓRCIO INTERMUNICIPAL DO MÉDIO VALE DO ITAJAÍ - CIMVI",
-          "orgao": "CONSORCIO INTERMUNICIPAL DO MEDIO VALE DO ITAJAI",
+          "id": "00394494000136-1-001507/2026",
+          "objeto": "Contratação de empresa especializada para prestação de serviços técnicos continuados na área de Tecnologia da Informação e Comunicação, de atendimento presencial aos usuários, suporte e operação dos serviços de Tecnologia da Informação e Comunicação - TIC, bem como sustentação da infraestrutura de hardware, software e serviços de TIC, classificados como de 2º e 3º Níveis, da Superintendência Regional de Polícia Federal em Santa Catarina - SR/PF/SC e respectivas unidades descentralizadas em SC.",
+          "orgao": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
           "uf": "SC",
-          "municipio": "Timbó",
-          "municipioSlug": "timbo",
+          "municipio": "Florianópolis",
+          "municipioSlug": "florianopolis",
           "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 117215.48,
-          "publicadoEm": "2026-12-09T19:47:17+00:00",
-          "encerramentoProposta": "2026-12-28T11:59:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/03111139000109/2026/262"
+          "valorEstimado": null,
+          "publicadoEm": "2026-12-11T07:03:07+00:00",
+          "encerramentoProposta": "2026-12-28T12:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/00394494000136/2026/1507"
         },
         {
           "id": "82945718000115-1-000331/2026",
@@ -2217,19 +2230,6 @@
           "publicadoEm": "2026-12-10T18:02:06+00:00",
           "encerramentoProposta": "2026-12-28T12:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/82945718000115/2026/330"
-        },
-        {
-          "id": "00394494000136-1-001507/2026",
-          "objeto": "Contratação de empresa especializada para prestação de serviços técnicos continuados na área de Tecnologia da Informação e Comunicação, de atendimento presencial aos usuários, suporte e operação dos serviços de Tecnologia da Informação e Comunicação - TIC, bem como sustentação da infraestrutura de hardware, software e serviços de TIC, classificados como de 2º e 3º Níveis, da Superintendência Regional de Polícia Federal em Santa Catarina - SR/PF/SC e respectivas unidades descentralizadas em SC.",
-          "orgao": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
-          "uf": "SC",
-          "municipio": "Florianópolis",
-          "municipioSlug": "florianopolis",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": null,
-          "publicadoEm": "2026-12-11T07:03:07+00:00",
-          "encerramentoProposta": "2026-12-28T12:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/00394494000136/2026/1507"
         },
         {
           "id": "83102277000152-1-000623/2026",
@@ -2352,7 +2352,7 @@
     },
     {
       "uf": "BA",
-      "abertos": 1520,
+      "abertos": 1519,
       "novos": 1,
       "encerramEm24h": 1,
       "perfil": {
@@ -2383,13 +2383,13 @@
           },
           {
             "rotulo": "Outros",
-            "quantidade": 828
+            "quantidade": 827
           }
         ],
         "porModalidade": [
           {
             "rotulo": "Pregão - Eletrônico",
-            "quantidade": 642
+            "quantidade": 641
           },
           {
             "rotulo": "Credenciamento",
@@ -2940,7 +2940,7 @@
       "uf": "PR",
       "abertos": 1519,
       "novos": 0,
-      "encerramEm24h": 0,
+      "encerramEm24h": 1,
       "perfil": {
         "porCategoria": [
           {
@@ -3014,6 +3014,19 @@
           "link": "https://pncp.gov.br/app/editais/76178037000176/2026/317"
         },
         {
+          "id": "76639384000159-1-000278/2026",
+          "objeto": "Fornecimento e instalação de equipamentos novos de ar-condicionado, incluindo a desinstalação dos equipamentos existentes, o fornecimento de materiais e acessórios necessários, a mão de obra especializada e a realização dos testes de funcionamento e de entrada em operação, nos imóveis do Crea-PR.",
+          "orgao": "CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DO PARANA",
+          "uf": "PR",
+          "municipio": "Curitiba",
+          "municipioSlug": "curitiba",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 505562.91,
+          "publicadoEm": "2026-12-09T13:47:59+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/76639384000159/2026/278"
+        },
+        {
           "id": "23848859000150-1-000022/2026",
           "objeto": "AQUISIÇÃO DE MOBILIÁRIO PLANEJADO, COMPREENDENDO O FORNECIMENTO DE MATERIAIS, FABRICAÇÃO, TRANSPORTE, MONTAGEM E INSTALAÇÃO, DESTINADO À ADEQUAÇÃO, ORGANIZAÇÃO E MELHORIA DA FUNCIONALIDADE DOS AMBIENTES DA SECRETARIA MUNICIPAL DE SAÚDE DE RIO BOM/PR, CONFORME ESPECIFICAÇÕES E QUANTITATIVOS DO TERMO",
           "orgao": "AUTARQUIA MUNICIPAL DE SAUDE DE RIO BOM - AMS - RB",
@@ -3025,6 +3038,19 @@
           "publicadoEm": "2026-12-12T01:34:37+00:00",
           "encerramentoProposta": "2026-12-28T11:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/23848859000150/2026/22"
+        },
+        {
+          "id": "03659166002156-1-000243/2026",
+          "objeto": "Aquisição de 120 (cento e vinte) canecas térmicas em aço inoxidável, de dupla parede, com capacidade aproximada de 350 ml, com tampa e personalização com a logomarca institucional do IBAMA, destinadas à distribuição a servidores e colaboradores terceirizados da Superintendência Estadual do IBAMA no Paraná, durante a comemoração dos 38 anos de criação do Instituto, prevista para o dia 22 de fevereiro de 2027",
+          "orgao": "INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS-IBAMA",
+          "uf": "PR",
+          "municipio": "Curitiba",
+          "municipioSlug": "curitiba",
+          "modalidade": "Dispensa",
+          "valorEstimado": 5146.8,
+          "publicadoEm": "2026-12-21T18:58:56+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/03659166002156/2026/243"
         },
         {
           "id": "78600491000107-1-000134/2026",
@@ -3183,32 +3209,6 @@
           "link": "https://pncp.gov.br/app/editais/01614415000118/2026/81"
         },
         {
-          "id": "76639384000159-1-000278/2026",
-          "objeto": "Fornecimento e instalação de equipamentos novos de ar-condicionado, incluindo a desinstalação dos equipamentos existentes, o fornecimento de materiais e acessórios necessários, a mão de obra especializada e a realização dos testes de funcionamento e de entrada em operação, nos imóveis do Crea-PR.",
-          "orgao": "CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DO PARANA",
-          "uf": "PR",
-          "municipio": "Curitiba",
-          "municipioSlug": "curitiba",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 505562.91,
-          "publicadoEm": "2026-12-09T13:47:59+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/76639384000159/2026/278"
-        },
-        {
-          "id": "03659166002156-1-000243/2026",
-          "objeto": "Aquisição de 120 (cento e vinte) canecas térmicas em aço inoxidável, de dupla parede, com capacidade aproximada de 350 ml, com tampa e personalização com a logomarca institucional do IBAMA, destinadas à distribuição a servidores e colaboradores terceirizados da Superintendência Estadual do IBAMA no Paraná, durante a comemoração dos 38 anos de criação do Instituto, prevista para o dia 22 de fevereiro de 2027",
-          "orgao": "INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS-IBAMA",
-          "uf": "PR",
-          "municipio": "Curitiba",
-          "municipioSlug": "curitiba",
-          "modalidade": "Dispensa",
-          "valorEstimado": 5146.8,
-          "publicadoEm": "2026-12-21T18:58:56+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/03659166002156/2026/243"
-        },
-        {
           "id": "95595120000195-1-000098/2026",
           "objeto": "contratação a contratação de emissora de rádio FM, com disponibilização simultânea de sua programação por meio de plataforma on-line, para prestação de serviços de veiculação radiofônica de avisos, comunicados, entrevistas, campanhas educativas, orientações e informações de utilidade pública, com cobertura nas áreas urbana e rural do Município de Diamante do Sul/PR, visando atender às necessidades de todas as Secretarias Municipais.",
           "orgao": "MUNICIPIO DE DIAMANTE DO SUL",
@@ -3246,6 +3246,19 @@
           "publicadoEm": "2026-12-11T17:31:29+00:00",
           "encerramentoProposta": "2026-12-28T11:15:00+00:00",
           "link": "https://pncp.gov.br/app/editais/13133982000131/2026/19"
+        },
+        {
+          "id": "76245042000154-1-000095/2026",
+          "objeto": "Registro de preços para eventual e parcelada aquisição de materiais de pintura para atender as demandas das Secretarias e Departamentos da Prefeitura do Município de Jataizinho-PR.",
+          "orgao": "MUNICIPIO DE JATAIZINHO",
+          "uf": "PR",
+          "municipio": "Jataizinho",
+          "municipioSlug": "jataizinho",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 861890.93,
+          "publicadoEm": "2026-12-14T12:34:14+00:00",
+          "encerramentoProposta": "2026-12-28T11:30:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/76245042000154/2026/95"
         },
         {
           "id": "76288760000108-1-000386/2026",
@@ -3378,19 +3391,6 @@
           "link": "https://pncp.gov.br/app/editais/76972082000106/2026/103"
         },
         {
-          "id": "76245042000154-1-000095/2026",
-          "objeto": "Registro de preços para eventual e parcelada aquisição de materiais de pintura para atender as demandas das Secretarias e Departamentos da Prefeitura do Município de Jataizinho-PR.",
-          "orgao": "MUNICIPIO DE JATAIZINHO",
-          "uf": "PR",
-          "municipio": "Jataizinho",
-          "municipioSlug": "jataizinho",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 861890.93,
-          "publicadoEm": "2026-12-14T12:34:14+00:00",
-          "encerramentoProposta": "2026-12-28T11:30:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/76245042000154/2026/95"
-        },
-        {
           "id": "81392656000107-1-000154/2026",
           "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS TÉCNICOS DE NATUREZA ATUARIAL PARA ELABORAÇÃO DA AVALIAÇÃO ATUARIAL ANUAL DO REGIME PRÓPRIO DE PREVIDÊNCIA SOCIAL DOS SERVIDORES PÚBLICOS DO MUNICÍPIO DE GODOY MOREIRA – PREVI-GM.",
           "orgao": "MUNICIPIO DE GODOY MOREIRA",
@@ -3482,43 +3482,43 @@
           "link": "https://pncp.gov.br/app/editais/75475038000110/2026/148"
         },
         {
-          "id": "76282656000106-1-001079/2026",
-          "objeto": "Contratação de empresa especializada na área de engenharia/arquitetura para execução de obra de Construção do Centro de Artes e Esporte Unificado (CEU) da Cultura no Distrito de Floriano, Município de Maringá – PR",
-          "orgao": "MUNICIPIO DE MARINGA",
+          "id": "75483230000158-1-000064/2026",
+          "objeto": "[LICITANET] - Contratação de empresa de engenharia civil para execução da obra de implantação de passarelas cobertas no CMEI e na Escola Municipal, por meio do Departamento Municipal de Educação.",
+          "orgao": "MUNICIPIO DE SANTO ANTONIO DO CAIUA",
           "uf": "PR",
-          "municipio": "Maringá",
-          "municipioSlug": "maringa",
+          "municipio": "Santo Antônio do Caiuá",
+          "municipioSlug": "santo-antonio-do-caiua",
           "modalidade": "Concorrência - Eletrônica",
-          "valorEstimado": 2982209.27,
-          "publicadoEm": "2026-12-07T11:32:12+00:00",
+          "valorEstimado": 145484.07,
+          "publicadoEm": "2026-09-24T17:32:38+00:00",
           "encerramentoProposta": "2026-12-28T12:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/76282656000106/2026/1079"
+          "link": "https://pncp.gov.br/app/editais/75483230000158/2026/64"
         },
         {
-          "id": "76285337000154-1-000142/2026",
-          "objeto": "Fornecimento de fogos de artifício e serviço associado",
-          "orgao": "MUNICIPIO DE IVATUBA",
+          "id": "00394452000103-1-025107/2026",
+          "objeto": "4ª Retificação ao Edital de Credenciamento convocatório de Organizações Civis de Saúde (OCS) e de Profissionais de Saúde Autônomos (PSA) para prestação de serviços complementares de assistência médico-hospitalar, ambulatorial, atendimento de emergência/urgência em regime de 24 (vinte e quatro) horas diárias, atenção domiciliar, odontológica, análises clínicas e citopatologia, de reabilitação e serviço de transporte de socorro móvel com atendimento pré-hospitalar e",
+          "orgao": "COMANDO DO EXERCITO",
           "uf": "PR",
-          "municipio": "Ivatuba",
-          "municipioSlug": "ivatuba",
-          "modalidade": "Dispensa",
-          "valorEstimado": 27150,
-          "publicadoEm": "2026-12-22T19:03:38+00:00",
+          "municipio": "Curitiba",
+          "municipioSlug": "curitiba",
+          "modalidade": "Credenciamento",
+          "valorEstimado": null,
+          "publicadoEm": "2026-11-24T17:08:36+00:00",
           "encerramentoProposta": "2026-12-28T12:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/76285337000154/2026/142"
+          "link": "https://pncp.gov.br/app/editais/00394452000103/2026/25107"
         },
         {
-          "id": "76175884000187-1-000537/2026",
-          "objeto": "Fornecimento de Climatizadores Evaporativos Industriais de Alta Vazão",
-          "orgao": "MUNICIPIO DE PONTA GROSSA",
+          "id": "95587648000112-1-000101/2026",
+          "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA IMPLANTAÇÃO E MANUTENÇÃO DE SISTEMA DE SEGURANÇA E MONITORAMENTO ELETRÔNICO POR ALARMES E CÂMERAS NOS PRÉDIOS PÚBLICOS DO MUNICÍPIO DE NOVA LARANJEIRAS/PR.",
+          "orgao": "MUNICIPIO DE NOVA LARANJEIRAS",
           "uf": "PR",
-          "municipio": "Ponta Grossa",
-          "municipioSlug": "ponta-grossa",
+          "municipio": "Nova Laranjeiras",
+          "municipioSlug": "nova-laranjeiras",
           "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 23100,
-          "publicadoEm": "2026-12-09T15:54:48+00:00",
+          "valorEstimado": 260484,
+          "publicadoEm": "2026-11-27T18:30:06+00:00",
           "encerramentoProposta": "2026-12-28T12:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/76175884000187/2026/537"
+          "link": "https://pncp.gov.br/app/editais/95587648000112/2026/101"
         }
       ]
     },
@@ -5282,14 +5282,14 @@
     },
     {
       "uf": "PE",
-      "abertos": 597,
+      "abertos": 598,
       "novos": 0,
       "encerramEm24h": 0,
       "perfil": {
         "porCategoria": [
           {
             "rotulo": "Transporte e locação de veículos",
-            "quantidade": 82
+            "quantidade": 83
           },
           {
             "rotulo": "Obras e engenharia",
@@ -5323,7 +5323,7 @@
           },
           {
             "rotulo": "Credenciamento",
-            "quantidade": 112
+            "quantidade": 113
           },
           {
             "rotulo": "Concorrência - Eletrônica",
@@ -5397,6 +5397,32 @@
           "link": "https://pncp.gov.br/app/editais/11393440000172/2026/15"
         },
         {
+          "id": "11358165000156-1-000060/2026",
+          "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA ADEQUAÇÃO DAS ESTRADAS VICINAIS NO MUNICÍPIO DE CUSTÓDIA – PE, CONFORME CONTRATO DE REPASSE Nº 939063/2022/MAPA/CAIXA, OPERAÇÃO Nº 1085892-80 E PROPOSTA Nº 029313/2022",
+          "orgao": "MUNICIPIO DE CUSTODIA",
+          "uf": "PE",
+          "municipio": "Custódia",
+          "municipioSlug": "custodia",
+          "modalidade": "Concorrência - Eletrônica",
+          "valorEstimado": 1035086.74,
+          "publicadoEm": "2026-12-09T11:27:08+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/11358165000156/2026/60"
+        },
+        {
+          "id": "24416174000106-1-000110/2026",
+          "objeto": "O objeto do presente procedimento é a escolha da proposta mais vantajosa para a aquisição de  equipamentos de tecnologia da informação,recursos audiovisuais e componentes eletroeletrônicos, a fim de atender as necessidades  da Unidade Acadêmica do Cabo de Santo Agostinho\u0002UACSA/UFRPE   conforme condições, quantidades e exigências estabelecidas no Aviso de Contratação Direta Nº 77/2026 e seus anexos.",
+          "orgao": "UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO",
+          "uf": "PE",
+          "municipio": "Recife",
+          "municipioSlug": "recife",
+          "modalidade": "Dispensa",
+          "valorEstimado": 16953.93,
+          "publicadoEm": "2026-12-21T02:25:33+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/24416174000106/2026/110"
+        },
+        {
           "id": "11331244000173-1-000177/2026",
           "objeto": "bamba d´´´'água elétrica 220 v com características descritas em edital",
           "orgao": "FUNDO MUNICIPAL DE ASSISTENCIA SOCIAL DE GRAVATA",
@@ -5434,32 +5460,6 @@
           "publicadoEm": "2026-12-09T09:53:35+00:00",
           "encerramentoProposta": "2026-12-28T11:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/10759784000190/2026/16"
-        },
-        {
-          "id": "11358165000156-1-000060/2026",
-          "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA ADEQUAÇÃO DAS ESTRADAS VICINAIS NO MUNICÍPIO DE CUSTÓDIA – PE, CONFORME CONTRATO DE REPASSE Nº 939063/2022/MAPA/CAIXA, OPERAÇÃO Nº 1085892-80 E PROPOSTA Nº 029313/2022",
-          "orgao": "MUNICIPIO DE CUSTODIA",
-          "uf": "PE",
-          "municipio": "Custódia",
-          "municipioSlug": "custodia",
-          "modalidade": "Concorrência - Eletrônica",
-          "valorEstimado": 1035086.74,
-          "publicadoEm": "2026-12-09T11:27:08+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/11358165000156/2026/60"
-        },
-        {
-          "id": "24416174000106-1-000110/2026",
-          "objeto": "O objeto do presente procedimento é a escolha da proposta mais vantajosa para a aquisição de  equipamentos de tecnologia da informação,recursos audiovisuais e componentes eletroeletrônicos, a fim de atender as necessidades  da Unidade Acadêmica do Cabo de Santo Agostinho\u0002UACSA/UFRPE   conforme condições, quantidades e exigências estabelecidas no Aviso de Contratação Direta Nº 77/2026 e seus anexos.",
-          "orgao": "UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO",
-          "uf": "PE",
-          "municipio": "Recife",
-          "municipioSlug": "recife",
-          "modalidade": "Dispensa",
-          "valorEstimado": 16953.93,
-          "publicadoEm": "2026-12-21T02:25:33+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/24416174000106/2026/110"
         },
         {
           "id": "00396895000125-1-000607/2026",
@@ -5644,6 +5644,32 @@
           "link": "https://pncp.gov.br/app/editais/11393440000172/2026/16"
         },
         {
+          "id": "00394429000100-1-003346/2026",
+          "objeto": "AQUISIÇÃO DE MATERIAIS PARA MANUTENÇÃO DE VIATURAS, MÁQUINAS E EQUIPAMENTOS DOTADOS DE MOTOR À COMBUSTÃO INTERNA, VISANDO ATENDER ÀS NECESSIDADES DO GAP-RF E ORGANIZAÇÕES MILITARES APOIADAS.",
+          "orgao": "COMANDO DA AERONAUTICA",
+          "uf": "PE",
+          "municipio": "Recife",
+          "municipioSlug": "recife",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 1627428.83,
+          "publicadoEm": "2026-12-14T07:00:06+00:00",
+          "encerramentoProposta": "2026-12-28T12:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/00394429000100/2026/3346"
+        },
+        {
+          "id": "41090291000133-1-000253/2026",
+          "objeto": "REGISTRO DE PREÇO, PELO PERÍODO DE 12 (DOZE) MESES, PARA AQUISIÇÃO DE MATERIAL MÉDICO HOSPITALAR, EM 22 (VINTE E DOIS) LOTES, TOTALIZANDO 22 (VINTE E DOIS) ITENS, PARA A SECRETARIA DE SAÚDE.",
+          "orgao": "FUNDO MUNICIPAL DE SAUDE",
+          "uf": "PE",
+          "municipio": "Recife",
+          "municipioSlug": "recife",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 1955461.07,
+          "publicadoEm": "2026-12-14T20:00:38+00:00",
+          "encerramentoProposta": "2026-12-28T12:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/41090291000133/2026/253"
+        },
+        {
           "id": "10191799000102-1-000084/2026",
           "objeto": "Sistema de registro de preços para eventual fornecimento, de forma parcelada de gêneros alimentícios perecíveis e não perecíveis, destinada a alimentação escolar da rede municipal de ensino, o Fundo Municipal de Saúde e o Fundo Municipal de Assistência Social do Município de Cupira-PE.",
           "orgao": "MUNICIPIO DE CUPIRA",
@@ -5733,32 +5759,6 @@
           "publicadoEm": "2026-12-10T13:47:10+00:00",
           "encerramentoProposta": "2026-12-28T12:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/31030116000105/2026/16"
-        },
-        {
-          "id": "00394429000100-1-003346/2026",
-          "objeto": "AQUISIÇÃO DE MATERIAIS PARA MANUTENÇÃO DE VIATURAS, MÁQUINAS E EQUIPAMENTOS DOTADOS DE MOTOR À COMBUSTÃO INTERNA, VISANDO ATENDER ÀS NECESSIDADES DO GAP-RF E ORGANIZAÇÕES MILITARES APOIADAS.",
-          "orgao": "COMANDO DA AERONAUTICA",
-          "uf": "PE",
-          "municipio": "Recife",
-          "municipioSlug": "recife",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 1627428.83,
-          "publicadoEm": "2026-12-14T07:00:06+00:00",
-          "encerramentoProposta": "2026-12-28T12:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/00394429000100/2026/3346"
-        },
-        {
-          "id": "41090291000133-1-000253/2026",
-          "objeto": "REGISTRO DE PREÇO, PELO PERÍODO DE 12 (DOZE) MESES, PARA AQUISIÇÃO DE MATERIAL MÉDICO HOSPITALAR, EM 22 (VINTE E DOIS) LOTES, TOTALIZANDO 22 (VINTE E DOIS) ITENS, PARA A SECRETARIA DE SAÚDE.",
-          "orgao": "FUNDO MUNICIPAL DE SAUDE",
-          "uf": "PE",
-          "municipio": "Recife",
-          "municipioSlug": "recife",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 1955461.07,
-          "publicadoEm": "2026-12-14T20:00:38+00:00",
-          "encerramentoProposta": "2026-12-28T12:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/41090291000133/2026/253"
         },
         {
           "id": "10358190000177-1-000409/2026",
@@ -6204,19 +6204,6 @@
           "link": "https://pncp.gov.br/app/editais/03903176000141/2026/157"
         },
         {
-          "id": "00348003000110-1-002093/2026",
-          "objeto": "Aquisição de material laboratorial e reagentes químicos, itens frustrados do pregão SRP 17/2026, para atendimento de atividades de pesquisa e transferência de tecnologia da Embrapa Agropecuária Oeste, visando dar suporte às análises e outras atividades dos laboratórios desse Centro.",
-          "orgao": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
-          "uf": "MS",
-          "municipio": "Dourados",
-          "municipioSlug": "dourados",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": null,
-          "publicadoEm": "2026-12-16T22:38:54+00:00",
-          "encerramentoProposta": "2026-12-30T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/00348003000110/2026/2093"
-        },
-        {
           "id": "03442597000112-1-000097/2026",
           "objeto": "PRESTAÇÃO DE SERVIÇOS DE CONTROLE INTEGRADO DE PRAGAS URBANAS (DESINSETIZAÇÃO, DESRATIZAÇÃO, DESCUPINIZAÇÃO) E LIMPEZA DE CAIXAS D'ÁGUA, VISANDO ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE ASSISTÊNCIA SOCIAL.",
           "orgao": "MUNICIPIO DE MARACAJU",
@@ -6228,6 +6215,19 @@
           "publicadoEm": "2026-12-04T14:52:54+00:00",
           "encerramentoProposta": "2026-12-30T11:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/03442597000112/2026/97"
+        },
+        {
+          "id": "00348003000110-1-002093/2026",
+          "objeto": "Aquisição de material laboratorial e reagentes químicos, itens frustrados do pregão SRP 17/2026, para atendimento de atividades de pesquisa e transferência de tecnologia da Embrapa Agropecuária Oeste, visando dar suporte às análises e outras atividades dos laboratórios desse Centro.",
+          "orgao": "EMPRESA BRASILEIRA DE PESQUISA AGROPECUARIA",
+          "uf": "MS",
+          "municipio": "Dourados",
+          "municipioSlug": "dourados",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": null,
+          "publicadoEm": "2026-12-16T22:38:54+00:00",
+          "encerramentoProposta": "2026-12-30T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/00348003000110/2026/2093"
         },
         {
           "id": "03156999000150-1-000078/2026",
@@ -7493,19 +7493,6 @@
           "link": "https://pncp.gov.br/app/editais/36901264000163/2026/819"
         },
         {
-          "id": "27165638000139-1-000354/2026",
-          "objeto": "Registro de Preços para futura e eventual aquisição de materiais de limpeza, destinados ao atendimento das necessidades do Município em ações de prevenção, preparação e resposta a situações de emergência e calamidade decorrentes de eventos climáticos adversos, especialmente diante dos possíveis efeitos associados ao fenômeno El Niño, visando à manutenção das condições adequadas de higiene, limpeza e salubridade dos espaços públicos e das áreas eventualmente afetadas, conforme condições, especificações e quantitativos a serem estabelecidos no processo de contratação. .A fiscalização será exercida pelo servidor Adelson Ribeiro Freitas, Assistente Técnico de Serviços matrícula nº 30007.; lotado na Secretaria Municipal de Desenvolvimento Social e Habitação – SEMDSH, formalmente designados para o acompanhamento da contratação e entrega dos produtos.",
-          "orgao": "MUNICIPIO DE CASTELO",
-          "uf": "ES",
-          "municipio": "Castelo",
-          "municipioSlug": "castelo",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 128280,
-          "publicadoEm": "2026-12-01T18:48:42+00:00",
-          "encerramentoProposta": "2026-12-28T18:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/27165638000139/2026/354"
-        },
-        {
           "id": "36901264000163-1-000818/2026",
           "objeto": "[Portal de Compras Públicas] - PRESTAÇÃO DE SERVIÇO DE LAVANDERIA HOSPITALAR COM LOCAÇÃO DE ENXOVAL E RASTREABILIDADE POR SISTEMA RFID, PARA\nATENDER AS UNIDADES DA FUNDAÇÃO INOVA CAPIXABA.",
           "orgao": "FUNDACAO ESTADUAL DE  INOVACAO EM SAUDE - INOVA CAPIXABA",
@@ -7517,6 +7504,19 @@
           "publicadoEm": "2026-12-10T13:17:32+00:00",
           "encerramentoProposta": "2026-12-28T18:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/36901264000163/2026/818"
+        },
+        {
+          "id": "27165638000139-1-000354/2026",
+          "objeto": "Registro de Preços para futura e eventual aquisição de materiais de limpeza, destinados ao atendimento das necessidades do Município em ações de prevenção, preparação e resposta a situações de emergência e calamidade decorrentes de eventos climáticos adversos, especialmente diante dos possíveis efeitos associados ao fenômeno El Niño, visando à manutenção das condições adequadas de higiene, limpeza e salubridade dos espaços públicos e das áreas eventualmente afetadas, conforme condições, especificações e quantitativos a serem estabelecidos no processo de contratação. .A fiscalização será exercida pelo servidor Adelson Ribeiro Freitas, Assistente Técnico de Serviços matrícula nº 30007.; lotado na Secretaria Municipal de Desenvolvimento Social e Habitação – SEMDSH, formalmente designados para o acompanhamento da contratação e entrega dos produtos.",
+          "orgao": "MUNICIPIO DE CASTELO",
+          "uf": "ES",
+          "municipio": "Castelo",
+          "municipioSlug": "castelo",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 128280,
+          "publicadoEm": "2026-12-01T18:48:42+00:00",
+          "encerramentoProposta": "2026-12-28T18:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/27165638000139/2026/354"
         },
         {
           "id": "36388445000138-1-000273/2026",
@@ -8075,6 +8075,19 @@
           "link": "https://pncp.gov.br/app/editais/11563127000135/2026/9"
         },
         {
+          "id": "01618402000117-1-000016/2026",
+          "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO, EM REGIME DE LOCAÇÃO, DE SOLUÇÃO INTEGRADA DE SOFTWARES WEB PARA GESTÃO PÚBLICA MUNICIPAL, INCLUINDO MIGRAÇÃO DE DADOS, TREINAMENTO DE USUÁRIOS, SUPORTE E MANUTENÇÃO, EM OBSERVÂNCIA À LEGISLAÇÃO VIGENTE E NORMATIVAS DO TCM-TO.",
+          "orgao": "MUNICIPIO DE LAVANDEIRA",
+          "uf": "TO",
+          "municipio": "Lavandeira",
+          "municipioSlug": "lavandeira",
+          "modalidade": "Pregão - Presencial",
+          "valorEstimado": null,
+          "publicadoEm": "2026-12-17T13:41:44+00:00",
+          "encerramentoProposta": "2026-12-30T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/01618402000117/2026/16"
+        },
+        {
           "id": "01138330000100-1-000006/2027",
           "objeto": "Aquisição de bens permanentes, sendo: cadeiras giratórias, caixa de som amplificada, câmeras de monitoramento, NVR de 8 canais, telefone celular, forno elétrico industrial, impressora colorida, microfones profissionais, escada com 16 degraus, roçadeira e quadro branco magnético para uso nas atividades pedagógicas e administrativas da Unidade escolar.",
           "orgao": "ASSOCIACAO APOIO DO COLEGIO ESTADUAL SERRA CORDILHEIRAS",
@@ -8125,19 +8138,6 @@
           "publicadoEm": "2026-12-14T21:07:17+00:00",
           "encerramentoProposta": "2026-12-30T11:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/01911081000144/2026/7"
-        },
-        {
-          "id": "01618402000117-1-000016/2026",
-          "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO, EM REGIME DE LOCAÇÃO, DE SOLUÇÃO INTEGRADA DE SOFTWARES WEB PARA GESTÃO PÚBLICA MUNICIPAL, INCLUINDO MIGRAÇÃO DE DADOS, TREINAMENTO DE USUÁRIOS, SUPORTE E MANUTENÇÃO, EM OBSERVÂNCIA À LEGISLAÇÃO VIGENTE E NORMATIVAS DO TCM-TO.",
-          "orgao": "MUNICIPIO DE LAVANDEIRA",
-          "uf": "TO",
-          "municipio": "Lavandeira",
-          "municipioSlug": "lavandeira",
-          "modalidade": "Pregão - Presencial",
-          "valorEstimado": null,
-          "publicadoEm": "2026-12-17T13:41:44+00:00",
-          "encerramentoProposta": "2026-12-30T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/01618402000117/2026/16"
         },
         {
           "id": "25053117000164-1-000246/2026",
@@ -9843,19 +9843,6 @@
           "link": "https://pncp.gov.br/app/editais/11932977000163/2026/47"
         },
         {
-          "id": "12755971000120-1-000100/2026",
-          "objeto": "[Portal de Compras Públicas] - Contratação de pessoa jurídica especializada em Tecnologia da Informação para a prestação de serviços continuados de cessão temporária de direito de uso de software em nuvem (SaaS), destinada à implementação e operacionalização de ecossistema digital integrado de gestão educacional e inteligência para apoio à aprendizagem, incluindo plataforma web, aplicações móveis, implantação, migração e saneamento de dados, parametrização, capacitação, suporte técnico e manutenção corretiva e evolutiva, para atender às necessidades da Secretaria Municipal de Educação.",
-          "orgao": "MUNICIPIO DE SERRA DO MEL",
-          "uf": "RN",
-          "municipio": "Serra do Mel",
-          "municipioSlug": "serra-do-mel",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 195153.6,
-          "publicadoEm": "2026-12-08T14:18:07+00:00",
-          "encerramentoProposta": "2026-12-28T12:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/12755971000120/2026/100"
-        },
-        {
           "id": "08079774000161-1-000130/2026",
           "objeto": "[Portal de Compras Públicas] - Contratação de empresa especializada para a execução continuada e integrada dos serviços de limpeza urbana, coleta e transporte de resíduos sólidos no Município de São Paulo do Potengi/RN.",
           "orgao": "MUNICIPIO DE SAO PAULO DO POTENGI",
@@ -9882,19 +9869,6 @@
           "link": "https://pncp.gov.br/app/editais/04214217000155/2026/119"
         },
         {
-          "id": "05067810000189-1-000002/2027",
-          "objeto": "Contratação de empresa especializada para fornecimento de insumos laboratoriais para o Núcleo de Laboratório de Perícias Forenses e o Laboratório de Genética Forense da Polícia Científica do Rio Grande do Norte.",
-          "orgao": "INSTITUTO TECNICO-CIENTIFICO DE PERICIA DO RIO GRANDE DO NORTE -ITEP/RN",
-          "uf": "RN",
-          "municipio": "Natal",
-          "municipioSlug": "natal",
-          "modalidade": "Dispensa",
-          "valorEstimado": 52405.51,
-          "publicadoEm": "2026-12-21T15:29:16+00:00",
-          "encerramentoProposta": "2026-12-28T12:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/05067810000189/2027/2"
-        },
-        {
           "id": "08313496000165-1-000056/2026",
           "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA REALIZAR A REFORMA E AMPLIAÇÃO DA ESCOLA ESTADUAL AIDA RAMALHO, DE ENSINO INTEGRAL MÉDIO, SITUADA NA RUA PROFESSOR ALEIXO PRATES E SILVA; S/N, CONJUNTO WALFREDO GURGEL, CEP: 59628-240, MOSSORÓ/RN.",
           "orgao": "SECRETARIA DE ESTADO DA INFRA ESTRUTURA -SIN",
@@ -9919,6 +9893,32 @@
           "publicadoEm": "2026-12-15T07:00:06+00:00",
           "encerramentoProposta": "2026-12-28T12:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/00394429000100/2026/3356"
+        },
+        {
+          "id": "12755971000120-1-000100/2026",
+          "objeto": "[Portal de Compras Públicas] - Contratação de pessoa jurídica especializada em Tecnologia da Informação para a prestação de serviços continuados de cessão temporária de direito de uso de software em nuvem (SaaS), destinada à implementação e operacionalização de ecossistema digital integrado de gestão educacional e inteligência para apoio à aprendizagem, incluindo plataforma web, aplicações móveis, implantação, migração e saneamento de dados, parametrização, capacitação, suporte técnico e manutenção corretiva e evolutiva, para atender às necessidades da Secretaria Municipal de Educação.",
+          "orgao": "MUNICIPIO DE SERRA DO MEL",
+          "uf": "RN",
+          "municipio": "Serra do Mel",
+          "municipioSlug": "serra-do-mel",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 195153.6,
+          "publicadoEm": "2026-12-08T14:18:07+00:00",
+          "encerramentoProposta": "2026-12-28T12:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/12755971000120/2026/100"
+        },
+        {
+          "id": "05067810000189-1-000002/2027",
+          "objeto": "Contratação de empresa especializada para fornecimento de insumos laboratoriais para o Núcleo de Laboratório de Perícias Forenses e o Laboratório de Genética Forense da Polícia Científica do Rio Grande do Norte.",
+          "orgao": "INSTITUTO TECNICO-CIENTIFICO DE PERICIA DO RIO GRANDE DO NORTE -ITEP/RN",
+          "uf": "RN",
+          "municipio": "Natal",
+          "municipioSlug": "natal",
+          "modalidade": "Dispensa",
+          "valorEstimado": 52405.51,
+          "publicadoEm": "2026-12-21T15:29:16+00:00",
+          "encerramentoProposta": "2026-12-28T12:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/05067810000189/2027/2"
         },
         {
           "id": "08161234000122-1-000100/2026",
@@ -11063,19 +11063,6 @@
           "link": "https://pncp.gov.br/app/editais/03347101000121/2025/280"
         },
         {
-          "id": "03659166001346-1-000025/2026",
-          "objeto": "Contratação de empresa especializada para o fornecimento parcelado, sob demanda, de água mineral natural, sem gás, acondicionada em garrafões retornáveis de 20 litros, na quantidade estimada de 1.800 unidades, e gás liquefeito de petróleo (GLP), acondicionado em botijões de 13 kg (P13), na quantidade estimada de 25 unidades, incluindo transporte, carga, descarga e entrega, visando atender às necessidades administrativas e operacionais da Superintendência do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) no Estado de Mato Grosso.\n\nO fornecimento deverá observar as normas sanitárias, técnicas, de qualidade e de segurança estabelecidas pelos órgãos competentes, bem como as condições, especificações, quantidades, prazos e demais exigências estabelecidas no Termo de Referência e no Aviso de Contratação Direta.\n\nA contratação destina-se a assegurar o abastecimento regular de água potável para consumo humano e de gás GLP para utilização nas instalações institucionais, proporcionando condições adequadas de trabalho, saúde, segurança e bem-estar aos servidores, colaboradores e demais usuários, garantindo a continuidade das atividades administrativas e operacionais do Ibama, em observância aos princípios da eficiência, economicidade, planejamento e interesse público, nos termos da Lei nº 14.133/2021 e demais normativos aplicáveis.",
-          "orgao": "INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS-IBAMA",
-          "uf": "MT",
-          "municipio": "Cuiabá",
-          "municipioSlug": "cuiaba",
-          "modalidade": "Dispensa",
-          "valorEstimado": 24697.5,
-          "publicadoEm": "2026-12-22T20:51:07+00:00",
-          "encerramentoProposta": "2026-12-30T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/03659166001346/2026/25"
-        },
-        {
           "id": "10784782000150-1-000597/2026",
           "objeto": "Aquisição de medicamentos, materiais de enfermagem e equipamentos de uso em saúde, para atendimento ambulatorial, primeiros socorros e acompanhamento em saúde no IFMT Campus Sorriso",
           "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MATO GROSSO",
@@ -11102,17 +11089,30 @@
           "link": "https://pncp.gov.br/app/editais/24772287000136/2026/226"
         },
         {
-          "id": "04178518000170-1-000029/2026",
-          "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DE OBRA PARA AMPLIAÇÃO DA ESCOLA MUNICIPAL RICIERI BERTE, CONTENDO O AUMENTO DE SALAS DE AULA BANHEIRO, ESCOVODROMO, DEPOSITO, COBERTURA DE ÁREA DE LAZER , PORTA E DEMAIS ESTRUTURAS, COMPREENDENDO O FORNECIMENTO DE MATERIAIS, MÃO DE OBRA, EQUIPAMENTOS E DEMAIS SERVIÇOS NECESSÁRIOS, CONFORME PROJETO BÁSICO/ARQUITETÔNICO, MEMORIAIS DESCRITIVOS, PLANILHAS ORÇAMENTÁRIAS E ESPECIFICAÇÕES TÉCNICAS.",
-          "orgao": "MUNICIPIO DE SANTA CRUZ DO XINGU",
+          "id": "03659166001346-1-000025/2026",
+          "objeto": "Contratação de empresa especializada para o fornecimento parcelado, sob demanda, de água mineral natural, sem gás, acondicionada em garrafões retornáveis de 20 litros, na quantidade estimada de 1.800 unidades, e gás liquefeito de petróleo (GLP), acondicionado em botijões de 13 kg (P13), na quantidade estimada de 25 unidades, incluindo transporte, carga, descarga e entrega, visando atender às necessidades administrativas e operacionais da Superintendência do Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis (Ibama) no Estado de Mato Grosso.\n\nO fornecimento deverá observar as normas sanitárias, técnicas, de qualidade e de segurança estabelecidas pelos órgãos competentes, bem como as condições, especificações, quantidades, prazos e demais exigências estabelecidas no Termo de Referência e no Aviso de Contratação Direta.\n\nA contratação destina-se a assegurar o abastecimento regular de água potável para consumo humano e de gás GLP para utilização nas instalações institucionais, proporcionando condições adequadas de trabalho, saúde, segurança e bem-estar aos servidores, colaboradores e demais usuários, garantindo a continuidade das atividades administrativas e operacionais do Ibama, em observância aos princípios da eficiência, economicidade, planejamento e interesse público, nos termos da Lei nº 14.133/2021 e demais normativos aplicáveis.",
+          "orgao": "INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS-IBAMA",
           "uf": "MT",
-          "municipio": "Santa Cruz do Xingu",
-          "municipioSlug": "santa-cruz-do-xingu",
-          "modalidade": "Concorrência - Eletrônica",
-          "valorEstimado": 1871962.9,
-          "publicadoEm": "2026-12-07T14:19:57+00:00",
+          "municipio": "Cuiabá",
+          "municipioSlug": "cuiaba",
+          "modalidade": "Dispensa",
+          "valorEstimado": 24697.5,
+          "publicadoEm": "2026-12-22T20:51:07+00:00",
+          "encerramentoProposta": "2026-12-30T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/03659166001346/2026/25"
+        },
+        {
+          "id": "10784782000150-1-000594/2026",
+          "objeto": "Contratação de empresa especializada na prestação de serviços de disponibilização de máquinas automáticas\nde café e água quente, mediante locação ou comodato, com fornecimento de insumos, instalação, manutenção preventiva e corretiva e assistência técnica, para atender às necessidades da Reitoria do Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso – IFMT",
+          "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE MATO GROSSO",
+          "uf": "MT",
+          "municipio": "Cuiabá",
+          "municipioSlug": "cuiaba",
+          "modalidade": "Dispensa",
+          "valorEstimado": 42347.76,
+          "publicadoEm": "2026-12-22T18:18:32+00:00",
           "encerramentoProposta": "2026-12-30T12:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/04178518000170/2026/29"
+          "link": "https://pncp.gov.br/app/editais/10784782000150/2026/594"
         }
       ]
     },
@@ -11519,19 +11519,6 @@
           "link": "https://pncp.gov.br/app/editais/18519709000163/2026/63"
         },
         {
-          "id": "06115307000114-1-000211/2026",
-          "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MOCHILAS ESCOLARES DESTINADAS À DISTRIBUIÇÃO AOS ALUNOS REGULARMENTE MATRICULADOS NA REDE PÚBLICA MUNICIPAL DE ENSINO DE TIMON/MA, ABRANGENDO ESTUDANTES DA EDUCAÇÃO INFANTIL E DO ENSINO FUNDAMENTAL, VISANDO ATENDER AS NECESSIDADES DA SECRETARIA MUNICIAL DE EDUCAÇÃO - SEMED.",
-          "orgao": "MUNICIPIO DE TIMON",
-          "uf": "MA",
-          "municipio": "Timon",
-          "municipioSlug": "timon",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 4694400,
-          "publicadoEm": "2026-12-12T02:51:12+00:00",
-          "encerramentoProposta": "2026-12-29T02:59:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/06115307000114/2026/211"
-        },
-        {
           "id": "06115307000114-1-000204/2026",
           "objeto": "[Portal de Compras Públicas] - Registro de Preços para futura contratação de empresa especializada para prestação de serviços de agenciamento de passagens aéreas nacionais.",
           "orgao": "MUNICIPIO DE TIMON",
@@ -11543,6 +11530,19 @@
           "publicadoEm": "2026-12-09T12:20:39+00:00",
           "encerramentoProposta": "2026-12-29T02:59:00+00:00",
           "link": "https://pncp.gov.br/app/editais/06115307000114/2026/204"
+        },
+        {
+          "id": "06115307000114-1-000211/2026",
+          "objeto": "[Portal de Compras Públicas] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL AQUISIÇÃO DE MOCHILAS ESCOLARES DESTINADAS À DISTRIBUIÇÃO AOS ALUNOS REGULARMENTE MATRICULADOS NA REDE PÚBLICA MUNICIPAL DE ENSINO DE TIMON/MA, ABRANGENDO ESTUDANTES DA EDUCAÇÃO INFANTIL E DO ENSINO FUNDAMENTAL, VISANDO ATENDER AS NECESSIDADES DA SECRETARIA MUNICIAL DE EDUCAÇÃO - SEMED.",
+          "orgao": "MUNICIPIO DE TIMON",
+          "uf": "MA",
+          "municipio": "Timon",
+          "municipioSlug": "timon",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 4694400,
+          "publicadoEm": "2026-12-12T02:51:12+00:00",
+          "encerramentoProposta": "2026-12-29T02:59:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/06115307000114/2026/211"
         },
         {
           "id": "12122065000199-1-000131/2026",
@@ -11763,6 +11763,19 @@
       },
       "editais": [
         {
+          "id": "00733062000102-1-000002/2027",
+          "objeto": "Aquisição dos medicamentos RISPERIDONA 1 MG/ML, CANABIDIOL 34,36 MG/ML, AMISULPRIDA 50 MG, TRAZODONA 150 MG, RABEPRAZOL 20 MG, VALERATO DE ESTRADIOL 2 MG + DIENOGESTE 3 MG, BUDESONIDA 400 MCG, DIVALPROATO DE SÓDIO 500 MG , MIRTAZAPINA 30 MG, ALPRAZOLAM 1 MG, DESVENLAFAXINA 100 MG, ESCITALOPRAM 20 MG, DULOXETINA 30 MG, QUETIAPINA 100 MG, DULOXETINA 60 MG, BUPROPIONA 150 MG, SERTRALINA 50 MG, PARACETAMOL 500 MG + CODEÍNA 30 MG, COLECALCIFEROL 7000 UI e LAMOTRIGINA 100 MG, conforme solicitações méd",
+          "orgao": "FUNDO ESTADUAL DE SAUDE",
+          "uf": "RO",
+          "municipio": "Porto Velho",
+          "municipioSlug": "porto-velho",
+          "modalidade": "Dispensa",
+          "valorEstimado": 12169.74,
+          "publicadoEm": "2026-12-18T16:00:06+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/00733062000102/2027/2"
+        },
+        {
           "id": "00733062000102-1-000573/2026",
           "objeto": "Aquisição emergencial de insumos médico-hospitalares, materiais de \"HEMOSTASIA, SUBSTITUTOS DURAIS, CONSUMÍVEIS CIRÚRGICOS\", destinados a atender às unidades de saúde da rede pública do Estado de Rondônia, pelo período estrito de 03 (três) meses, com fulcro no artigo 75, inciso VIII, da Lei nº 14.133/2021.",
           "orgao": "FUNDO ESTADUAL DE SAUDE",
@@ -11841,19 +11854,6 @@
           "link": "https://pncp.gov.br/app/editais/00733062000102/2026/579"
         },
         {
-          "id": "00733062000102-1-000002/2027",
-          "objeto": "Aquisição dos medicamentos RISPERIDONA 1 MG/ML, CANABIDIOL 34,36 MG/ML, AMISULPRIDA 50 MG, TRAZODONA 150 MG, RABEPRAZOL 20 MG, VALERATO DE ESTRADIOL 2 MG + DIENOGESTE 3 MG, BUDESONIDA 400 MCG, DIVALPROATO DE SÓDIO 500 MG , MIRTAZAPINA 30 MG, ALPRAZOLAM 1 MG, DESVENLAFAXINA 100 MG, ESCITALOPRAM 20 MG, DULOXETINA 30 MG, QUETIAPINA 100 MG, DULOXETINA 60 MG, BUPROPIONA 150 MG, SERTRALINA 50 MG, PARACETAMOL 500 MG + CODEÍNA 30 MG, COLECALCIFEROL 7000 UI e LAMOTRIGINA 100 MG, conforme solicitações méd",
-          "orgao": "FUNDO ESTADUAL DE SAUDE",
-          "uf": "RO",
-          "municipio": "Porto Velho",
-          "municipioSlug": "porto-velho",
-          "modalidade": "Dispensa",
-          "valorEstimado": 12169.74,
-          "publicadoEm": "2026-12-18T16:00:06+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/00733062000102/2027/2"
-        },
-        {
           "id": "01254422000156-1-000149/2026",
           "objeto": "[LICITANET] - REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NA PRESTAÇÃO DE SERVIÇOS COMUNS DE ENGENHARIA DE MANUTENÇÃO, CONSERVAÇÃO E RECUPERAÇÃO DE SUPERFÍCIES E ACABAMENTOS DAS UNIDADES ESCOLARES DA REDE MUNICIPAL DE ENSINO DE SÃO FRANCISCO DO GUAPORÉ/RO",
           "orgao": "MUNICIPIO DE SAO FRANCISCO DO GUAPORE",
@@ -11919,19 +11919,6 @@
           "link": "https://pncp.gov.br/app/editais/63786990000155/2026/66"
         },
         {
-          "id": "04279238000159-1-000319/2026",
-          "objeto": "[LICITANET] - Registro de Preços visando a futura e eventual AQUISIÇÃO DE VESTUÁRIOS, UNIFORMES E PEÇAS PERSONALIZADAS",
-          "orgao": "MUNICIPIO DE JARU",
-          "uf": "RO",
-          "municipio": "Jaru",
-          "municipioSlug": "jaru",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 872441.45,
-          "publicadoEm": "2026-12-09T20:49:26+00:00",
-          "encerramentoProposta": "2026-12-28T12:10:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/04279238000159/2026/319"
-        },
-        {
           "id": "04632212000142-1-000228/2026",
           "objeto": "[LICITANET] - Registro de Preços para futura e eventual aquisição de materiais esportivos (mini cones e fitas de marcação), cujos itens restaram fracassados em procedimento licitatório anterior, visando atender às necessidades da Secretaria Municipal de Educação – SEMEC do Município de Presidente Médici/RO, pelo período de 12 (doze) meses, conforme especificações, quantitativos e condições estabelecidos no Termo de Referência.",
           "orgao": "MUNICIPIO DE PRESIDENTE MEDICI",
@@ -11943,6 +11930,19 @@
           "publicadoEm": "2026-12-08T17:17:29+00:00",
           "encerramentoProposta": "2026-12-28T12:10:00+00:00",
           "link": "https://pncp.gov.br/app/editais/04632212000142/2026/228"
+        },
+        {
+          "id": "04279238000159-1-000319/2026",
+          "objeto": "[LICITANET] - Registro de Preços visando a futura e eventual AQUISIÇÃO DE VESTUÁRIOS, UNIFORMES E PEÇAS PERSONALIZADAS",
+          "orgao": "MUNICIPIO DE JARU",
+          "uf": "RO",
+          "municipio": "Jaru",
+          "municipioSlug": "jaru",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 872441.45,
+          "publicadoEm": "2026-12-09T20:49:26+00:00",
+          "encerramentoProposta": "2026-12-28T12:10:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/04279238000159/2026/319"
         },
         {
           "id": "05903125000145-1-000345/2026",
@@ -12075,6 +12075,19 @@
           "link": "https://pncp.gov.br/app/editais/22855183000160/2026/73"
         },
         {
+          "id": "00394494000136-1-000010/2027",
+          "objeto": "Água Mineral\nNatural, sem gás,\nembalada em galões\nde polipropileno ou\npolicarbonato com 20\nlitros, com tampa de\npressão e lacre e com\nos galões cedidos em\ncomodato.",
+          "orgao": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
+          "uf": "RO",
+          "municipio": "Porto Velho",
+          "municipioSlug": "porto-velho",
+          "modalidade": "Dispensa",
+          "valorEstimado": 64800,
+          "publicadoEm": "2026-12-21T17:48:44+00:00",
+          "encerramentoProposta": "2026-12-29T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/00394494000136/2027/10"
+        },
+        {
           "id": "00394452000103-1-026556/2026",
           "objeto": "Aquisição de material permanente para Área de Lazer de Oficias da 17ª Brigada de Infantaria de Selva.",
           "orgao": "COMANDO DO EXERCITO",
@@ -12138,19 +12151,6 @@
           "publicadoEm": "2026-12-18T13:26:00+00:00",
           "encerramentoProposta": "2026-12-29T11:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/04104816000116/2026/342"
-        },
-        {
-          "id": "00394494000136-1-000010/2027",
-          "objeto": "Água Mineral\nNatural, sem gás,\nembalada em galões\nde polipropileno ou\npolicarbonato com 20\nlitros, com tampa de\npressão e lacre e com\nos galões cedidos em\ncomodato.",
-          "orgao": "MINISTERIO DA JUSTICA E SEGURANCA PUBLICA",
-          "uf": "RO",
-          "municipio": "Porto Velho",
-          "municipioSlug": "porto-velho",
-          "modalidade": "Dispensa",
-          "valorEstimado": 64800,
-          "publicadoEm": "2026-12-21T17:48:44+00:00",
-          "encerramentoProposta": "2026-12-29T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/00394494000136/2027/10"
         },
         {
           "id": "63761985000198-1-000098/2026",
@@ -12648,6 +12648,19 @@
           "link": "https://pncp.gov.br/app/editais/06168092000108/2026/196"
         },
         {
+          "id": "00697295000105-1-000205/2026",
+          "objeto": "Exame de Seriografia SEED - SES/AM",
+          "orgao": "SECRETARIA DE ESTADO DA SAUDE - SUSAM",
+          "uf": "AM",
+          "municipio": "Manaus",
+          "municipioSlug": "manaus",
+          "modalidade": "Dispensa",
+          "valorEstimado": null,
+          "publicadoEm": "2026-12-22T19:50:02+00:00",
+          "encerramentoProposta": "2026-12-29T03:59:59+00:00",
+          "link": "https://pncp.gov.br/app/editais/00697295000105/2026/205"
+        },
+        {
           "id": "06168092000108-1-000193/2026",
           "objeto": "AQUISIÇÃO ALICATE DE PRESSÃO ORT. - FHAJ",
           "orgao": "FUNDACAO HOSPITAL ADRIANO JORGE",
@@ -12698,19 +12711,6 @@
           "publicadoEm": "2026-12-22T19:28:50+00:00",
           "encerramentoProposta": "2026-12-29T03:59:59+00:00",
           "link": "https://pncp.gov.br/app/editais/06168092000108/2026/200"
-        },
-        {
-          "id": "00697295000105-1-000205/2026",
-          "objeto": "Exame de Seriografia SEED - SES/AM",
-          "orgao": "SECRETARIA DE ESTADO DA SAUDE - SUSAM",
-          "uf": "AM",
-          "municipio": "Manaus",
-          "municipioSlug": "manaus",
-          "modalidade": "Dispensa",
-          "valorEstimado": null,
-          "publicadoEm": "2026-12-22T19:50:02+00:00",
-          "encerramentoProposta": "2026-12-29T03:59:59+00:00",
-          "link": "https://pncp.gov.br/app/editais/00697295000105/2026/205"
         },
         {
           "id": "04502571000185-1-000065/2026",
@@ -13031,6 +13031,19 @@
           "link": "https://pncp.gov.br/app/editais/14745480000124/2026/27"
         },
         {
+          "id": "13112875000127-1-000025/2026",
+          "objeto": "[LICITANET] - Contratação de empresa especializada no fornecimento de sistema web integrado de gestão pública municipal, em ambiente de nuvem, compreendendo os serviços de implantação, manutenção corretiva, adaptativa e evolutiva, suporte técnico, treinamento de servidores, armazenamento e segurança da informação, em conformidade com os requisitos legais do SIAFIC, eSocial e EFD-Reinf, contemplando, ainda, a integração com o Portal Nacional de Contratações Públicas (PNCP), visando atender às necessidades administrativas e operacionais do Município de Graccho Cardoso",
+          "orgao": "MUNICIPIO DE GRACCHO CARDOSO",
+          "uf": "SE",
+          "municipio": "Graccho Cardoso",
+          "municipioSlug": "graccho-cardoso",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": null,
+          "publicadoEm": "2026-12-10T21:33:37+00:00",
+          "encerramentoProposta": "2026-12-28T12:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/13112875000127/2026/25"
+        },
+        {
           "id": "04384829000196-1-000704/2026",
           "objeto": "REGISTRO DE PREÇOS PARA A AQUISIÇÃO DE MATERIAL MÉDICO HOSPITALAR (ANTISSÉPTICOS - PARTE 2), VISANDO ATENDER ÀS NECESSIDADES DOS ÓRGÃOS E ENTIDADES DO ESTADO DE SERGIPE.",
           "orgao": "FUNDO ESTADUAL DE SAUDE",
@@ -13161,17 +13174,17 @@
           "link": "https://pncp.gov.br/app/editais/13095039000181/2026/23"
         },
         {
-          "id": "13112875000127-1-000025/2026",
-          "objeto": "[LICITANET] - Contratação de empresa especializada no fornecimento de sistema web integrado de gestão pública municipal, em ambiente de nuvem, compreendendo os serviços de implantação, manutenção corretiva, adaptativa e evolutiva, suporte técnico, treinamento de servidores, armazenamento e segurança da informação, em conformidade com os requisitos legais do SIAFIC, eSocial e EFD-Reinf, contemplando, ainda, a integração com o Portal Nacional de Contratações Públicas (PNCP), visando atender às necessidades administrativas e operacionais do Município de Graccho Cardoso",
-          "orgao": "MUNICIPIO DE GRACCHO CARDOSO",
+          "id": "11380216000146-1-000017/2026",
+          "objeto": "Registro de Preços, do tipo menor preço por item, consignado em Ata pelo prazo de 12 (doze) meses, para futura e eventual aquisição parcelada de equipamentos e materiais médico-hospitalares de natureza permanente e de consumo, incluindo medicamentos e soluções de uso assistencial constantes da tabela, destinados ao Fundo Municipal de Saúde de Poço Verde/SE, de acordo com as especificações, quantidades estimadas e condições constantes no Termo de Referência.",
+          "orgao": "FUNDO MUNICIPAL DE SAUDE",
           "uf": "SE",
-          "municipio": "Graccho Cardoso",
-          "municipioSlug": "graccho-cardoso",
+          "municipio": "Poço Verde",
+          "municipioSlug": "poco-verde",
           "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": null,
-          "publicadoEm": "2026-12-10T21:33:37+00:00",
-          "encerramentoProposta": "2026-12-28T12:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/13112875000127/2026/25"
+          "valorEstimado": 8058358.04,
+          "publicadoEm": "2026-12-10T23:52:55+00:00",
+          "encerramentoProposta": "2026-12-28T12:30:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/11380216000146/2026/17"
         },
         {
           "id": "13120225000123-1-000175/2026",
@@ -13185,19 +13198,6 @@
           "publicadoEm": "2026-12-11T14:18:13+00:00",
           "encerramentoProposta": "2026-12-28T12:30:00+00:00",
           "link": "https://pncp.gov.br/app/editais/13120225000123/2026/175"
-        },
-        {
-          "id": "11380216000146-1-000017/2026",
-          "objeto": "Registro de Preços, do tipo menor preço por item, consignado em Ata pelo prazo de 12 (doze) meses, para futura e eventual aquisição parcelada de equipamentos e materiais médico-hospitalares de natureza permanente e de consumo, incluindo medicamentos e soluções de uso assistencial constantes da tabela, destinados ao Fundo Municipal de Saúde de Poço Verde/SE, de acordo com as especificações, quantidades estimadas e condições constantes no Termo de Referência.",
-          "orgao": "FUNDO MUNICIPAL DE SAUDE",
-          "uf": "SE",
-          "municipio": "Poço Verde",
-          "municipioSlug": "poco-verde",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 8058358.04,
-          "publicadoEm": "2026-12-10T23:52:55+00:00",
-          "encerramentoProposta": "2026-12-28T12:30:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/11380216000146/2026/17"
         },
         {
           "id": "00394494000136-1-001492/2026",
@@ -13304,6 +13304,19 @@
           "link": "https://pncp.gov.br/app/editais/13094446000174/2026/59"
         },
         {
+          "id": "13031547000104-1-000125/2026",
+          "objeto": "Contratação de serviços contínuos de motoristas habilitados com categoria D ou E e operador de empilhadeira, a serem executados com regime de dedicação exclusiva de mão de obra, conforme condições, quantidades e exigências estabelecidas no edital e seus anexos.",
+          "orgao": "FUNDACAO UNIVERSIDADE FEDERAL DE SERGIPE",
+          "uf": "SE",
+          "municipio": "São Cristóvão",
+          "municipioSlug": "sao-cristovao",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 3819599.52,
+          "publicadoEm": "2026-12-11T07:00:09+00:00",
+          "encerramentoProposta": "2026-12-29T11:30:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/13031547000104/2026/125"
+        },
+        {
           "id": "34841267000123-1-000196/2026",
           "objeto": "CONTRATAÇÃO DE EMPRESA PARA EXECUÇÃO DOS SERVIÇOS/OBRAS DE MACRODRENAGEM DA BACIA 01 (AVENIDA DA BICA), NO MUNICÍPIO DE LAGARTO/SE",
           "orgao": "SECRETARIA DE ESTADO DO DESENVOLVIMENTO URBANO E SUSTENTABILIDADE",
@@ -13317,17 +13330,17 @@
           "link": "https://pncp.gov.br/app/editais/34841267000123/2026/196"
         },
         {
-          "id": "13031547000104-1-000125/2026",
-          "objeto": "Contratação de serviços contínuos de motoristas habilitados com categoria D ou E e operador de empilhadeira, a serem executados com regime de dedicação exclusiva de mão de obra, conforme condições, quantidades e exigências estabelecidas no edital e seus anexos.",
-          "orgao": "FUNDACAO UNIVERSIDADE FEDERAL DE SERGIPE",
+          "id": "13114533000146-1-000006/2026",
+          "objeto": "[LICITANET] - LOCAÇÃO DE SISTEMA WEB INTEGRADO DE GESTÃO PÚBLICA MUNICIPAL, EM NUVEM, INCLUINDO SERVIÇOS COMPLEMENTARES IMPLANTAÇÃO, MANUTENÇÃO (CORRETIVA, ADAPTATIVA E EVOLUTIVA), SUPORTE TÉCNICO E TREINAMENTO DE SERVIDORES PÚBLICOS MUNICIPAIS, ARMAZENAMENTO E SEGURANÇA DA INFORMAÇÃO FUNCIONE DE FORMA INTEGRADA E ATENDAM A LEGISLAÇÃO DE IMPLANTAÇÃO DO SISTEMA ÚNICO E INTEGRADO DE EXECUÇÃO ORÇAMENTÁRIA, EXECUÇÃO FINANCEIRA E CONTROLE (SIAFIC), E-SOCIAL E REINF E DEVIDAMENTE INTEGRADO AO PORTAL NACIONAL DE COMPRAS PÚBLICAS - PNCP  A FIM DE ATENDER A DEMANDA OPERACIONAL E AS NECESSIDADES DA ADMINISTRAÇÃO PÚBLICA MUNICIPAL CONTRATANTE",
+          "orgao": "MUNICIPIO DE SAO MIGUEL DO ALEIXO",
           "uf": "SE",
-          "municipio": "São Cristóvão",
-          "municipioSlug": "sao-cristovao",
+          "municipio": "São Miguel do Aleixo",
+          "municipioSlug": "sao-miguel-do-aleixo",
           "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 3819599.52,
-          "publicadoEm": "2026-12-11T07:00:09+00:00",
-          "encerramentoProposta": "2026-12-29T11:30:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/13031547000104/2026/125"
+          "valorEstimado": null,
+          "publicadoEm": "2026-12-14T13:30:54+00:00",
+          "encerramentoProposta": "2026-12-29T12:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/13114533000146/2026/6"
         },
         {
           "id": "15126437000305-1-005126/2026",
@@ -13432,19 +13445,6 @@
           "publicadoEm": "2026-12-14T15:14:34+00:00",
           "encerramentoProposta": "2026-12-29T12:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/13120613000104/2026/48"
-        },
-        {
-          "id": "07734057000163-1-000006/2026",
-          "objeto": "[LICITANET] - Registro de Preços visando aquisição de tendas infláveis institucionais personalizadas, destinada ao atendimento das necessidades da Superintendência Municipal de Trânsito e Transportes – SMTT de Itabaiana/SE e demais órgãos participantes, conforme condições, quantidades e exigências estabelecidas neste Termo de Referência, pelo período de 12 (doze) meses, conforme condições, quantidades e exigências estabelecidas neste instrumento.",
-          "orgao": "SUPERINTENDENCIA MUNICIPAL DE TRANSITO E TRANSPORTES - ITABAIANA / SE",
-          "uf": "SE",
-          "municipio": "Itabaiana",
-          "municipioSlug": "itabaiana",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 180072.5,
-          "publicadoEm": "2026-12-16T15:32:16+00:00",
-          "encerramentoProposta": "2026-12-29T12:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/07734057000163/2026/6"
         }
       ]
     },
@@ -13544,6 +13544,19 @@
           "link": "https://pncp.gov.br/app/editais/51447245000100/2027/1"
         },
         {
+          "id": "10825373000155-1-000238/2026",
+          "objeto": "Contratação de empresa para o fornecimento e instalação de prancheta em MDF com acabamento em fita resistente, assentos e encostos em polipropileno em formato ergonômico de cor verde para carteiras escolares do IFAL/Campus Maceió.",
+          "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE ALAGOAS - IF/AL",
+          "uf": "AL",
+          "municipio": "Maceió",
+          "municipioSlug": "maceio",
+          "modalidade": "Dispensa",
+          "valorEstimado": 64792,
+          "publicadoEm": "2026-12-21T22:56:36+00:00",
+          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/10825373000155/2026/238"
+        },
+        {
           "id": "10825373000155-1-000232/2026",
           "objeto": "Aquisição de climatizadores de ar evaporativos portáteis",
           "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE ALAGOAS - IF/AL",
@@ -13568,19 +13581,6 @@
           "publicadoEm": "2026-12-21T15:37:31+00:00",
           "encerramentoProposta": "2026-12-28T11:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/12200150000128/2026/104"
-        },
-        {
-          "id": "10825373000155-1-000238/2026",
-          "objeto": "Contratação de empresa para o fornecimento e instalação de prancheta em MDF com acabamento em fita resistente, assentos e encostos em polipropileno em formato ergonômico de cor verde para carteiras escolares do IFAL/Campus Maceió.",
-          "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE ALAGOAS - IF/AL",
-          "uf": "AL",
-          "municipio": "Maceió",
-          "municipioSlug": "maceio",
-          "modalidade": "Dispensa",
-          "valorEstimado": 64792,
-          "publicadoEm": "2026-12-21T22:56:36+00:00",
-          "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/10825373000155/2026/238"
         },
         {
           "id": "06015041000138-1-000085/2026",
@@ -13817,19 +13817,6 @@
           "link": "https://pncp.gov.br/app/editais/12449880000167/2026/952"
         },
         {
-          "id": "12228904000158-1-000014/2026",
-          "objeto": "Registro de Preços (RP) visando à futura contratação, pelo princípio da padronização, de empresa especializada para a execução de serviços de reforma, adaptação, ampliação e manutenção viária preventiva e corretiva em vias públicas, logradouros, praças e canteiros do Município de Major Izidoro/AL, de forma contínua e sob demanda, com fornecimento de mão de obra, equipamentos, ferramentas, peças e materiais aplicados nessas instalações, conforme as planilhas de serviços e insumos diversos do SINAPI, ORSE e SBC, o Projeto Básico e seus elementos instrutores.",
-          "orgao": "MUNICIPIO DE MAJOR ISIDORO",
-          "uf": "AL",
-          "municipio": "Major Isidoro",
-          "municipioSlug": "major-isidoro",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 7066442.3,
-          "publicadoEm": "2026-12-10T03:56:57+00:00",
-          "encerramentoProposta": "2026-12-29T12:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/12228904000158/2026/14"
-        },
-        {
           "id": "12200168000120-1-000251/2026",
           "objeto": "AQUISIÇÃO DE MATERIAIS DE CONSTRUÇÃO\nPARA ATENDER AS NECESSIDADES DO MUNICÍPIO, COM VISTA A ATENDER AS\nSECRETARIAS MUNICIPAIS DE RIO LARGO/AL",
           "orgao": "MUNICIPIO DE RIO LARGO",
@@ -13841,6 +13828,19 @@
           "publicadoEm": "2026-12-15T12:22:44+00:00",
           "encerramentoProposta": "2026-12-29T12:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/12200168000120/2026/251"
+        },
+        {
+          "id": "12228904000158-1-000014/2026",
+          "objeto": "Registro de Preços (RP) visando à futura contratação, pelo princípio da padronização, de empresa especializada para a execução de serviços de reforma, adaptação, ampliação e manutenção viária preventiva e corretiva em vias públicas, logradouros, praças e canteiros do Município de Major Izidoro/AL, de forma contínua e sob demanda, com fornecimento de mão de obra, equipamentos, ferramentas, peças e materiais aplicados nessas instalações, conforme as planilhas de serviços e insumos diversos do SINAPI, ORSE e SBC, o Projeto Básico e seus elementos instrutores.",
+          "orgao": "MUNICIPIO DE MAJOR ISIDORO",
+          "uf": "AL",
+          "municipio": "Major Isidoro",
+          "municipioSlug": "major-isidoro",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 7066442.3,
+          "publicadoEm": "2026-12-10T03:56:57+00:00",
+          "encerramentoProposta": "2026-12-29T12:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/12228904000158/2026/14"
         },
         {
           "id": "12332946000134-1-000035/2026",
@@ -14678,19 +14678,6 @@
           "link": "https://pncp.gov.br/app/editais/00394452000103/2026/26119"
         },
         {
-          "id": "01612681000101-1-000041/2026",
-          "objeto": "REGISTRO DE PREÇOS PARA FUTURA EVENTUAL PRESTAÇÃO DE SERVIÇOS EM MANUTENÇÃO PREVENTIVA E CORRETIVA EM COMPUTADORES E IMPRESSORAS, INCLUINDO FORNECIMENTO DE PREÇAS, PARA ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E DESPORTO DO MUNICÍPIO DE UIRAMUTÃ/RR",
-          "orgao": "MUNICIPIO DE UIRAMUTA",
-          "uf": "RR",
-          "municipio": "Uiramutã",
-          "municipioSlug": "uiramuta",
-          "modalidade": "Pregão - Eletrônico",
-          "valorEstimado": 410280.7,
-          "publicadoEm": "2026-12-10T19:57:54+00:00",
-          "encerramentoProposta": "2026-12-28T12:00:00+00:00",
-          "link": "https://pncp.gov.br/app/editais/01612681000101/2026/41"
-        },
-        {
           "id": "00394452000103-1-025661/2026",
           "objeto": "Contratação de empresa especializada para prestação de serviços, sob demanda, de agenciamento de passagens aéreas nacionais e internacionais e de passagens rodoviárias intermunicipais e interestaduais, incluindo pesquisa, cotação, reserva, emissão, marcação, remarcação, cancelamento, reembolso, controle de créditos",
           "orgao": "COMANDO DO EXERCITO",
@@ -14702,6 +14689,19 @@
           "publicadoEm": "2026-12-02T07:03:12+00:00",
           "encerramentoProposta": "2026-12-28T12:00:00+00:00",
           "link": "https://pncp.gov.br/app/editais/00394452000103/2026/25661"
+        },
+        {
+          "id": "01612681000101-1-000041/2026",
+          "objeto": "REGISTRO DE PREÇOS PARA FUTURA EVENTUAL PRESTAÇÃO DE SERVIÇOS EM MANUTENÇÃO PREVENTIVA E CORRETIVA EM COMPUTADORES E IMPRESSORAS, INCLUINDO FORNECIMENTO DE PREÇAS, PARA ATENDER AS NECESSIDADES DA SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E DESPORTO DO MUNICÍPIO DE UIRAMUTÃ/RR",
+          "orgao": "MUNICIPIO DE UIRAMUTA",
+          "uf": "RR",
+          "municipio": "Uiramutã",
+          "municipioSlug": "uiramuta",
+          "modalidade": "Pregão - Eletrônico",
+          "valorEstimado": 410280.7,
+          "publicadoEm": "2026-12-10T19:57:54+00:00",
+          "encerramentoProposta": "2026-12-28T12:00:00+00:00",
+          "link": "https://pncp.gov.br/app/editais/01612681000101/2026/41"
         },
         {
           "id": "84013408000198-1-000075/2026",
@@ -18067,8 +18067,8 @@
       "slug": "nazare",
       "abertos": 6,
       "novos": 0,
-      "encerramEm24h": 0,
-      "alteradoEm": "2026-12-21T13:49:37.689Z"
+      "encerramEm24h": 1,
+      "alteradoEm": "2026-12-26T12:10:34.955Z"
     },
     {
       "uf": "BA",
@@ -18649,10 +18649,10 @@
     {
       "uf": "BA",
       "slug": "teixeira-de-freitas",
-      "abertos": 16,
+      "abertos": 15,
       "novos": 0,
-      "encerramEm24h": 1,
-      "alteradoEm": "2026-12-26T10:47:57.246Z"
+      "encerramEm24h": 0,
+      "alteradoEm": "2026-12-26T12:10:34.955Z"
     },
     {
       "uf": "BA",
@@ -22593,10 +22593,10 @@
     {
       "uf": "MG",
       "slug": "abre-campo",
-      "abertos": 5,
+      "abertos": 6,
       "novos": 0,
       "encerramEm24h": 0,
-      "alteradoEm": "2026-12-24T11:19:50.947Z"
+      "alteradoEm": "2026-12-26T12:10:34.955Z"
     },
     {
       "uf": "MG",
@@ -23105,10 +23105,10 @@
     {
       "uf": "MG",
       "slug": "bras-pires",
-      "abertos": 2,
+      "abertos": 3,
       "novos": 0,
       "encerramEm24h": 0,
-      "alteradoEm": "2026-12-17T12:13:33.606Z"
+      "alteradoEm": "2026-12-26T12:10:34.955Z"
     },
     {
       "uf": "MG",
@@ -23545,10 +23545,10 @@
     {
       "uf": "MG",
       "slug": "claraval",
-      "abertos": 1,
+      "abertos": 2,
       "novos": 0,
       "encerramEm24h": 0,
-      "alteradoEm": "2026-12-25T11:23:55.176Z"
+      "alteradoEm": "2026-12-26T12:10:34.955Z"
     },
     {
       "uf": "MG",
@@ -23689,10 +23689,10 @@
     {
       "uf": "MG",
       "slug": "congonhas-do-norte",
-      "abertos": 12,
+      "abertos": 13,
       "novos": 0,
       "encerramEm24h": 0,
-      "alteradoEm": "2026-12-18T11:48:00.388Z"
+      "alteradoEm": "2026-12-26T12:10:34.955Z"
     },
     {
       "uf": "MG",
@@ -23761,10 +23761,10 @@
     {
       "uf": "MG",
       "slug": "corinto",
-      "abertos": 1,
-      "novos": 0,
+      "abertos": 2,
+      "novos": 1,
       "encerramEm24h": 0,
-      "alteradoEm": "2026-12-16T15:02:39.010Z"
+      "alteradoEm": "2026-12-26T12:10:34.955Z"
     },
     {
       "uf": "MG",
@@ -24344,6 +24344,14 @@
     },
     {
       "uf": "MG",
+      "slug": "guaraciaba",
+      "abertos": 1,
+      "novos": 0,
+      "encerramEm24h": 0,
+      "alteradoEm": "2026-12-26T12:10:34.955Z"
+    },
+    {
+      "uf": "MG",
       "slug": "guaranesia",
       "abertos": 3,
       "novos": 0,
@@ -24905,10 +24913,10 @@
     {
       "uf": "MG",
       "slug": "juiz-de-fora",
-      "abertos": 48,
-      "novos": 0,
+      "abertos": 49,
+      "novos": 1,
       "encerramEm24h": 0,
-      "alteradoEm": "2026-12-26T10:47:57.246Z"
+      "alteradoEm": "2026-12-26T12:10:34.955Z"
     },
     {
       "uf": "MG",
@@ -25337,10 +25345,10 @@
     {
       "uf": "MG",
       "slug": "montes-claros",
-      "abertos": 52,
+      "abertos": 53,
       "novos": 0,
       "encerramEm24h": 0,
-      "alteradoEm": "2026-12-25T11:23:55.176Z"
+      "alteradoEm": "2026-12-26T12:10:34.955Z"
     },
     {
       "uf": "MG",
@@ -25881,10 +25889,10 @@
     {
       "uf": "MG",
       "slug": "piranga",
-      "abertos": 7,
+      "abertos": 8,
       "novos": 0,
       "encerramEm24h": 0,
-      "alteradoEm": "2026-12-24T11:19:50.947Z"
+      "alteradoEm": "2026-12-26T12:10:34.955Z"
     },
     {
       "uf": "MG",
@@ -26017,10 +26025,10 @@
     {
       "uf": "MG",
       "slug": "pouso-alegre",
-      "abertos": 17,
+      "abertos": 18,
       "novos": 0,
       "encerramEm24h": 0,
-      "alteradoEm": "2026-12-25T11:23:55.176Z"
+      "alteradoEm": "2026-12-26T12:10:34.955Z"
     },
     {
       "uf": "MG",
@@ -30417,10 +30425,10 @@
     {
       "uf": "PE",
       "slug": "cha-grande",
-      "abertos": 2,
+      "abertos": 3,
       "novos": 0,
       "encerramEm24h": 0,
-      "alteradoEm": "2026-12-16T00:06:51.254Z"
+      "alteradoEm": "2026-12-26T12:10:34.955Z"
     },
     {
       "uf": "PE",
@@ -33131,8 +33139,8 @@
       "slug": "londrina",
       "abertos": 34,
       "novos": 0,
-      "encerramEm24h": 0,
-      "alteradoEm": "2026-12-24T11:19:50.947Z"
+      "encerramEm24h": 1,
+      "alteradoEm": "2026-12-26T12:10:34.955Z"
     },
     {
       "uf": "PR",
@@ -36873,10 +36881,10 @@
     {
       "uf": "RS",
       "slug": "girua",
-      "abertos": 3,
+      "abertos": 2,
       "novos": 0,
-      "encerramEm24h": 1,
-      "alteradoEm": "2026-12-25T11:23:55.176Z"
+      "encerramEm24h": 0,
+      "alteradoEm": "2026-12-26T12:10:34.955Z"
     },
     {
       "uf": "RS",
@@ -45036,6 +45044,19 @@
       "link": "https://pncp.gov.br/app/editais/29138286000158/2026/85"
     },
     {
+      "id": "11049855000123-1-000162/2026",
+      "objeto": "Crededenciamento destinado a concessão de patrocínio institucional esportivo a entidades esportivas, regularmente constituídas, inclusive associações privadas sem fins lucrativos, que mantenham equipes profissionais de futebol e comprovem participação no Campeonato Pernambucano de Futebol – Séries A1 e/ou A2, mediante apoio financeiro vinculado ao cumprimento de contrapartidas institucionais, publicitárias e sociais, em conformidade com a Lei Municipal nº 5.212/2025.",
+      "orgao": "MUNICIPIO DE VITORIA DE SANTO ANTAO",
+      "uf": "PE",
+      "municipio": "Vitória de Santo Antão",
+      "municipioSlug": "vitoria-de-santo-antao",
+      "modalidade": "Credenciamento",
+      "valorEstimado": 0.1,
+      "publicadoEm": "2026-11-26T18:26:50+00:00",
+      "encerramentoProposta": "2026-12-28T03:00:00+00:00",
+      "link": "https://pncp.gov.br/app/editais/11049855000123/2026/162"
+    },
+    {
       "id": "10462349000107-1-000082/2026",
       "objeto": "CHAMAMENTO PÚBLICO COM VISTA AO CREDENCIAMENTO DE PESSOA JURÍDICA NA ÁREA DE INSTITUIÇÕES DE PAGAMENTO AUTORIZADAS A FUNCIONAR PELO BANCO CENTRAL DO BRASIL, INTERESSADAS NA CONCESSÃO DE ANTECIPAÇÃO SALARIAL, MEDIANTE A CONSIGNAÇÃO EM FOLHA DE PAGAMENTO, PARA SERVIDORES EFETIVOS, TEMPORÁRIOS, COMISSIONADOS, APOSENTADOS E PENSIONISTAS DO MUNICÍPIO, SOB RESPONSABILIDADE DA SECRETARIA DE PLANEJAMENTO, ADMINISTRAÇÃO E FINANÇAS DO MUNICÍPIO DE CROATÁ-CE.",
       "orgao": "MUNICIPIO DE CROATA",
@@ -45073,19 +45094,6 @@
       "publicadoEm": "2026-12-11T12:40:20+00:00",
       "encerramentoProposta": "2026-12-28T03:00:00+00:00",
       "link": "https://pncp.gov.br/app/editais/06554802000120/2026/28"
-    },
-    {
-      "id": "11049855000123-1-000162/2026",
-      "objeto": "Crededenciamento destinado a concessão de patrocínio institucional esportivo a entidades esportivas, regularmente constituídas, inclusive associações privadas sem fins lucrativos, que mantenham equipes profissionais de futebol e comprovem participação no Campeonato Pernambucano de Futebol – Séries A1 e/ou A2, mediante apoio financeiro vinculado ao cumprimento de contrapartidas institucionais, publicitárias e sociais, em conformidade com a Lei Municipal nº 5.212/2025.",
-      "orgao": "MUNICIPIO DE VITORIA DE SANTO ANTAO",
-      "uf": "PE",
-      "municipio": "Vitória de Santo Antão",
-      "municipioSlug": "vitoria-de-santo-antao",
-      "modalidade": "Credenciamento",
-      "valorEstimado": 0.1,
-      "publicadoEm": "2026-11-26T18:26:50+00:00",
-      "encerramentoProposta": "2026-12-28T03:00:00+00:00",
-      "link": "https://pncp.gov.br/app/editais/11049855000123/2026/162"
     },
     {
       "id": "45228319000107-1-000261/2026",
@@ -45192,6 +45200,19 @@
       "link": "https://pncp.gov.br/app/editais/08241747000496/2026/585"
     },
     {
+      "id": "25206558000159-1-000022/2026",
+      "objeto": "Contratação de solução de correio eletrônico corporativo em nuvem, baseada no Google Workspace Business Standard ou solução equivalente, para disponibilização de 30 (trinta) contas individuais, com caixas postais próprias, administração centralizada e manutenção do domínio institucional @camarasaofrancisco.mg.gov.br, pelo período de 12 (doze) meses, incluindo implantação, migração do provedor atual, configuração, testes, suporte e orientação inicial.",
+      "orgao": "SAO FRANCISCO CAMARA MUNICIPAL",
+      "uf": "MG",
+      "municipio": "São Francisco",
+      "municipioSlug": "sao-francisco",
+      "modalidade": "Dispensa",
+      "valorEstimado": 20800.2,
+      "publicadoEm": "2026-12-23T12:53:21+00:00",
+      "encerramentoProposta": "2026-12-28T10:00:00+00:00",
+      "link": "https://pncp.gov.br/app/editais/25206558000159/2026/22"
+    },
+    {
       "id": "04628418000107-1-000055/2026",
       "objeto": "FORMAÇÃO DE REGISTRO DE PREÇOS PARA EVENTUAL AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS DESTINADOS À ALIMENTAÇÃO ESCOLAR DA REDE MUNICIPAL DE ENSINO DE SÃO SEBASTIÃO DO UATUMÃ/AM",
       "orgao": "MUNICIPIO DE SAO SEBASTIAO DO UATUMA",
@@ -45296,19 +45317,6 @@
       "link": "https://pncp.gov.br/app/editais/18332619000169/2026/30"
     },
     {
-      "id": "25206558000159-1-000022/2026",
-      "objeto": "Contratação de solução de correio eletrônico corporativo em nuvem, baseada no Google Workspace Business Standard ou solução equivalente, para disponibilização de 30 (trinta) contas individuais, com caixas postais próprias, administração centralizada e manutenção do domínio institucional @camarasaofrancisco.mg.gov.br, pelo período de 12 (doze) meses, incluindo implantação, migração do provedor atual, configuração, testes, suporte e orientação inicial.",
-      "orgao": "SAO FRANCISCO CAMARA MUNICIPAL",
-      "uf": "MG",
-      "municipio": "São Francisco",
-      "municipioSlug": "sao-francisco",
-      "modalidade": "Dispensa",
-      "valorEstimado": 20800.2,
-      "publicadoEm": "2026-12-23T12:53:21+00:00",
-      "encerramentoProposta": "2026-12-28T10:00:00+00:00",
-      "link": "https://pncp.gov.br/app/editais/25206558000159/2026/22"
-    },
-    {
       "id": "10545001000175-1-000023/2026",
       "objeto": "FORMALIZAÇÃO DE ATA DE REGISTRO DE PREÇOS PARA FUTURA E EVENTUAL CONTRATAÇÃO DE EMPRESA PARA FORNECIMENTO DE EQUIPAMENTOS ODONTOLÓGICOS, PARA ATENDER AS NECESSIDADES DA REDE MUNICIPAL DE SAÚDE DO MUNICÍPIO DE GOIANA-PE.",
       "orgao": "FUNDO MUNICIPAL DE SAUDE",
@@ -45385,6 +45393,19 @@
       "publicadoEm": "2026-12-15T10:06:35+00:00",
       "encerramentoProposta": "2026-12-28T10:30:00+00:00",
       "link": "https://pncp.gov.br/app/editais/27174085000180/2026/145"
+    },
+    {
+      "id": "19110162000100-1-000345/2026",
+      "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO DE PEÇAS DE REPOSIÇÃO PARA EQUIPAMENTOS LABORATORIAIS",
+      "orgao": "FUNDACAO HOSPITALAR DO MUNICIPIO DE VARGINHA FHOMUV",
+      "uf": "MG",
+      "municipio": "Varginha",
+      "municipioSlug": "varginha",
+      "modalidade": "Pregão - Eletrônico",
+      "valorEstimado": 173168.26,
+      "publicadoEm": "2026-12-11T10:13:29+00:00",
+      "encerramentoProposta": "2026-12-28T10:30:00+00:00",
+      "link": "https://pncp.gov.br/app/editais/19110162000100/2026/345"
     },
     {
       "id": "16176067000111-1-000160/2026",
@@ -45502,19 +45523,6 @@
       "publicadoEm": "2026-12-08T18:00:55+00:00",
       "encerramentoProposta": "2026-12-28T10:30:00+00:00",
       "link": "https://pncp.gov.br/app/editais/83021857000115/2026/274"
-    },
-    {
-      "id": "19110162000100-1-000345/2026",
-      "objeto": "[Portal de Compras Públicas] - AQUISIÇÃO DE PEÇAS DE REPOSIÇÃO PARA EQUIPAMENTOS LABORATORIAIS",
-      "orgao": "FUNDACAO HOSPITALAR DO MUNICIPIO DE VARGINHA FHOMUV",
-      "uf": "MG",
-      "municipio": "Varginha",
-      "municipioSlug": "varginha",
-      "modalidade": "Pregão - Eletrônico",
-      "valorEstimado": 173168.26,
-      "publicadoEm": "2026-12-11T10:13:29+00:00",
-      "encerramentoProposta": "2026-12-28T10:30:00+00:00",
-      "link": "https://pncp.gov.br/app/editais/19110162000100/2026/345"
     },
     {
       "id": "87613014000169-1-000579/2026",
@@ -45920,19 +45928,6 @@
       "link": "https://pncp.gov.br/app/editais/01612473000102/2026/47"
     },
     {
-      "id": "08999674000153-1-000220/2026",
-      "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO PARCELADO DE MATERIAIS DE EXPEDIENTE, DESTINADOS À SECRETARIA MUNICIPAL DE SAÚDE DE SOUSA/PB E SUAS UNIDADES VINCULADAS",
-      "orgao": "MUNICIPIO DE SOUSA",
-      "uf": "PB",
-      "municipio": "Sousa",
-      "municipioSlug": "sousa",
-      "modalidade": "Pregão - Eletrônico",
-      "valorEstimado": 610487.86,
-      "publicadoEm": "2026-12-15T17:54:31+00:00",
-      "encerramentoProposta": "2026-12-28T10:59:00+00:00",
-      "link": "https://pncp.gov.br/app/editais/08999674000153/2026/220"
-    },
-    {
       "id": "45116092000108-1-000157/2026",
       "objeto": "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA NO RAMO DA CONSTRUÇÃO CIVIL PARA EXECUÇÃO DE OBRA DE REFORMA E ADEQUAÇÃO DA UNIDADE BÁSICA DE SAÚDE – ETAPA II, LOCALIZADA NA RUA SETE DE SETEMBRO, Nº 2070, CENTRO, NO MUNICÍPIO DE MERIDIANO/SP, COMPREENDENDO A AMPLIAÇÃO DA COBERTURA FRONTAL, A REFORMA DAS INSTALAÇÕES EXISTENTES E A EXECUÇÃO DOS SERVIÇOS DE ADEQUAÇÃO DO SISTEMA DE PREVENÇÃO E COMBATE A INCÊNDIO, COM FORNECIMENTO INTEGRAL DE MATERIAIS, MÃO DE OBRA, EQUIPAMENTOS E DEMAIS INSUMOS NECESSÁRIOS À COMPLETA EXECUÇÃO DO OBJETO",
       "orgao": "MUNICIPIO DE MERIDIANO",
@@ -46011,19 +46006,6 @@
       "link": "https://pncp.gov.br/app/editais/19659196000159/2026/12"
     },
     {
-      "id": "34626416000131-1-000052/2026",
-      "objeto": "[Portal de Compras Públicas] - Contratação de empresa especializada em engenharia para execução dos serviços de recuperação de estradas vicinais localizadas na zona rural do Município de Novo Repartimento, estado do Pará, com extensão total estimada de 571,10 km (quinhentos e setenta e um quilômetros e cem metros), mediante divisão em 03 (três) lotes, sendo o lote 01 destinado à recuperação de estradas vicinais na Região do Gelado, com extensão de 304,20 km (trezentos e quatro quilômetros e duzentos metros); o lote 02 destinado à recuperação de estradas vicinais na Região do Tuerê, com extensão de 161,20 km (cento e sessenta e um quilômetros e duzentos metros); e o lote 03 destinado à recuperação de estradas vicinais na Região da Parakanã, com extensão de 105,70 km (cento e cinco quilômetros e setecentos metros), compreendendo o fornecimento de materiais, equipamentos, ferramentas, mão de obra especializada e demais insumos necessários à perfeita execução da obra.",
-      "orgao": "MUNICIPIO DE NOVO REPARTIMENTO",
-      "uf": "PA",
-      "municipio": "Novo Repartimento",
-      "municipioSlug": "novo-repartimento",
-      "modalidade": "Concorrência - Eletrônica",
-      "valorEstimado": 22690989.83,
-      "publicadoEm": "2026-12-10T19:44:23+00:00",
-      "encerramentoProposta": "2026-12-28T10:59:00+00:00",
-      "link": "https://pncp.gov.br/app/editais/34626416000131/2026/52"
-    },
-    {
       "id": "45699626000176-1-000660/2026",
       "objeto": "Aquisição de uniformes esportivos personalizados, destinados ao atendimento das equipes representativas do Município, contemplando uniformes para as modalidades de futebol, futsal e voleibol",
       "orgao": "MUNICIPIO DE CAMPOS DO JORDAO",
@@ -46089,6 +46071,45 @@
       "link": "https://pncp.gov.br/app/editais/94707494000192/2026/993"
     },
     {
+      "id": "08999674000153-1-000220/2026",
+      "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA O FORNECIMENTO PARCELADO DE MATERIAIS DE EXPEDIENTE, DESTINADOS À SECRETARIA MUNICIPAL DE SAÚDE DE SOUSA/PB E SUAS UNIDADES VINCULADAS",
+      "orgao": "MUNICIPIO DE SOUSA",
+      "uf": "PB",
+      "municipio": "Sousa",
+      "municipioSlug": "sousa",
+      "modalidade": "Pregão - Eletrônico",
+      "valorEstimado": 610487.86,
+      "publicadoEm": "2026-12-15T17:54:31+00:00",
+      "encerramentoProposta": "2026-12-28T10:59:00+00:00",
+      "link": "https://pncp.gov.br/app/editais/08999674000153/2026/220"
+    },
+    {
+      "id": "34626416000131-1-000052/2026",
+      "objeto": "[Portal de Compras Públicas] - Contratação de empresa especializada em engenharia para execução dos serviços de recuperação de estradas vicinais localizadas na zona rural do Município de Novo Repartimento, estado do Pará, com extensão total estimada de 571,10 km (quinhentos e setenta e um quilômetros e cem metros), mediante divisão em 03 (três) lotes, sendo o lote 01 destinado à recuperação de estradas vicinais na Região do Gelado, com extensão de 304,20 km (trezentos e quatro quilômetros e duzentos metros); o lote 02 destinado à recuperação de estradas vicinais na Região do Tuerê, com extensão de 161,20 km (cento e sessenta e um quilômetros e duzentos metros); e o lote 03 destinado à recuperação de estradas vicinais na Região da Parakanã, com extensão de 105,70 km (cento e cinco quilômetros e setecentos metros), compreendendo o fornecimento de materiais, equipamentos, ferramentas, mão de obra especializada e demais insumos necessários à perfeita execução da obra.",
+      "orgao": "MUNICIPIO DE NOVO REPARTIMENTO",
+      "uf": "PA",
+      "municipio": "Novo Repartimento",
+      "municipioSlug": "novo-repartimento",
+      "modalidade": "Concorrência - Eletrônica",
+      "valorEstimado": 22690989.83,
+      "publicadoEm": "2026-12-10T19:44:23+00:00",
+      "encerramentoProposta": "2026-12-28T10:59:00+00:00",
+      "link": "https://pncp.gov.br/app/editais/34626416000131/2026/52"
+    },
+    {
+      "id": "00733062000102-1-000002/2027",
+      "objeto": "Aquisição dos medicamentos RISPERIDONA 1 MG/ML, CANABIDIOL 34,36 MG/ML, AMISULPRIDA 50 MG, TRAZODONA 150 MG, RABEPRAZOL 20 MG, VALERATO DE ESTRADIOL 2 MG + DIENOGESTE 3 MG, BUDESONIDA 400 MCG, DIVALPROATO DE SÓDIO 500 MG , MIRTAZAPINA 30 MG, ALPRAZOLAM 1 MG, DESVENLAFAXINA 100 MG, ESCITALOPRAM 20 MG, DULOXETINA 30 MG, QUETIAPINA 100 MG, DULOXETINA 60 MG, BUPROPIONA 150 MG, SERTRALINA 50 MG, PARACETAMOL 500 MG + CODEÍNA 30 MG, COLECALCIFEROL 7000 UI e LAMOTRIGINA 100 MG, conforme solicitações méd",
+      "orgao": "FUNDO ESTADUAL DE SAUDE",
+      "uf": "RO",
+      "municipio": "Porto Velho",
+      "municipioSlug": "porto-velho",
+      "modalidade": "Dispensa",
+      "valorEstimado": 12169.74,
+      "publicadoEm": "2026-12-18T16:00:06+00:00",
+      "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+      "link": "https://pncp.gov.br/app/editais/00733062000102/2027/2"
+    },
+    {
       "id": "13120613000295-1-000174/2026",
       "objeto": "Contratação de empresa especializada em engenharia para execução das obras de Urbanização de Canteiro no Município de Laranjeiras/SE, conforme condições, quantitativos e exigências estabelecidas neste Termo de Referência, planilha orçamentária, cronograma físico-financeiro, memorial descritivo e demais documentos técnicos anexos.",
       "orgao": "MUNICIPIO DE LARANJEIRAS",
@@ -46100,6 +46121,32 @@
       "publicadoEm": "2026-12-21T22:54:02+00:00",
       "encerramentoProposta": "2026-12-28T11:00:00+00:00",
       "link": "https://pncp.gov.br/app/editais/13120613000295/2026/174"
+    },
+    {
+      "id": "11358165000156-1-000060/2026",
+      "objeto": "[Portal de Compras Públicas] - CONTRATAÇÃO DE EMPRESA DE ENGENHARIA PARA ADEQUAÇÃO DAS ESTRADAS VICINAIS NO MUNICÍPIO DE CUSTÓDIA – PE, CONFORME CONTRATO DE REPASSE Nº 939063/2022/MAPA/CAIXA, OPERAÇÃO Nº 1085892-80 E PROPOSTA Nº 029313/2022",
+      "orgao": "MUNICIPIO DE CUSTODIA",
+      "uf": "PE",
+      "municipio": "Custódia",
+      "municipioSlug": "custodia",
+      "modalidade": "Concorrência - Eletrônica",
+      "valorEstimado": 1035086.74,
+      "publicadoEm": "2026-12-09T11:27:08+00:00",
+      "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+      "link": "https://pncp.gov.br/app/editais/11358165000156/2026/60"
+    },
+    {
+      "id": "24416174000106-1-000110/2026",
+      "objeto": "O objeto do presente procedimento é a escolha da proposta mais vantajosa para a aquisição de  equipamentos de tecnologia da informação,recursos audiovisuais e componentes eletroeletrônicos, a fim de atender as necessidades  da Unidade Acadêmica do Cabo de Santo Agostinho\u0002UACSA/UFRPE   conforme condições, quantidades e exigências estabelecidas no Aviso de Contratação Direta Nº 77/2026 e seus anexos.",
+      "orgao": "UNIVERSIDADE FEDERAL RURAL DE PERNAMBUCO",
+      "uf": "PE",
+      "municipio": "Recife",
+      "municipioSlug": "recife",
+      "modalidade": "Dispensa",
+      "valorEstimado": 16953.93,
+      "publicadoEm": "2026-12-21T02:25:33+00:00",
+      "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+      "link": "https://pncp.gov.br/app/editais/24416174000106/2026/110"
     },
     {
       "id": "00733062000102-1-000573/2026",
@@ -46128,6 +46175,19 @@
       "link": "https://pncp.gov.br/app/editais/00394544000185/2026/2788"
     },
     {
+      "id": "76639384000159-1-000278/2026",
+      "objeto": "Fornecimento e instalação de equipamentos novos de ar-condicionado, incluindo a desinstalação dos equipamentos existentes, o fornecimento de materiais e acessórios necessários, a mão de obra especializada e a realização dos testes de funcionamento e de entrada em operação, nos imóveis do Crea-PR.",
+      "orgao": "CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DO PARANA",
+      "uf": "PR",
+      "municipio": "Curitiba",
+      "municipioSlug": "curitiba",
+      "modalidade": "Pregão - Eletrônico",
+      "valorEstimado": 505562.91,
+      "publicadoEm": "2026-12-09T13:47:59+00:00",
+      "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+      "link": "https://pncp.gov.br/app/editais/76639384000159/2026/278"
+    },
+    {
       "id": "23848859000150-1-000022/2026",
       "objeto": "AQUISIÇÃO DE MOBILIÁRIO PLANEJADO, COMPREENDENDO O FORNECIMENTO DE MATERIAIS, FABRICAÇÃO, TRANSPORTE, MONTAGEM E INSTALAÇÃO, DESTINADO À ADEQUAÇÃO, ORGANIZAÇÃO E MELHORIA DA FUNCIONALIDADE DOS AMBIENTES DA SECRETARIA MUNICIPAL DE SAÚDE DE RIO BOM/PR, CONFORME ESPECIFICAÇÕES E QUANTITATIVOS DO TERMO",
       "orgao": "AUTARQUIA MUNICIPAL DE SAUDE DE RIO BOM - AMS - RB",
@@ -46139,6 +46199,19 @@
       "publicadoEm": "2026-12-12T01:34:37+00:00",
       "encerramentoProposta": "2026-12-28T11:00:00+00:00",
       "link": "https://pncp.gov.br/app/editais/23848859000150/2026/22"
+    },
+    {
+      "id": "03659166002156-1-000243/2026",
+      "objeto": "Aquisição de 120 (cento e vinte) canecas térmicas em aço inoxidável, de dupla parede, com capacidade aproximada de 350 ml, com tampa e personalização com a logomarca institucional do IBAMA, destinadas à distribuição a servidores e colaboradores terceirizados da Superintendência Estadual do IBAMA no Paraná, durante a comemoração dos 38 anos de criação do Instituto, prevista para o dia 22 de fevereiro de 2027",
+      "orgao": "INSTITUTO BRASILEIRO DO MEIO AMBIENTE E DOS RECURSOS NATURAIS RENOVAVEIS-IBAMA",
+      "uf": "PR",
+      "municipio": "Curitiba",
+      "municipioSlug": "curitiba",
+      "modalidade": "Dispensa",
+      "valorEstimado": 5146.8,
+      "publicadoEm": "2026-12-21T18:58:56+00:00",
+      "encerramentoProposta": "2026-12-28T11:00:00+00:00",
+      "link": "https://pncp.gov.br/app/editais/03659166002156/2026/243"
     },
     {
       "id": "18278069000147-1-000168/2026",
@@ -46154,95 +46227,30 @@
       "link": "https://pncp.gov.br/app/editais/18278069000147/2026/168"
     },
     {
-      "id": "18132464000117-1-000084/2026",
-      "objeto": "[Portal de Compras Públicas] - Contratação de empresa especializada em engenharia para execução da etapa parcial de acabamentos, adequações localizadas e instalações da Escola Municipal Padre Jaime Antunes de Souza, no Município de Coimbra/MG, em conformidade com os desenhos de arquitetura e projetos complementares, memorial descritivo, memória de cálculos, planilha orçamentária com composições e BDI, cronograma físico-financeiro e demais documentos técnicos integrantes desta contratação.\nA estrutura principal e parte das alvenarias da edificação já estão executadas. A contratação abrange apenas os serviços individualizados nos 131 itens da planilha orçamentária de referência, distribuídos em nove etapas, não equivalendo à conclusão integral da escola. A existência de soluções ou serviços previstos em projetos para futuras etapas não amplia o presente objeto.",
-      "orgao": "MUNICIPIO DE COIMBRA",
-      "uf": "MG",
-      "municipio": "Coimbra",
-      "municipioSlug": "coimbra",
-      "modalidade": "Concorrência - Eletrônica",
-      "valorEstimado": 930307.3,
-      "publicadoEm": "2026-11-13T16:10:51+00:00",
-      "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-      "link": "https://pncp.gov.br/app/editais/18132464000117/2026/84"
-    },
-    {
-      "id": "07566516000147-1-000053/2026",
-      "objeto": "Registro de Preços para Aquisição de Gêneros Alimentícios destinados ao Programa de Merenda Escolar da rede municipal de ensino do Município de Marco-CE.",
-      "orgao": "MUNICIPIO DE MARCO",
-      "uf": "CE",
-      "municipio": "Marco",
-      "municipioSlug": "marco",
-      "modalidade": "Pregão - Eletrônico",
-      "valorEstimado": 3169722.85,
-      "publicadoEm": "2026-12-11T20:51:07+00:00",
-      "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-      "link": "https://pncp.gov.br/app/editais/07566516000147/2026/53"
-    },
-    {
-      "id": "00509018000113-1-002756/2026",
-      "objeto": "Aquisição de licença de atualização (Upgrade to 15) da solução PrinterAdmin Print Job Manager, para usuários e impressoras ilimitados, vinculada à licença já existente do Tribunal Regional Eleitoral do Ceará (TRE-CE), com suporte técnico, manutenção corretiva e atualizações de versão do fabricante por 12 (doze) meses.",
-      "orgao": "TRIBUNAL SUPERIOR ELEITORAL",
-      "uf": "CE",
-      "municipio": "Fortaleza",
-      "municipioSlug": "fortaleza",
+      "id": "10729992000146-1-000310/2026",
+      "objeto": "Contratação de empresa especializada para recarga de extintores de incêndio.",
+      "orgao": "INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA SUL-RIO-GRANDENSE - RS",
+      "uf": "RS",
+      "municipio": "Charqueadas",
+      "municipioSlug": "charqueadas",
       "modalidade": "Dispensa",
-      "valorEstimado": 8033.78,
-      "publicadoEm": "2026-12-18T15:07:23+00:00",
+      "valorEstimado": 5357.67,
+      "publicadoEm": "2026-12-21T19:49:53+00:00",
       "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-      "link": "https://pncp.gov.br/app/editais/00509018000113/2026/2756"
+      "link": "https://pncp.gov.br/app/editais/10729992000146/2026/310"
     },
     {
-      "id": "13753959000140-1-000077/2026",
-      "objeto": "[LICITANET] - AQUISIÇÃO DE MATERIAL DE EXPEDIENTE PARA ATENDIMENTO DAS DEMANDAS DOS ÓRGÃOS DA PREFEITURA DE ITAMARI, BA.",
-      "orgao": "MUNICIPIO DE ITAMARI",
-      "uf": "BA",
-      "municipio": "Itamari",
-      "municipioSlug": "itamari",
-      "modalidade": "Pregão - Eletrônico",
-      "valorEstimado": 1545502.5,
-      "publicadoEm": "2026-12-15T17:38:11+00:00",
-      "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-      "link": "https://pncp.gov.br/app/editais/13753959000140/2026/77"
-    },
-    {
-      "id": "26461699000180-1-000440/2026",
-      "objeto": "Aquisição de 4 (quatro) pulverizadores, sendo dois tipo costal e dois tipo carrinho, para suprir as necessidades das Unidade Armazenadoras (UAs) Cacoal-RO e Porto Velho-RO, conforme especificações, condições, quantidades e exigências estabelecidas no Termo de Referência.",
-      "orgao": "COMPANHIA NACIONAL DE ABASTECIMENTO",
-      "uf": "RO",
-      "municipio": "Porto Velho",
-      "municipioSlug": "porto-velho",
+      "id": "00394452000103-1-026558/2026",
+      "objeto": "aquisição de material de expediente para comunicação visual do CMSM, conforme\ncondições, quantidades e exigências estabelecidas neste Aviso de Contratação Direta e seus anexos",
+      "orgao": "COMANDO DO EXERCITO",
+      "uf": "RS",
+      "municipio": "Santa Maria",
+      "municipioSlug": "santa-maria",
       "modalidade": "Dispensa",
-      "valorEstimado": 18859.93,
-      "publicadoEm": "2026-12-21T21:32:47+00:00",
+      "valorEstimado": 8576.77,
+      "publicadoEm": "2026-12-22T19:37:59+00:00",
       "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-      "link": "https://pncp.gov.br/app/editais/26461699000180/2026/440"
-    },
-    {
-      "id": "01601303000122-1-000001/2027",
-      "objeto": "Aquisição de gêneros alimentícios para compor o cardápio da merenda escolar",
-      "orgao": "MUNICIPIO DE BURITIRANA",
-      "uf": "MA",
-      "municipio": "Buritirana",
-      "municipioSlug": "buritirana",
-      "modalidade": "Pregão - Eletrônico",
-      "valorEstimado": 897724.1,
-      "publicadoEm": "2026-12-09T12:11:27+00:00",
-      "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-      "link": "https://pncp.gov.br/app/editais/01601303000122/2027/1"
-    },
-    {
-      "id": "08313496000165-1-000059/2026",
-      "objeto": "CONTRATAÇÃO DE EMPRESA DE ESPECIALIZADA PARA ELABORAÇÃO DE PROJETOS COMPLEMENTARES PARA A REFORMA DA UTI DO HOSPITAL RAFAEL FERNANDES, LOCALIZADO NA RUA JUVENAL LAMARTINE, N° 03, SANTO ANTÔNIO, MOSSORÓ/RN, 59621-470.",
-      "orgao": "SECRETARIA DE ESTADO DA INFRA ESTRUTURA -SIN",
-      "uf": "RN",
-      "municipio": "Mossoró",
-      "municipioSlug": "mossoro",
-      "modalidade": "Dispensa",
-      "valorEstimado": 38524.21,
-      "publicadoEm": "2026-12-18T13:14:13+00:00",
-      "encerramentoProposta": "2026-12-28T11:00:00+00:00",
-      "link": "https://pncp.gov.br/app/editais/08313496000165/2026/59"
+      "link": "https://pncp.gov.br/app/editais/00394452000103/2026/26558"
     }
   ]
 }
