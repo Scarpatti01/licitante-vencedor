@@ -8,6 +8,46 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 <!-- END:nextjs-agent-rules -->
 
+# PROJETO PAUSADO desde 27/12/2026
+
+Decisão do dono, em 27/12/2026: o Licitante Vencedor está parado. O motivo
+não é técnico. Ele não tem CNPJ, e as empresas que contratariam o serviço
+precisam de nota fiscal. Vender sem poder emitir a nota não é opção.
+
+O que foi desligado, e só isso:
+
+  **O site.** O projeto `licitante-vencedor` na Vercel foi pausado
+  (`paused: true`). Todo endereço responde 503, inclusive
+  `/api/hotmart/webhook/`.
+
+  **As quatro tarefas com horário.** No GitHub Actions ficaram em
+  `disabled_manually`: `coletar-pncp-paralelo.yml`, `enviar-resumo-diario.yml`,
+  `ler-em-lote.yml` e `conferir-precos.yml`. As outras só rodam à mão e
+  continuam ativas, as da LGPD inclusive, porque um pedido de exclusão de
+  dados precisa ser atendido mesmo com o projeto parado.
+
+O banco no Supabase e os dados continuam intactos. Nada foi apagado.
+
+Retrato no dia da pausa, para quem voltar sem contexto: a Stripe nunca chegou a
+ser configurada em produção (sem `STRIPE_SECRET_KEY`), então ninguém pagava
+assinatura. Havia 4 compras do Workbook pela Hotmart, 2 ainda ativas em
+`compras_da_jornada`, 5 usuários e 1 empresa, e nenhum login desde 18/10.
+
+**Não religue nada disto por conta própria.** Uma tarefa desligada aqui não é
+defeito a consertar, e o 503 do site não é queda. A volta depende de o dono ter
+como emitir nota, e só ele sabe quando isso acontece. Quando ele pedir:
+
+  1. Despausar o projeto na Vercel (`unpause_project`, ou
+     `POST /v1/projects/{id}/unpause`).
+  2. Religar as quatro tarefas:
+     `gh api -X PUT repos/Scarpatti01/licitante-vencedor/actions/workflows/<arquivo>/enable`.
+  3. Rodar uma coleta à mão antes da primeira com horário: os dados estarão
+     velhos, e a leva de posts do dia depende dela.
+
+Quanto mais tempo o site fica em 503, mais páginas o Google tira do índice. As
+~1.900 páginas de município eram o canal de aquisição, e a volta vai levar
+semanas para recuperar a posição. Isso foi dito ao dono na hora da pausa.
+
 # PR verde, PR mesclada
 
 Decisão do dono, em 17/08: **mescle assim que o CI fechar verde**, sem pedir
