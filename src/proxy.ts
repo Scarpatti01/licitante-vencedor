@@ -2,6 +2,7 @@ import { createServerClient } from "@supabase/ssr";
 import { NextResponse, type NextRequest } from "next/server";
 import { destinoSeguro, ROTAS_DE_ENTRADA, ROTAS_DO_PRODUTO, sobPrefixo } from "@/lib/auth/rotas";
 import { LEGACY_GONE } from "@/lib/legacy";
+import { destinoNaPausa } from "@/lib/pausa";
 
 /*
  * As listas de rotas e o casador moram em `@/lib/auth/rotas`, não aqui: são
@@ -86,6 +87,13 @@ async function comSessao(request: NextRequest, path: string) {
 
   const { data } = await supabase.auth.getUser();
   const autenticado = Boolean(data.user);
+
+  // Em pausa, só o Workbook fica aberto (ver `@/lib/pausa`). Vem depois do
+  // `getUser()` porque o destino depende de haver sessão.
+  const naPausa = destinoNaPausa(path, autenticado);
+  if (naPausa) {
+    return NextResponse.redirect(new URL(naPausa, request.nextUrl), 307);
+  }
 
   if (!autenticado && sobPrefixo(path, ROTAS_DO_PRODUTO)) {
     const destino = request.nextUrl.clone();

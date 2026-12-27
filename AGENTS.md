@@ -10,15 +10,26 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 # PROJETO PAUSADO desde 27/12/2026
 
-Decisão do dono, em 27/12/2026: o Licitante Vencedor está parado. O motivo
+Decisão do dono, em 27/12/2026: o produto para empresas está parado. O motivo
 não é técnico. Ele não tem CNPJ, e as empresas que contratariam o serviço
 precisam de nota fiscal. Vender sem poder emitir a nota não é opção.
 
+**O Workbook continua.** No mesmo dia o dono decidiu que a Jornada de 12
+Semanas (vendida pela Hotmart, página `/jornada/`) segue à venda, e quem
+comprou segue usando `/minha-jornada/`.
+
 O que foi desligado, e só isso:
 
-  **O site.** O projeto `licitante-vencedor` na Vercel foi pausado
-  (`paused: true`). Todo endereço responde 503, inclusive
-  `/api/hotmart/webhook/`.
+  **O site, menos o Workbook.** `PAUSADO = true` em `src/lib/pausa.ts`. O
+  `proxy.ts` deixa abertas só as rotas de `ROTAS_ABERTAS_NA_PAUSA` (Workbook,
+  cadastro e entrada, páginas legais) e manda todo o resto, com 307, para
+  `/jornada/` (visitante) ou `/minha-jornada/` (com sessão). `/api` não passa
+  pelo proxy, então o aviso de venda da Hotmart chega normalmente.
+
+  Por algumas horas de 27/12 o projeto inteiro ficou pausado na Vercel, com 503
+  em tudo. Foi desfeito quando o dono pediu o Workbook de volta. A pausa agora
+  mora no código, não na Vercel: não pause o projeto de novo, porque isso
+  derruba também o Workbook e o aviso de venda.
 
   **As quatro tarefas com horário.** No GitHub Actions ficaram em
   `disabled_manually`: `coletar-pncp-paralelo.yml`, `enviar-resumo-diario.yml`,
@@ -34,17 +45,17 @@ assinatura. Havia 4 compras do Workbook pela Hotmart, 2 ainda ativas em
 `compras_da_jornada`, 5 usuários e 1 empresa, e nenhum login desde 18/10.
 
 **Não religue nada disto por conta própria.** Uma tarefa desligada aqui não é
-defeito a consertar, e o 503 do site não é queda. A volta depende de o dono ter
-como emitir nota, e só ele sabe quando isso acontece. Quando ele pedir:
+defeito a consertar, e a página que cai sempre no Workbook não é erro de rota.
+A volta depende de o dono ter como emitir nota, e só ele sabe quando isso
+acontece. Quando ele pedir:
 
-  1. Despausar o projeto na Vercel (`unpause_project`, ou
-     `POST /v1/projects/{id}/unpause`).
+  1. `PAUSADO = false` em `src/lib/pausa.ts`, por PR.
   2. Religar as quatro tarefas:
      `gh api -X PUT repos/Scarpatti01/licitante-vencedor/actions/workflows/<arquivo>/enable`.
   3. Rodar uma coleta à mão antes da primeira com horário: os dados estarão
      velhos, e a leva de posts do dia depende dela.
 
-Quanto mais tempo o site fica em 503, mais páginas o Google tira do índice. As
+Quanto mais tempo as páginas ficam redirecionadas, mais o Google as tira do índice. As
 ~1.900 páginas de município eram o canal de aquisição, e a volta vai levar
 semanas para recuperar a posição. Isso foi dito ao dono na hora da pausa.
 
