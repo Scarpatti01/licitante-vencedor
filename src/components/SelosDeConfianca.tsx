@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { PAUSADO, linkAberto } from "@/lib/pausa";
 
 /**
  * A faixa de procedência do rodapé: de onde vêm os dados, sob qual lei, e o que
@@ -175,6 +176,14 @@ function Marca({ selo }: { selo: Selo }) {
   );
 }
 
+/**
+ * Na pausa de 27/12/2026 (`@/lib/pausa`) saem o selo que aponta para página
+ * fechada e o do Gemini, que fala da leitura de editais do produto parado.
+ */
+const SELOS_VISIVEIS = PAUSADO
+  ? SELOS.filter((selo) => selo.nome !== "Google Gemini" && linkAberto(selo.href))
+  : SELOS;
+
 export function SelosDeConfianca() {
   return (
     <section
@@ -189,7 +198,7 @@ export function SelosDeConfianca() {
       </h2>
 
       <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-7 sm:grid-cols-3 lg:grid-cols-5">
-        {SELOS.map((selo) => (
+        {SELOS_VISIVEIS.map((selo) => (
           <li key={selo.nome}>
             <a
               href={selo.href}

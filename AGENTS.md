@@ -26,6 +26,15 @@ O que foi desligado, e só isso:
   `/jornada/` (visitante) ou `/minha-jornada/` (com sessão). `/api` não passa
   pelo proxy, então o aviso de venda da Hotmart chega normalmente.
 
+  **O blog também ficou aberto**, a pedido do dono no mesmo dia: `/blog/` e
+  os artigos, com o cartão do Workbook e sem nada do produto para empresas.
+  Com `PAUSADO`, somem a captura do teste de 14 dias, o cartão de assinatura,
+  o parágrafo de artigo marcado com `servico: true`, a busca de municípios e o
+  selo do Gemini. Link interno para página fechada vira texto comum
+  (`linkAberto`, em `pausa.ts`). Os guias (`/habilitacao/`, `/lei-14133/`…)
+  continuam fechados. Um artigo novo que ofereça o produto precisa do
+  `servico: true`, ou a guarda em `pausa.test.ts` reprova.
+
   Por algumas horas de 27/12 o projeto inteiro ficou pausado na Vercel, com 503
   em tudo. Foi desfeito quando o dono pediu o Workbook de volta. A pausa agora
   mora no código, não na Vercel: não pause o projeto de novo, porque isso

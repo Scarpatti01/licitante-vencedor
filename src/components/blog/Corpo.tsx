@@ -1,7 +1,8 @@
 import { Fragment, type ReactNode } from "react";
 import { MATERIAIS } from "@/lib/materiais";
 import { CapturaAlerta } from "@/components/CapturaAlerta";
-import type { BlocoDeConteudo } from "@/lib/blog/tipos";
+import { blocoDoServico, type BlocoDeConteudo } from "@/lib/blog/tipos";
+import { PAUSADO, linkAberto } from "@/lib/pausa";
 
 /**
  * Renderiza o corpo de um artigo.
@@ -38,6 +39,11 @@ export function textoRico(texto: string): ReactNode[] {
           {negrito}
         </strong>,
       );
+    } else if (!linkAberto(destino)) {
+      // Com o site em pausa (`@/lib/pausa`), o link para uma página fechada
+      // vira texto comum: o leitor que clicasse cairia no Workbook sem saber
+      // por quê. A frase continua inteira.
+      nos.push(rotulo);
     } else {
       // Destino externo abre em nova aba e leva `rel`; interno, não. A regra é
       // uma só e fica aqui, para nenhum artigo precisar lembrar dela.
@@ -96,11 +102,15 @@ export function Corpo({
   /** O que entra no meio do artigo; ver `posicaoDoMeio`. */
   meio?: ReactNode;
 }) {
-  const posicao = meio ? posicaoDoMeio(blocos) : null;
+  // Na pausa, sai do artigo o que oferece o produto para empresas. Sai antes
+  // de calcular o meio, para o Workbook não procurar lugar ao lado de um bloco
+  // que nem aparece.
+  const visiveis = PAUSADO ? blocos.filter((b) => !blocoDoServico(b)) : blocos;
+  const posicao = meio ? posicaoDoMeio(visiveis) : null;
 
   return (
     <div className="mt-10 space-y-6">
-      {blocos.map((bloco, i) => (
+      {visiveis.map((bloco, i) => (
         <Fragment key={i}>
           {i === posicao ? meio : null}
           {renderizar(bloco, origem, i)}

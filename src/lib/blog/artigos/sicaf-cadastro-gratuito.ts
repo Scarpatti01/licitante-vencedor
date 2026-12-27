@@ -151,6 +151,7 @@ export const SICAF_CADASTRO_GRATUITO: Artigo = {
     },
     {
       tipo: "paragrafo",
+      servico: true,
       texto: "Depois do cadastro, a próxima tarefa é escolher o que disputar. Use os [editais abertos](/editais-abertos/) para começar a busca e confira cada publicação na fonte oficial. Se quiser receber alertas e organizar a triagem pelo perfil da sua empresa, [compare os planos do Licitante Vencedor](/precos/). O serviço ajuda a acompanhar oportunidades; não faz o cadastro no SICAF em seu lugar.",
     },
   ],

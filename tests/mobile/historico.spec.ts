@@ -1,4 +1,5 @@
 import { test, expect } from "@playwright/test";
+import { PAUSADO } from "../../src/lib/pausa";
 
 test("histórico liga todos os editais e não inventa uma página municipal", async ({ page, request }, info) => {
   await page.route(/^https:\/\//, (route) => route.abort());
@@ -11,7 +12,15 @@ test("histórico liga todos os editais e não inventa uma página municipal", as
   expect(semPraca).toBeDefined();
 
   await page.goto("/blog/");
-  await page.locator('main a[href="/editais-publicados/"]').click();
+  const atalho = page.locator('main a[href="/editais-publicados/"]');
+  if (PAUSADO) {
+    // Na pausa (`src/lib/pausa.ts`) o blog não leva ao histórico, que é do
+    // produto para empresas. O resto do teste confere o histórico em si.
+    await expect(atalho).toHaveCount(0);
+    await page.goto("/editais-publicados/");
+  } else {
+    await atalho.click();
+  }
   await expect(page.getByRole("heading", { level: 1 })).toHaveText("Histórico de editais publicados");
   await expect(page.locator("main")).toContainText("Este é um acervo histórico");
   const lista = page.getByRole("list", { name: "Editais do mais recente ao mais antigo" });

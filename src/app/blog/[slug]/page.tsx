@@ -9,6 +9,7 @@ import { OfertaDoWorkbook } from "@/components/venda/OfertaDoWorkbook";
 import { Corpo, ancora } from "@/components/blog/Corpo";
 import { CardAssinatura } from "@/components/CardAssinatura";
 import { ConviteAoWorkbook } from "@/components/ConviteAoWorkbook";
+import { PAUSADO, linkAberto } from "@/lib/pausa";
 
 /**
  * A página de um artigo.
@@ -71,7 +72,10 @@ export default async function PaginaDoArtigo({
   if (!artigo) notFound();
 
   const url = `${SITE.url}/blog/${artigo.slug}/`;
-  const guia = GUIAS.find((g) => g.href === artigo.guiaRelacionado) ?? null;
+  // Na pausa o guia fica fora do ar (`@/lib/pausa`), e o "Continue" só mostra
+  // o que abre.
+  const achado = GUIAS.find((g) => g.href === artigo.guiaRelacionado) ?? null;
+  const guia = achado && linkAberto(achado.href) ? achado : null;
   const relacionados = artigosRelacionados(artigo);
   const subtitulos = artigo.corpo.filter((b) => b.tipo === "subtitulo");
 
@@ -226,7 +230,8 @@ export default async function PaginaDoArtigo({
         */}
         <ConviteAoWorkbook />
 
-        <CardAssinatura />
+        {/* A assinatura é o produto para empresas, parado desde 27/12/2026. */}
+        {PAUSADO ? null : <CardAssinatura />}
 
         <section className="mt-16 border-t pt-8">
           <h2 className="text-lg font-semibold tracking-tight">Continue</h2>
@@ -258,11 +263,16 @@ export default async function PaginaDoArtigo({
           substitui a leitura do edital, que prevalece em qualquer divergência. Veja o{" "}
           <a className="underline underline-offset-4" href="/aviso-legal/">
             aviso legal
-          </a>{" "}
-          e a{" "}
-          <a className="underline underline-offset-4" href="/metodologia/">
-            metodologia
           </a>
+          {PAUSADO ? null : (
+            <>
+              {" "}
+              e a{" "}
+              <a className="underline underline-offset-4" href="/metodologia/">
+                metodologia
+              </a>
+            </>
+          )}
           .
         </p>
       </main>

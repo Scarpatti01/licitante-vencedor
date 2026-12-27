@@ -26,7 +26,15 @@ export type IntencaoDeBusca =
   | "comercial";
 
 export type BlocoDeConteudo =
-  | { tipo: "paragrafo"; texto: string }
+  | {
+      tipo: "paragrafo";
+      texto: string;
+      /**
+       * Parágrafo que oferece o produto para empresas. Some enquanto o site
+       * está em pausa (`@/lib/pausa`), porque não há o que vender.
+       */
+      servico?: true;
+    }
   | { tipo: "subtitulo"; texto: string }
   | { tipo: "lista"; itens: string[] }
   | { tipo: "passos"; itens: string[] }
@@ -106,6 +114,14 @@ export type Artigo = {
  * Existe como função, e não como recomendação em documento, porque
  * recomendação em documento não impede ninguém de publicar. Isto roda em teste.
  */
+/**
+ * O bloco que oferece o produto para empresas: a captura do teste de 14 dias
+ * e o parágrafo marcado com `servico`. Some na pausa.
+ */
+export function blocoDoServico(bloco: BlocoDeConteudo): boolean {
+  return bloco.tipo === "captura" || (bloco.tipo === "paragrafo" && bloco.servico === true);
+}
+
 export function validarArtigo(artigo: Artigo): string[] {
   const problemas: string[] = [];
 
