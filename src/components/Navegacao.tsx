@@ -2,6 +2,7 @@ import Link from "next/link";
 import { SITE } from "@/lib/site";
 import { BuscaDePracas } from "@/components/BuscaDePracas";
 import { Logo } from "@/components/Logo";
+import { PAUSADO, linkAberto } from "@/lib/pausa";
 
 /**
  * Cabeçalho e trilha das páginas internas.
@@ -57,7 +58,7 @@ export function CabecalhoSite() {
             em toda página.
           */}
           <nav aria-label="Principal" className="hidden gap-6 text-sm text-[var(--muted)] md:flex">
-            {MENU.map((item) => (
+            {MENU.filter((item) => linkAberto(item.href)).map((item) => (
               <Link
                 key={item.href}
                 href={item.href}
@@ -69,7 +70,8 @@ export function CabecalhoSite() {
             ))}
           </nav>
 
-          <BuscaDePracas className="w-36 sm:w-52" />
+          {/* A busca leva às páginas de município, fora do ar na pausa. */}
+          {PAUSADO ? null : <BuscaDePracas className="w-36 sm:w-52" />}
 
           {/*
             Fora do `nav` de cima, e não escondido no celular: login e cadastro

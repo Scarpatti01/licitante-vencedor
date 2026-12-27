@@ -23,6 +23,9 @@ export const ROTAS_ABERTAS_NA_PAUSA = [
   // O Workbook: a página de venda e a área de quem comprou.
   "/jornada",
   "/minha-jornada",
+  // O blog e os artigos, liberados pelo dono em 27/12/2026, sem nada que leve
+  // ao produto para empresas (ver `linkAberto` e quem o usa).
+  "/blog",
   // O caminho até a área: criar conta, entrar, confirmar o e-mail.
   "/criar-conta",
   "/entrar",
@@ -45,6 +48,20 @@ export const ROTAS_ABERTAS_NA_PAUSA = [
 
 export const DESTINO_DO_VISITANTE = "/jornada/";
 export const DESTINO_DE_QUEM_TEM_SESSAO = "/minha-jornada/";
+
+/**
+ * Se um link do site leva a uma página que está aberta agora.
+ *
+ * Endereço externo, âncora e e-mail estão sempre abertos. Serve para o texto
+ * dos artigos, o cabeçalho e o rodapé não apontarem para uma página que
+ * devolveria o leitor ao Workbook sem explicação.
+ */
+export function linkAberto(destino: string): boolean {
+  if (!PAUSADO) return true;
+  if (!destino.startsWith("/") || destino.startsWith("//")) return true;
+  const caminho = destino.split(/[?#]/)[0];
+  return destinoNaPausa(caminho, false) === null;
+}
 
 /**
  * Para onde mandar quem pediu `caminho`, ou `null` se a rota está aberta.

@@ -79,8 +79,13 @@ describe("as listas de conteúdo usam o cartão, e não markup próprio", () => 
      * Desde 20/12/2026 a lista de guias vem em duas metades, com a oferta do
      * Workbook entre elas. As duas precisam usar o cartão: conferir só a
      * primeira deixaria a segunda voltar ao markup próprio sem ninguém ver.
+     *
+     * `GUIAS_VISIVEIS` é a mesma lista, vazia enquanto o site está em pausa
+     * (`@/lib/pausa`, desde 27/12/2026).
      */
-    const metades = [...BLOG.matchAll(/\{GUIAS_PUBLICADOS(?:\.slice\([^)]*\))?\.map\(/g)];
+    const metades = [
+      ...BLOG.matchAll(/\{GUIAS_(?:PUBLICADOS|VISIVEIS)(?:\.slice\([^)]*\))?\.map\(/g),
+    ];
     expect(metades.length, "não achei a lista de guias do índice").toBeGreaterThan(0);
     for (const metade of metades) {
       expect(

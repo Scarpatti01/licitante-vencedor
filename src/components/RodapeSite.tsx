@@ -2,6 +2,7 @@ import Link from "next/link";
 import { CONTATO, SITE } from "@/lib/site";
 import { SelosDeConfianca } from "./SelosDeConfianca";
 import { OfertaDoWorkbook } from "./venda/OfertaDoWorkbook";
+import { PAUSADO, linkAberto } from "@/lib/pausa";
 
 /**
  * O rodapé de todas as páginas públicas.
@@ -68,13 +69,17 @@ function Coluna({
   titulo: string;
   itens: readonly { href: string; texto: string }[];
 }) {
+  // Na pausa (`@/lib/pausa`) a coluna mostra só o que abre, e some inteira
+  // quando nada abre.
+  const abertos = itens.filter((item) => linkAberto(item.href));
+  if (abertos.length === 0) return null;
   return (
     <div>
       <h2 className="text-xs font-semibold tracking-wide uppercase">
         {titulo}
       </h2>
       <ul className="mt-3 space-y-2">
-        {itens.map((item) => (
+        {abertos.map((item) => (
           <li key={item.href}>
             <Link
               href={item.href}
@@ -130,7 +135,9 @@ export function RodapeSite({ oferta = true }: { oferta?: boolean } = {}) {
             <p className="font-medium text-[var(--foreground)]">{SITE.name}</p>
 
             <p className="mt-2 max-w-2xl leading-relaxed">
-              Conteúdo informativo e triagem operacional de editais.{" "}
+              {PAUSADO
+                ? "Conteúdo informativo sobre licitações públicas."
+                : "Conteúdo informativo e triagem operacional de editais."}{" "}
               <strong className="font-medium text-[var(--foreground)]">
                 Não constitui parecer jurídico
               </strong>{" "}
